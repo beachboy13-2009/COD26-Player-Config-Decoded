@@ -1,0 +1,213 @@
+1
+
+
+//
+// Favorites
+
+// Version
+version = 2
+
+// console_has_been_read
+console_has_been_read = false
+
+// pc_has_been_read
+pc_has_been_read = true
+
+
+//
+// PC.controller
+
+// Vertical stick sensitivity
+favorite.01 = 3.96
+
+// Vibration
+favorite.02 = 0
+
+// rumble_handheld
+favorite.03 = 0x04130A8F0C11780F // u64 293590010208286735, bit 63 = 0
+
+// Look inversion on foot
+favorite.04 = Standard
+
+// Field of view
+favorite.05 = 120 // 60.000000 to 120.000000
+
+// Motion low zoom multiplier
+favorite.06 = 1.70 // 0.100000 to 4.000000
+
+// Motion 6x-7x zoom multiplier
+favorite.07 = 1.70 // 0.100000 to 4.000000
+
+// Right stick minimum
+favorite.08 = 4
+
+// Flick stick turn smoothing
+favorite.09 = 0.00 // 0.000000 to 10.000000
+
+// Mouse acceleration
+favorite.10 = 0.00 // 0.000000 to 10.000000
+
+// Motion weapon ADS sensitivity
+favorite.11 = 1.00
+
+// Motion weapon hip sensitivity
+favorite.12 = 1.00
+
+// Film grain
+favorite.13 = 0.33 // 0.000000 to 1.000000
+
+// Aiming device
+favorite.14 = Controller
+
+// Horizontal stick sensitivity
+favorite.15 = 3.96
+
+
+//
+// PC.KBM
+
+// Mouse sensitivity
+favorite.16 = 8.00 // 0.010000 to 100.000000
+
+// Look inversion on foot
+favorite.17 = Standard
+
+// Field of view
+favorite.18 = 120 // 60.000000 to 120.000000
+
+// Motion low zoom multiplier
+favorite.19 = 1.70 // 0.100000 to 4.000000
+
+// Motion 6x-7x zoom multiplier
+favorite.20 = 1.70 // 0.100000 to 4.000000
+
+// Right stick minimum
+favorite.21 = 4
+
+// Flick stick turn smoothing
+favorite.22 = 0.00 // 0.000000 to 10.000000
+
+// Mouse acceleration
+favorite.23 = 0.00 // 0.000000 to 10.000000
+
+// Motion weapon ADS sensitivity
+favorite.24 = 1.00
+
+// Motion weapon hip sensitivity
+favorite.25 = 1.00
+
+// Film grain
+favorite.26 = 0.33 // 0.000000 to 1.000000
+
+// Aiming device
+favorite.27 = Controller
+
+// Horizontal stick sensitivity
+favorite.28 = 3.96
+
+// empty zero slot
+favorite.29 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.30 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+
+//
+// Console.controller
+
+// empty zero slot
+favorite.31 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.32 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.33 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.34 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.35 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.36 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.37 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.38 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.39 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.40 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.41 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.42 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.43 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.44 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.45 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+
+//
+// Console.KBM
+
+// empty zero slot
+favorite.46 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.47 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.48 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.49 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.50 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.51 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.52 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.53 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.54 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.55 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.56 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.57 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.58 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.59 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// empty zero slot
+favorite.60 = 0x0000000000000000 // u64 0, eight 0x00 bytes
+
+// tail
+tail = 2

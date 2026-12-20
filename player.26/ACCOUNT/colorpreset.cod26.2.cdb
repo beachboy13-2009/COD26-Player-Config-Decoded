@@ -1,0 +1,109 @@
+
+
+//
+// Color
+
+// Version
+version = 2
+
+// Squad 3 advanced color [verified]
+ColorCustomizationSquad3AdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Squad 1 color index [verified]
+ColorCustomizationSquad1Index@0;6165;12800 = 23 // 0 to 65535
+
+// Squad 2 color index [verified]
+ColorCustomizationSquad2Index@0;6165;12800 = 6 // 0 to 65535
+
+// Party advanced color [verified]
+ColorCustomizationPartyAdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Squad 3 color index [verified]
+ColorCustomizationSquad3Index@0;6165;12800 = 24 // 0 to 65535
+
+// Squad 4 color index [verified]
+ColorCustomizationSquad4Index@0;6165;12800 = 30 // 0 to 65535
+
+// Ally color index [verified]
+ColorCustomizationAllyIndex@0;6165;12800 = 25 // 0 to 65535
+
+// Squad 5 color index [verified]
+ColorCustomizationSquad5Index@0;6165;12800 = 35 // 0 to 65535
+
+// Squad 6 color index [verified]
+ColorCustomizationSquad6Index@0;6165;12800 = 1 // 0 to 65535
+
+// Squad 2 advanced color [verified]
+ColorCustomizationSquad2AdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Palette
+Palette.Palette = 1 // 0 to 255
+
+// Neutral advanced color [verified]
+ColorCustomizationNeutralAdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Squad 1 advanced color [verified]
+ColorCustomizationSquad1AdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Party color index [verified]
+ColorCustomizationPartyIndex@0;6165;12800 = 22 // 0 to 65535
+
+// You advanced color [verified]
+ColorCustomizationYouAdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Contested advanced color [verified]
+ColorCustomizationContestedAdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Ally advanced color [verified]
+ColorCustomizationAllyAdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Neutral color index [verified]
+ColorCustomizationNeutralIndex@0;6165;12800 = 1 // 0 to 65535
+
+// Enemy color index [verified]
+ColorCustomizationEnemyIndex@0;6165;12800 = 19 // 0 to 65535
+
+// Squad 6 advanced color [verified]
+ColorCustomizationSquad6AdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Squad 5 advanced color [verified]
+ColorCustomizationSquad5AdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Enemy advanced color [verified]
+ColorCustomizationEnemyAdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// Squad 4 advanced color [verified]
+ColorCustomizationSquad4AdvancedColor@0;29045;7764 = 0 // 0 to 4294967295
+
+// You color index [verified]
+ColorCustomizationYouIndex@0;6165;12800 = 21 // 0 to 65535
+
+// Contested color index [verified]
+ColorCustomizationContestedIndex@0;6165;12800 = 36 // 0 to 65535
+
+// Palette.Initialized
+Palette.Initialized = true
+
+// Palette.Caster.Secondary.advancedColor
+Palette.Caster.Secondary.advancedColor = 0 // 0 to 4294967295
+
+// Palette.Caster.Primary.advancedColor
+Palette.Caster.Primary.advancedColor = 0 // 0 to 4294967295
+
+// Palette.Caster.Palette
+Palette.Caster.Palette = 0 // 0 to 255
+
+// Palette.Caster.Secondary.index
+Palette.Caster.Secondary.index = 0 // 0 to 255
+
+// Palette.Caster.Substitute.advancedColor
+Palette.Caster.Substitute.advancedColor = 0 // 0 to 4294967295
+
+// Palette.Caster.Substitute.index
+Palette.Caster.Substitute.index = 0 // 0 to 255
+
+// Palette.Caster.Primary.index
+Palette.Caster.Primary.index = 0 // 0 to 255
+
+// Palette.Caster.Initialized
+Palette.Caster.Initialized = false
