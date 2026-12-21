@@ -4,6 +4,7 @@ from collections import Counter
 from hashlib import sha256
 import json
 import re
+import read_profile
 import csv
 from zipfile import ZipFile
 
@@ -68,6 +69,39 @@ def verify():
                 unresolved.add(ident)
                 totals["unresolved"] += 1
     check(not (unresolved & named.keys()), "A known name is missing in another store")
+    names, lookup = read_profile.dictionary()
+    historical = []
+    for member, data in files.items():
+        if re.search(r"g\.cod25.*\.b[01]$", member):
+            historical.extend(read_profile.profile(data, names))
+    check(len(historical) == 2000, "COD25 record count differs")
+    counts = Counter(r["id_hex"] for r in historical)
+    with (ROOT / "cod25-additional-names.csv").open(encoding="utf-8", newline="") as f:
+        for row in csv.DictReader(f):
+            key = row["id_hex"]
+            check(field_id(row["name"]) == key and int(row["record_count"]) == counts[key],
+                  f"COD25 name or count mismatch: {key}")
+    with (ROOT / "menu-ids.csv").open(encoding="utf-8", newline="") as f:
+        catalog = list(csv.DictReader(f))
+    for version in ("COD25", "COD26"):
+        for category, prefix in (("favorites", "favoritesettings"), ("presets", "settingspresets")):
+            selected = [r for r in catalog if r["version"] == version and r["store"] == category]
+            check(len({r["offset"] for r in selected}) == len(selected), "Duplicate slot")
+            for row in selected:
+                key = row["id_hex"]
+                if row["token"]:
+                    check(read_profile.menu_id(row["token"], row["namespace"]) == key, f"Menu ID mismatch: {key}")
+            if version == "COD25":
+                raw = files[f"player.26/ACCOUNT/{prefix}.cod25.2.cdb"]
+                actual = [r for r in read_profile.menu(raw, lookup) if r["status"] != "empty"]
+                check(len(actual) == len(selected), f"COD25 {category} length")
+                for a, b in zip(actual, selected):
+                    for col in ("offset", "block", "slot", "id_hex", "code", "status", "token", "namespace"):
+                        check(str(a.get(col, "")) == b[col], f"COD25 {category} column mismatch: {col}")
+            else:
+                check(len(selected) == (28 if category == "favorites" else 63), "COD26 catalog length")
+                check(all(r["token"] for r in selected), "Expected a COD26 name or suffix")
+    print(f"{len(historical)} COD25 records and {len(catalog)} menu directory rows checked")
     print(f"37 archive members and {len(keys)} profile records checked")
     print(f"{totals['named']} named records ({len(named)} IDs), {totals['unresolved']} unresolved ({len(unresolved)} IDs)")
 

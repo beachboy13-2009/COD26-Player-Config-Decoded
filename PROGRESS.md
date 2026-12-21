@@ -1,6 +1,6 @@
 # Decoding progress · December 20, 2026
 
-The first field map identified 692 records. The current map identifies 795 of 953 records (83.4%), with 154 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
+The first field map identified 692 records. The current map identifies 828 of 953 records (86.9%), with 121 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
 
 ## What changed
 
@@ -10,6 +10,19 @@ The first field map identified 692 records. The current map identifies 795 of 95
 - Seven consecutive notification IDs share the prefix `NotificationAlert`. A related pair matches group invitation and message notifications.
 - An [older COD Engine Research profile enumeration](https://codresearch.dev/index.php/Category:Save_Data) corroborates five of the spellings marked as legacy matches below. Their presence in this profile was checked separately.
 
+## Second pass
+
+The first update added 100 distinct names across 103 records. This pass adds another 33 names and 33 records.
+
+- `86F953E6` matches `AimResponseCurveAdjustAccelValue`. It is a float between `AimAssistType` and `AimResponseCurveType`. The archive alias `AimResponseCurveSlopeScale` produces `7882BF47`. The spelling is a strong candidate based on the ID, value type and position. Its runtime meaning remains open.
+- All 16 `Sound_hcomp_Curve` IDs match in order immediately before `Sound_hcomp_enabled`.
+- The Gpad and KBM pairs for `AutoCrouchTacSprintOnly`, `TacticalADSResetBehavior` and `ToggleUseInteractEnable` match. `MantleAssistTacSprintOnly` has Gamepad, KBM and Touch entries. `MountReturnEnabled` has Gamepad and KBM entries.
+- The [menu ID directory](menu-ids.csv) is independent of the 953 profile records. All 28 populated COD26 favorite references and 46 preset entries have token matches using a shared starting value. Another 17 preset entries have reproducible suffixes in two groups with unresolved text prefixes. See the [menu format notes](MENU-FORMAT.md).
+
+## Legacy profiles
+
+The offline reader labels 1,674 of 2,000 COD25 records across all eight archived binary profiles, counting both saved slots. This includes 27 [additional names](cod25-additional-names.csv) with IDs absent from the COD26 profile set. The legacy records are separate from the COD26 coverage figure.
+
 ## How to read the results
 
 The lowercase FNV-1a check is documented in [FORMAT.md](FORMAT.md). It cannot establish capitalization or guarantee uniqueness. Multiple strings can share an ID. The new directory includes candidates supported by an existing proposal, a related set of fields, a legacy name, or the field's position and data type. Ambiguous matches remain open. Original comments in the CSV and JSON are preserved as historical evidence, even when a proposed spelling now passes the hash check.
@@ -18,8 +31,13 @@ The lowercase FNV-1a check is documented in [FORMAT.md](FORMAT.md). It cannot es
 
 | ID | Spelling | Records | Evidence |
 |---|---|---:|---|
+| `B2153D95` | `AcceptedEULA` | 1 | matching ID, alphabetical position and storage type |
+| `86F953E6` | `AimResponseCurveAdjustAccelValue` | 1 | matching ID, alphabetical position and storage type |
+| `B8841649` | `AlwaysBlockClanInvites` | 1 | matching ID, alphabetical position and storage type |
 | `09677993` | `AppearOffline` | 1 | archive proposal |
 | `BD36F045` | `ArachnophobiaMode` | 1 | archive proposal |
+| `F2216204` | `AutoCrouchTacSprintOnlyGpad` | 1 | device-specific family in adjacent records |
+| `02403F26` | `AutoCrouchTacSprintOnlyKBM` | 1 | device-specific family in adjacent records |
 | `EE379CD8` | `AutoFireEnableSniperGpad` | 1 | archive proposal |
 | `39A97E4A` | `AutoFireEnableSniperKBM` | 1 | archive proposal |
 | `8E965F90` | `AutoFireTouchWeaponClassBitFlag` | 1 | profile vocabulary and ordering |
@@ -94,6 +112,12 @@ The lowercase FNV-1a check is documented in [FORMAT.md](FORMAT.md). It cannot es
 | `11C247B3` | `KioskFavoriteItems9` | 1 | archive proposal |
 | `4FC49A3D` | `MantleAssistCheckAngleGamepad` | 1 | archive proposal |
 | `75C4214A` | `MantleAssistCheckAngleKBM` | 1 | archive proposal |
+| `D3F2A384` | `MantleAssistTacSprintOnlyGamepad` | 1 | device-specific family in adjacent records |
+| `1426BFA3` | `MantleAssistTacSprintOnlyKBM` | 1 | device-specific family in adjacent records |
+| `346B17CC` | `MantleAssistTacSprintOnlyTouch` | 1 | device-specific family in adjacent records |
+| `28B0BF82` | `MountPullAwayDelayMovementTypeGamepad` | 1 | mount delay family and matching enum type |
+| `99234598` | `MountReturnEnabledGamepad` | 1 | device-specific family in adjacent records |
+| `05EA0C7F` | `MountReturnEnabledKBM` | 1 | device-specific family in adjacent records |
 | `FA9A58E2` | `NotificationAlertChallenges` | 1 | seven consecutive notification records |
 | `25A8F7F1` | `NotificationAlertChannelRequests` | 1 | seven consecutive notification records |
 | `E70C0A87` | `NotificationAlertChannelWhisper` | 1 | seven consecutive notification records |
@@ -106,14 +130,36 @@ The lowercase FNV-1a check is documented in [FORMAT.md](FORMAT.md). It cannot es
 | `A3F194CC` | `PercentCompleteMP` | 1 | archive proposal |
 | `CDB8B769` | `PersonalWeapon` | 1 | archive proposal |
 | `6ED97420` | `PlayerHudPromptsVisibility` | 1 | profile vocabulary and ordering |
+| `066CA09B` | `PlaylistDetailsHide` | 1 | matching ID, alphabetical position and storage type |
 | `C210C024` | `ReceiveGroupInviteNotifications` | 1 | related names in the same family |
 | `B6E1CD8B` | `ReceiveGroupNewMessagesNotifications` | 1 | related names in the same family |
+| `31C61B8C` | `Sound_hcomp_Curve0` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `32C61D1F` | `Sound_hcomp_Curve1` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `1CDFF0FD` | `Sound_hcomp_Curve10` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `1BDFEF6A` | `Sound_hcomp_Curve11` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `1ADFEDD7` | `Sound_hcomp_Curve12` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `19DFEC44` | `Sound_hcomp_Curve13` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `18DFEAB1` | `Sound_hcomp_Curve14` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `17DFE91E` | `Sound_hcomp_Curve15` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `33C61EB2` | `Sound_hcomp_Curve2` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `34C62045` | `Sound_hcomp_Curve3` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `2DC61540` | `Sound_hcomp_Curve4` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `2EC616D3` | `Sound_hcomp_Curve5` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `2FC61866` | `Sound_hcomp_Curve6` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `30C619F9` | `Sound_hcomp_Curve7` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `39C62824` | `Sound_hcomp_Curve8` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
+| `3AC629B7` | `Sound_hcomp_Curve9` | 1 | 16 consecutive indices before Sound_hcomp_enabled |
 | `4C5722D3` | `SprintRestoreGpad` | 2 | archive proposal |
 | `1A90769B` | `SprintRestoreKBM` | 2 | archive proposal |
 | `A06D4E49` | `SubtitlesFTUEVideo` | 1 | archive proposal |
 | `34130DE5` | `SubtitlesUV` | 1 | archive proposal |
+| `AD3D5351` | `TacticalADSResetBehaviorGpad` | 1 | device-specific family in adjacent records |
+| `52D965B9` | `TacticalADSResetBehaviorKBM` | 1 | device-specific family in adjacent records |
+| `2B1C307D` | `TextChatAlertSound` | 1 | matching ID, alphabetical position and storage type |
 | `F2F42EAD` | `ThirdPersonParachuteCamActivation` | 1 | archive proposal |
 | `BDCED84F` | `ToggleStaminaBar` | 1 | archive proposal |
+| `623576FB` | `ToggleUseInteractEnableGpad` | 1 | device-specific family in adjacent records |
+| `F8CC6E93` | `ToggleUseInteractEnableKBM` | 1 | device-specific family in adjacent records |
 | `834CAB81` | `TwitchIdentityEnabled` | 1 | archive proposal |
 | `6967B7E9` | `VehicleControlOptionIndexKillstreaksGamepad` | 1 | archive proposal |
 | `D1B655EE` | `VehicleControlOptionIndexKillstreaksKBM` | 1 | archive proposal |

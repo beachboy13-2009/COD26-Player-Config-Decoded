@@ -1,5 +1,5 @@
 store,line,id_hex,suffix,descriptor_a,descriptor_b,name,name_status,earlier_binary_key_and_descriptors_match,earlier_binary_type,source_comment
-g.cod26.1.0.b,8,B2153D95,1,17649,48403,,unresolved,True,bool,B2153D95 [unverified]
+g.cod26.1.0.b,8,B2153D95,1,17649,48403,AcceptedEULA,hash_matched,True,bool,B2153D95 [unverified]
 g.cod26.1.0.b,11,1A61A450,1,6165,7764,AccountVersion,hash_matched,True,i32,AccountVersion [verified]
 g.cod26.1.0.b,14,10CF77F5,0,54236,7764,ActiveRollAssistGpad,hash_matched,True,string,ActiveRollAssistGpad [verified]
 g.cod26.1.0.b,17,4762653D,0,54236,7764,ActiveRollAssistKBM,hash_matched,True,string,ActiveRollAssistKBM [verified]
@@ -41,7 +41,7 @@ g.cod26.1.0.b,122,BBCDCF4C,0,25547,41052,AdsTouchSensitivityMultiplier,hash_matc
 g.cod26.1.0.b,125,52570F22,0,57752,20945,AimAssistFOVScale,hash_matched,True,bool,AimAssistFOVScale [verified]
 g.cod26.1.0.b,128,43A7B8FC,0,57752,20945,AimAssistTouch,hash_matched,True,bool,AimAssistTouch [verified]
 g.cod26.1.0.b,131,D4E328E1,1,42127,11445,AimAssistType,hash_matched,True,string,AimAssistType [verified]
-g.cod26.1.0.b,134,86F953E6,1,6996,21371,,unresolved,True,f32,inferred AimResponseCurveSlopeScale
+g.cod26.1.0.b,134,86F953E6,1,6996,21371,AimResponseCurveAdjustAccelValue,hash_matched,True,f32,inferred AimResponseCurveSlopeScale
 g.cod26.1.0.b,137,8F3AF2B0,1,16020,11445,AimResponseCurveType,hash_matched,True,string,AimResponseCurveType [verified]
 g.cod26.1.0.b,140,02AE19FD,1,24622,21371,AirVehicleStickSensitivityMultiplier,hash_matched,True,f32,AirVehicleStickSensitivityMultiplier [verified]
 g.cod26.1.0.b,143,6722E088,0,14695,21371,AirVehicleTouchSensitivityMultiplier,hash_matched,True,f32,AirVehicleTouchSensitivityMultiplier [verified]
@@ -50,7 +50,7 @@ g.cod26.1.0.b,149,5171670E,1,17649,48403,AkimboBehaviorKBM,hash_matched,True,boo
 g.cod26.1.0.b,152,6BC89D5A,0,54070,43096,AkimboFireModeTouch,hash_matched,True,string,AkimboFireModeTouch [verified]
 g.cod26.1.0.b,155,6AE0B504,0,57752,48403,AllowDeathVoiceChat,hash_matched,True,bool,AllowDeathVoiceChat [verified]
 g.cod26.1.0.b,158,C2549714,0,57752,20945,AltFirePullsTriggerKBM,hash_matched,True,bool,AltFirePullsTriggerKBM [verified]
-g.cod26.1.0.b,161,B8841649,0,57752,48403,,unresolved,True,bool,B8841649 [unverified]
+g.cod26.1.0.b,161,B8841649,0,57752,48403,AlwaysBlockClanInvites,hash_matched,True,bool,B8841649 [unverified]
 g.cod26.1.0.b,164,1D21AA4B,0,27912,56539,AmmoCounterOpacityPercent,hash_matched,True,f32,AmmoCounterOpacityPercent [verified]
 g.cod26.1.0.b,167,09677993,0,57752,48403,AppearOffline,hash_matched,True,bool,09677993 [unverified] inferred proposed AppearOffline
 g.cod26.1.0.b,170,BD36F045,0,57752,48403,ArachnophobiaMode,hash_matched,True,bool,BD36F045 [unverified] inferred proposed ArachnophobiaMode
@@ -61,8 +61,8 @@ g.cod26.1.0.b,182,3E6B2F1C,1,42415,7764,ArmorPlateAutoApplyTouch,hash_matched,Tr
 g.cod26.1.0.b,185,68F63ADB,1,17649,20945,AutoAim,hash_matched,True,bool,AutoAim [verified]
 g.cod26.1.0.b,188,598DCC06,1,17649,48403,AutoCrouchGpad,hash_matched,True,bool,AutoCrouchGpad [verified]
 g.cod26.1.0.b,191,E8580CE8,1,17649,48403,AutoCrouchKBM,hash_matched,True,bool,AutoCrouchKBM [verified]
-g.cod26.1.0.b,194,F2216204,1,17649,48403,,unresolved,True,bool,"gpad half of stem 038529C6, sibling 02403F26, false [unverified]"
-g.cod26.1.0.b,197,02403F26,1,17649,48403,,unresolved,True,bool,"kbm half of stem 038529C6, sibling F2216204, false [unverified]"
+g.cod26.1.0.b,194,F2216204,1,17649,48403,AutoCrouchTacSprintOnlyGpad,hash_matched,True,bool,"gpad half of stem 038529C6, sibling 02403F26, false [unverified]"
+g.cod26.1.0.b,197,02403F26,1,17649,48403,AutoCrouchTacSprintOnlyKBM,hash_matched,True,bool,"kbm half of stem 038529C6, sibling F2216204, false [unverified]"
 g.cod26.1.0.b,200,3B1F7E23,0,57752,20945,AutoCrouchTouch,hash_matched,True,bool,AutoCrouchTouch [verified]
 g.cod26.1.0.b,203,43018FFA,1,17649,20945,AutoDoorBashGpad,hash_matched,True,bool,AutoDoorBashGpad [verified]
 g.cod26.1.0.b,206,1C74F13C,1,17649,20945,AutoDoorBashKbm,hash_matched,True,bool,AutoDoorBashKbm [verified]
@@ -459,9 +459,9 @@ g.cod26.1.0.b,1376,75C4214A,0,7350,7764,MantleAssistCheckAngleKBM,hash_matched,T
 g.cod26.1.0.b,1379,64175AD9,1,17649,48403,MantleAssistSidewaysGamepad,hash_matched,True,bool,MantleAssistSidewaysGamepad [verified]
 g.cod26.1.0.b,1382,9695223E,1,17649,48403,MantleAssistSidewaysKBM,hash_matched,True,bool,MantleAssistSidewaysKBM [verified]
 g.cod26.1.0.b,1385,2F5F4431,0,57752,48403,MantleAssistSidewaysTouch,hash_matched,True,bool,MantleAssistSidewaysTouch [verified]
-g.cod26.1.0.b,1388,D3F2A384,1,17649,48403,,unresolved,True,bool,"gamepad of stem A2F3BE79, siblings 1426BFA3 kbm, 346B17CC touch, false [unverified]"
-g.cod26.1.0.b,1391,1426BFA3,1,17649,48403,,unresolved,True,bool,"kbm of stem A2F3BE79, siblings 346B17CC touch, D3F2A384 gamepad, false [unverified]"
-g.cod26.1.0.b,1394,346B17CC,0,57752,48403,,unresolved,True,bool,"touch of stem A2F3BE79, siblings 1426BFA3 kbm, D3F2A384 gamepad, false [unverified]"
+g.cod26.1.0.b,1388,D3F2A384,1,17649,48403,MantleAssistTacSprintOnlyGamepad,hash_matched,True,bool,"gamepad of stem A2F3BE79, siblings 1426BFA3 kbm, 346B17CC touch, false [unverified]"
+g.cod26.1.0.b,1391,1426BFA3,1,17649,48403,MantleAssistTacSprintOnlyKBM,hash_matched,True,bool,"kbm of stem A2F3BE79, siblings 346B17CC touch, D3F2A384 gamepad, false [unverified]"
+g.cod26.1.0.b,1394,346B17CC,0,57752,48403,MantleAssistTacSprintOnlyTouch,hash_matched,True,bool,"touch of stem A2F3BE79, siblings 1426BFA3 kbm, D3F2A384 gamepad, false [unverified]"
 g.cod26.1.0.b,1397,F50462A1,0,57752,20945,MantleStanceQueueingGpad,hash_matched,True,bool,MantleStanceQueueingGpad [verified]
 g.cod26.1.0.b,1400,CF5C0649,0,57752,20945,MantleStanceQueueingKBM,hash_matched,True,bool,MantleStanceQueueingKBM [verified]
 g.cod26.1.0.b,1403,21AA3BA7,0,20095,11445,MapAssistOption,hash_matched,True,string,MapAssistOption [verified]
@@ -542,7 +542,7 @@ g.cod26.1.0.b,1625,123E1F55,2,18516,43096,PingWheelDelayGpad,hash_matched,True,s
 g.cod26.1.0.b,1628,68573C1D,1,33351,58861,PingWheelDelayKBM,hash_matched,True,i32,PingWheelDelayKBM [verified]
 g.cod26.1.0.b,1631,68573C1D,2,18516,43096,PingWheelDelayKBM,hash_matched,True,string,PingWheelDelayKBM [verified]
 g.cod26.1.0.b,1634,6ED97420,0,6165,7764,PlayerHudPromptsVisibility,hash_matched,True,i32,6ED97420 [unverified]
-g.cod26.1.0.b,1637,066CA09B,1,57752,48403,,unresolved,True,bool,066CA09B [unverified]
+g.cod26.1.0.b,1637,066CA09B,1,57752,48403,PlaylistDetailsHide,hash_matched,True,bool,066CA09B [unverified]
 g.cod26.1.0.b,1640,1FB4D3E6,1,18684,7764,PlaylistID,hash_matched,True,i32,PlaylistID [verified]
 g.cod26.1.0.b,1643,5B831C49,0,44036,11445,PrimaryFireButtonModeTouch,hash_matched,True,string,PrimaryFireButtonModeTouch [verified]
 g.cod26.1.0.b,1646,9245B21C,0,57752,48403,PrimaryFireButtonSnapTouch,hash_matched,True,bool,PrimaryFireButtonSnapTouch [verified]
@@ -656,7 +656,7 @@ g.cod26.1.0.b,1967,71618A92,1,31582,11445,TacticalSprintGpad,hash_matched,True,s
 g.cod26.1.0.b,1970,FE942404,1,31582,11445,TacticalSprintKBM,hash_matched,True,string,TacticalSprintKBM [verified]
 g.cod26.1.0.b,1973,486BAB24,0,6165,59387,TakeCoverWarnings,hash_matched,True,i32,TakeCoverWarnings [verified]
 g.cod26.1.0.b,1976,21CD51FF,1,17649,20945,TargetAssist,hash_matched,True,bool,TargetAssist [verified]
-g.cod26.1.0.b,1979,2B1C307D,0,57752,20945,,unresolved,True,bool,2B1C307D [unverified]
+g.cod26.1.0.b,1979,2B1C307D,0,57752,20945,TextChatAlertSound,hash_matched,True,bool,2B1C307D [unverified]
 g.cod26.1.0.b,1982,31739CC1,0,57752,20945,TextChatEnabled,hash_matched,True,bool,TextChatEnabled [verified]
 g.cod26.1.0.b,1985,31739CC1,1,1556,7764,TextChatEnabled,hash_matched,True,string,TextChatEnabled [verified]
 g.cod26.1.0.b,1988,8338F2E0,0,60079,7764,TextChatFontSizeIndex,hash_matched,True,i32,TextChatFontSizeIndex [verified]
@@ -695,8 +695,8 @@ g.cod26.1.0.b,2084,B2584B85,0,57752,20945,ToggleSquadMission,hash_matched,True,b
 g.cod26.1.0.b,2087,ABCFC7CF,0,57752,20945,ToggleSquadMissionCursor,hash_matched,True,bool,ToggleSquadMissionCursor [verified]
 g.cod26.1.0.b,2090,BDCED84F,0,57752,20945,ToggleStaminaBar,hash_matched,True,bool,BDCED84F [unverified] inferred proposed ToggleStaminaBar
 g.cod26.1.0.b,2093,CDB433EF,0,57752,20945,ToggleTooltipEnable,hash_matched,True,bool,ToggleTooltipEnable [verified]
-g.cod26.1.0.b,2096,623576FB,0,57752,48403,,unresolved,True,bool,"gpad half of stem 1A17ADC9, sibling F8CC6E93, false [unverified]"
-g.cod26.1.0.b,2099,F8CC6E93,0,57752,48403,,unresolved,True,bool,"kbm half of stem 1A17ADC9, sibling 623576FB, false [unverified]"
+g.cod26.1.0.b,2096,623576FB,0,57752,48403,ToggleUseInteractEnableGpad,hash_matched,True,bool,"gpad half of stem 1A17ADC9, sibling F8CC6E93, false [unverified]"
+g.cod26.1.0.b,2099,F8CC6E93,0,57752,48403,ToggleUseInteractEnableKBM,hash_matched,True,bool,"kbm half of stem 1A17ADC9, sibling 623576FB, false [unverified]"
 g.cod26.1.0.b,2102,670F8911,0,57752,48403,,unresolved,True,bool,670F8911 [unverified]
 g.cod26.1.0.b,2105,834CAB81,0,57752,48403,TwitchIdentityEnabled,hash_matched,True,bool,834CAB81 [unverified] inferred proposed TwitchIdentityEnabled
 g.cod26.1.0.b,2108,E206FF1C,1,17649,48403,UseHoldKBMProfile,hash_matched,True,bool,UseHoldKBMProfile [verified]
@@ -854,22 +854,22 @@ g.cod26.1.0.b,2561,FA2811FA,0,57752,20945,DisplayTelemetryBatteryStatus_Handheld
 g.cod26.1.0.b,2564,FF332529,0,60079,11445,SubtitlesFontSize_Handheld,hash_matched,True,i32,SubtitlesFontSize_Handheld [verified]
 g.cod26.1.0.b,2567,F05DFAB7,0,60079,11445,TextChatFontSizeIndex_Handheld,hash_matched,True,i32,TextChatFontSizeIndex_Handheld [verified]
 g.cod26.1.0.b,2570,25FB84E2,0,22435,41424,TextScaling_Handheld,hash_matched,True,f32,TextScaling_Handheld [verified]
-g.cod26.1.0.b,2573,31C61B8C,0,6165,7764,,unresolved,True,i32,31C61B8C [unverified]
-g.cod26.1.0.b,2576,32C61D1F,0,6165,7764,,unresolved,True,i32,32C61D1F [unverified]
-g.cod26.1.0.b,2579,33C61EB2,0,6165,7764,,unresolved,True,i32,33C61EB2 [unverified]
-g.cod26.1.0.b,2582,34C62045,0,6165,7764,,unresolved,True,i32,34C62045 [unverified]
-g.cod26.1.0.b,2585,2DC61540,0,6165,7764,,unresolved,True,i32,2DC61540 [unverified]
-g.cod26.1.0.b,2588,2EC616D3,0,6165,7764,,unresolved,True,i32,2EC616D3 [unverified]
-g.cod26.1.0.b,2591,2FC61866,0,6165,7764,,unresolved,True,i32,2FC61866 [unverified]
-g.cod26.1.0.b,2594,30C619F9,0,6165,7764,,unresolved,True,i32,30C619F9 [unverified]
-g.cod26.1.0.b,2597,39C62824,0,6165,7764,,unresolved,True,i32,39C62824 [unverified]
-g.cod26.1.0.b,2600,3AC629B7,0,6165,7764,,unresolved,True,i32,3AC629B7 [unverified]
-g.cod26.1.0.b,2603,1CDFF0FD,0,6165,7764,,unresolved,True,i32,1CDFF0FD [unverified]
-g.cod26.1.0.b,2606,1BDFEF6A,0,6165,7764,,unresolved,True,i32,1BDFEF6A [unverified]
-g.cod26.1.0.b,2609,1ADFEDD7,0,6165,7764,,unresolved,True,i32,1ADFEDD7 [unverified]
-g.cod26.1.0.b,2612,19DFEC44,0,6165,7764,,unresolved,True,i32,19DFEC44 [unverified]
-g.cod26.1.0.b,2615,18DFEAB1,0,6165,7764,,unresolved,True,i32,18DFEAB1 [unverified]
-g.cod26.1.0.b,2618,17DFE91E,0,6165,7764,,unresolved,True,i32,17DFE91E [unverified]
+g.cod26.1.0.b,2573,31C61B8C,0,6165,7764,Sound_hcomp_Curve0,hash_matched,True,i32,31C61B8C [unverified]
+g.cod26.1.0.b,2576,32C61D1F,0,6165,7764,Sound_hcomp_Curve1,hash_matched,True,i32,32C61D1F [unverified]
+g.cod26.1.0.b,2579,33C61EB2,0,6165,7764,Sound_hcomp_Curve2,hash_matched,True,i32,33C61EB2 [unverified]
+g.cod26.1.0.b,2582,34C62045,0,6165,7764,Sound_hcomp_Curve3,hash_matched,True,i32,34C62045 [unverified]
+g.cod26.1.0.b,2585,2DC61540,0,6165,7764,Sound_hcomp_Curve4,hash_matched,True,i32,2DC61540 [unverified]
+g.cod26.1.0.b,2588,2EC616D3,0,6165,7764,Sound_hcomp_Curve5,hash_matched,True,i32,2EC616D3 [unverified]
+g.cod26.1.0.b,2591,2FC61866,0,6165,7764,Sound_hcomp_Curve6,hash_matched,True,i32,2FC61866 [unverified]
+g.cod26.1.0.b,2594,30C619F9,0,6165,7764,Sound_hcomp_Curve7,hash_matched,True,i32,30C619F9 [unverified]
+g.cod26.1.0.b,2597,39C62824,0,6165,7764,Sound_hcomp_Curve8,hash_matched,True,i32,39C62824 [unverified]
+g.cod26.1.0.b,2600,3AC629B7,0,6165,7764,Sound_hcomp_Curve9,hash_matched,True,i32,3AC629B7 [unverified]
+g.cod26.1.0.b,2603,1CDFF0FD,0,6165,7764,Sound_hcomp_Curve10,hash_matched,True,i32,1CDFF0FD [unverified]
+g.cod26.1.0.b,2606,1BDFEF6A,0,6165,7764,Sound_hcomp_Curve11,hash_matched,True,i32,1BDFEF6A [unverified]
+g.cod26.1.0.b,2609,1ADFEDD7,0,6165,7764,Sound_hcomp_Curve12,hash_matched,True,i32,1ADFEDD7 [unverified]
+g.cod26.1.0.b,2612,19DFEC44,0,6165,7764,Sound_hcomp_Curve13,hash_matched,True,i32,19DFEC44 [unverified]
+g.cod26.1.0.b,2615,18DFEAB1,0,6165,7764,Sound_hcomp_Curve14,hash_matched,True,i32,18DFEAB1 [unverified]
+g.cod26.1.0.b,2618,17DFE91E,0,6165,7764,Sound_hcomp_Curve15,hash_matched,True,i32,17DFE91E [unverified]
 g.cod26.1.0.b,2621,94973A7E,0,57752,48403,Sound_hcomp_enabled,hash_matched,True,bool,Sound_hcomp_enabled [verified]
 g.cod26.1.0.b,2624,68D17E4E,0,32359,7764,InitialGameMode,hash_matched,True,string,68D17E4E [unverified]
 g.cod26.1.0.b,2627,1CBA869A,0,14695,21371,,unresolved,True,f32,1CBA869A [unverified]
@@ -888,7 +888,7 @@ g.cod26.1.0.b,2663,6C92030C,1,63988,58629,MountButtonConfig,hash_matched,True,st
 g.cod26.1.0.b,2666,D7061878,1,63988,55471,MountButtonConfigKBM,hash_matched,True,string,MountButtonConfigKBM [verified]
 g.cod26.1.0.b,2669,BFF1DEC3,0,57752,20945,MountMovementEnabledGamepad,hash_matched,True,bool,MountMovementEnabledGamepad [verified]
 g.cod26.1.0.b,2672,4685D5AC,0,57752,20945,MountMovementEnabledKBM,hash_matched,True,bool,MountMovementEnabledKBM [verified]
-g.cod26.1.0.b,2675,28B0BF82,0,10209,20945,,unresolved,True,string,28B0BF82 [unverified]
+g.cod26.1.0.b,2675,28B0BF82,0,10209,20945,MountPullAwayDelayMovementTypeGamepad,hash_matched,True,string,28B0BF82 [unverified]
 g.cod26.1.0.b,2678,D73701F9,1,26709,8284,MountPullAwayDelayTypeGamepad,hash_matched,True,string,MountPullAwayDelayTypeGamepad [verified]
 g.cod26.1.0.b,2681,D73701F9,2,43344,5221,MountPullAwayDelayTypeGamepad,hash_matched,True,string,MountPullAwayDelayTypeGamepad [verified]
 g.cod26.1.0.b,2684,043A605E,1,26709,20945,MountPullAwayDelayTypeKBM,hash_matched,True,string,MountPullAwayDelayTypeKBM [verified]
@@ -899,13 +899,13 @@ g.cod26.1.0.b,2696,3704E632,0,10209,5221,,unresolved,True,string,3704E632 [unver
 g.cod26.1.0.b,2699,3703FE0F,0,57752,20945,MountPullAwayEnabledGamepad,hash_matched,True,bool,MountPullAwayEnabledGamepad [verified]
 g.cod26.1.0.b,2702,649D6630,0,53673,11445,MountPullAwayEnabledKBM,hash_matched,True,i32,MountPullAwayEnabledKBM [verified]
 g.cod26.1.0.b,2705,A39A782B,0,57752,20945,MountPullAwayEnabledTouch,hash_matched,True,bool,MountPullAwayEnabledTouch [verified]
-g.cod26.1.0.b,2708,99234598,0,57752,48403,,unresolved,True,bool,"gamepad half of stem DF0FFD75, sibling 05EA0C7F kbm, false [unverified]"
-g.cod26.1.0.b,2711,05EA0C7F,0,57752,48403,,unresolved,True,bool,"kbm half of stem DF0FFD75, sibling 99234598 gamepad, false [unverified]"
+g.cod26.1.0.b,2708,99234598,0,57752,48403,MountReturnEnabledGamepad,hash_matched,True,bool,"gamepad half of stem DF0FFD75, sibling 05EA0C7F kbm, false [unverified]"
+g.cod26.1.0.b,2711,05EA0C7F,0,57752,48403,MountReturnEnabledKBM,hash_matched,True,bool,"kbm half of stem DF0FFD75, sibling 99234598 gamepad, false [unverified]"
 g.cod26.1.0.b,2714,B729A8B4,1,17649,20945,Rumble,hash_matched,True,bool,Rumble [verified]
 g.cod26.1.0.b,2717,708AC333,1,57752,48403,Rumble_Handheld,hash_matched,True,bool,Rumble_Handheld [verified]
 g.cod26.1.0.b,2720,EF0D9B8A,0,57752,20945,HttpDownloadTexturesEnable,hash_matched,True,bool,HttpDownloadTexturesEnable [verified]
-g.cod26.1.0.b,2723,AD3D5351,1,53916,7764,,unresolved,True,string,"gpad half of stem A189D743, sibling 52D965B9, disabled [unverified]"
-g.cod26.1.0.b,2726,52D965B9,1,53916,7764,,unresolved,True,string,"kbm half of stem A189D743, sibling AD3D5351, disabled [unverified]"
+g.cod26.1.0.b,2723,AD3D5351,1,53916,7764,TacticalADSResetBehaviorGpad,hash_matched,True,string,"gpad half of stem A189D743, sibling 52D965B9, disabled [unverified]"
+g.cod26.1.0.b,2726,52D965B9,1,53916,7764,TacticalADSResetBehaviorKBM,hash_matched,True,string,"kbm half of stem A189D743, sibling AD3D5351, disabled [unverified]"
 g.cod26.1.0.b,2729,D32022A0,1,5663,63380,ToggleTacticalADSConfig,hash_matched,True,string,ToggleTacticalADSConfig [verified]
 g.cod26.1.0.b,2732,A7138DEC,1,5663,43096,ToggleTacticalADSConfigKBM,hash_matched,True,string,ToggleTacticalADSConfigKBM [verified]
 g.cod26.1.0.b,2735,13B89782,0,54363,47620,FilmGrainAttenuation,hash_matched,True,f32,FilmGrainAttenuation [verified]

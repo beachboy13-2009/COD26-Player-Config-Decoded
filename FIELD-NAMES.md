@@ -1,9 +1,10 @@
 # Hash-matched field names
 
-738 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
+771 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
 
 | Field ID | Name | Stores and suffixes |
 |---|---|---|
+| `B2153D95` | `AcceptedEULA` | `g.cod26.1.0.b@1` |
 | `1A61A450` | `AccountVersion` | `g.cod26.1.0.b@1` |
 | `10CF77F5` | `ActiveRollAssistGpad` | `g.cod26.1.0.b@0` |
 | `4762653D` | `ActiveRollAssistKBM` | `g.cod26.1.0.b@0` |
@@ -51,6 +52,7 @@
 | `52570F22` | `AimAssistFOVScale` | `g.cod26.1.0.b@0` |
 | `43A7B8FC` | `AimAssistTouch` | `g.cod26.1.0.b@0` |
 | `D4E328E1` | `AimAssistType` | `g.cod26.1.0.b@1` |
+| `86F953E6` | `AimResponseCurveAdjustAccelValue` | `g.cod26.1.0.b@1` |
 | `8F3AF2B0` | `AimResponseCurveType` | `g.cod26.1.0.b@1` |
 | `02AE19FD` | `AirVehicleStickSensitivityMultiplier` | `g.cod26.1.0.b@1` |
 | `6722E088` | `AirVehicleTouchSensitivityMultiplier` | `g.cod26.1.0.b@0` |
@@ -59,6 +61,7 @@
 | `6BC89D5A` | `AkimboFireModeTouch` | `g.cod26.1.0.b@0` |
 | `6AE0B504` | `AllowDeathVoiceChat` | `g.cod26.1.0.b@0` |
 | `C2549714` | `AltFirePullsTriggerKBM` | `g.cod26.1.0.b@0` |
+| `B8841649` | `AlwaysBlockClanInvites` | `g.cod26.1.0.b@0` |
 | `1D21AA4B` | `AmmoCounterOpacityPercent` | `g.cod26.1.0.b@0` |
 | `09677993` | `AppearOffline` | `g.cod26.1.0.b@0` |
 | `BD36F045` | `ArachnophobiaMode` | `g.cod26.1.0.b@0` |
@@ -69,6 +72,8 @@
 | `68F63ADB` | `AutoAim` | `g.cod26.1.0.b@1` |
 | `598DCC06` | `AutoCrouchGpad` | `g.cod26.1.0.b@1` |
 | `E8580CE8` | `AutoCrouchKBM` | `g.cod26.1.0.b@1` |
+| `F2216204` | `AutoCrouchTacSprintOnlyGpad` | `g.cod26.1.0.b@1` |
+| `02403F26` | `AutoCrouchTacSprintOnlyKBM` | `g.cod26.1.0.b@1` |
 | `3B1F7E23` | `AutoCrouchTouch` | `g.cod26.1.0.b@0` |
 | `43018FFA` | `AutoDoorBashGpad` | `g.cod26.1.0.b@1` |
 | `1C74F13C` | `AutoDoorBashKbm` | `g.cod26.1.0.b@1` |
@@ -502,6 +507,9 @@
 | `64175AD9` | `MantleAssistSidewaysGamepad` | `g.cod26.1.0.b@1` |
 | `9695223E` | `MantleAssistSidewaysKBM` | `g.cod26.1.0.b@1` |
 | `2F5F4431` | `MantleAssistSidewaysTouch` | `g.cod26.1.0.b@0` |
+| `D3F2A384` | `MantleAssistTacSprintOnlyGamepad` | `g.cod26.1.0.b@1` |
+| `1426BFA3` | `MantleAssistTacSprintOnlyKBM` | `g.cod26.1.0.b@1` |
+| `346B17CC` | `MantleAssistTacSprintOnlyTouch` | `g.cod26.1.0.b@0` |
 | `F50462A1` | `MantleStanceQueueingGpad` | `g.cod26.1.0.b@0` |
 | `CF5C0649` | `MantleStanceQueueingKBM` | `g.cod26.1.0.b@0` |
 | `21AA3BA7` | `MapAssistOption` | `g.cod26.1.0.b@0` |
@@ -535,12 +543,15 @@
 | `D7061878` | `MountButtonConfigKBM` | `g.cod26.1.0.b@1` |
 | `BFF1DEC3` | `MountMovementEnabledGamepad` | `g.cod26.1.0.b@0` |
 | `4685D5AC` | `MountMovementEnabledKBM` | `g.cod26.1.0.b@0` |
+| `28B0BF82` | `MountPullAwayDelayMovementTypeGamepad` | `g.cod26.1.0.b@0` |
 | `D73701F9` | `MountPullAwayDelayTypeGamepad` | `g.cod26.1.0.b@1`, `g.cod26.1.0.b@2` |
 | `043A605E` | `MountPullAwayDelayTypeKBM` | `g.cod26.1.0.b@1`, `g.cod26.1.0.b@2` |
 | `65DC6951` | `MountPullAwayDelayTypeTouch` | `g.cod26.1.0.b@1`, `g.cod26.1.0.b@2` |
 | `3703FE0F` | `MountPullAwayEnabledGamepad` | `g.cod26.1.0.b@0` |
 | `649D6630` | `MountPullAwayEnabledKBM` | `g.cod26.1.0.b@0` |
 | `A39A782B` | `MountPullAwayEnabledTouch` | `g.cod26.1.0.b@0` |
+| `99234598` | `MountReturnEnabledGamepad` | `g.cod26.1.0.b@0` |
+| `05EA0C7F` | `MountReturnEnabledKBM` | `g.cod26.1.0.b@0` |
 | `CD3CE852` | `MouseAdsUseMonitorDistance` | `g.cod26.1.0.b@1` |
 | `4AB2B98A` | `MouseWheelDelay` | `g.cod26.1.0.b@1` |
 | `A7504DDA` | `MPTeammateOutline` | `g.cod26.1.0.b@0` |
@@ -585,6 +596,7 @@
 | `123E1F55` | `PingWheelDelayGpad` | `g.cod26.1.0.b@1`, `g.cod26.1.0.b@2` |
 | `68573C1D` | `PingWheelDelayKBM` | `g.cod26.1.0.b@1`, `g.cod26.1.0.b@2` |
 | `6ED97420` | `PlayerHudPromptsVisibility` | `g.cod26.1.0.b@0` |
+| `066CA09B` | `PlaylistDetailsHide` | `g.cod26.1.0.b@1` |
 | `1FB4D3E6` | `PlaylistID` | `g.cod26.1.0.b@1` |
 | `5B831C49` | `PrimaryFireButtonModeTouch` | `g.cod26.1.0.b@0` |
 | `9245B21C` | `PrimaryFireButtonSnapTouch` | `g.cod26.1.0.b@0` |
@@ -630,6 +642,22 @@
 | `B9CEE4D1` | `SndHitMarkerAlias` | `g.cod26.1.0.b@0` |
 | `D37301D0` | `SndHitmarkerPreset` | `g.cod26.1.0.b@0` |
 | `40EA8D9E` | `SortKillstreaksByEarned` | `g.cod26.1.0.b@1` |
+| `31C61B8C` | `Sound_hcomp_Curve0` | `g.cod26.1.0.b@0` |
+| `32C61D1F` | `Sound_hcomp_Curve1` | `g.cod26.1.0.b@0` |
+| `1CDFF0FD` | `Sound_hcomp_Curve10` | `g.cod26.1.0.b@0` |
+| `1BDFEF6A` | `Sound_hcomp_Curve11` | `g.cod26.1.0.b@0` |
+| `1ADFEDD7` | `Sound_hcomp_Curve12` | `g.cod26.1.0.b@0` |
+| `19DFEC44` | `Sound_hcomp_Curve13` | `g.cod26.1.0.b@0` |
+| `18DFEAB1` | `Sound_hcomp_Curve14` | `g.cod26.1.0.b@0` |
+| `17DFE91E` | `Sound_hcomp_Curve15` | `g.cod26.1.0.b@0` |
+| `33C61EB2` | `Sound_hcomp_Curve2` | `g.cod26.1.0.b@0` |
+| `34C62045` | `Sound_hcomp_Curve3` | `g.cod26.1.0.b@0` |
+| `2DC61540` | `Sound_hcomp_Curve4` | `g.cod26.1.0.b@0` |
+| `2EC616D3` | `Sound_hcomp_Curve5` | `g.cod26.1.0.b@0` |
+| `2FC61866` | `Sound_hcomp_Curve6` | `g.cod26.1.0.b@0` |
+| `30C619F9` | `Sound_hcomp_Curve7` | `g.cod26.1.0.b@0` |
+| `39C62824` | `Sound_hcomp_Curve8` | `g.cod26.1.0.b@0` |
+| `3AC629B7` | `Sound_hcomp_Curve9` | `g.cod26.1.0.b@0` |
 | `94973A7E` | `Sound_hcomp_enabled` | `g.cod26.1.0.b@0` |
 | `67BBC2FE` | `SoundControllerSpeakerEnabled` | `g.cod26.1.0.b@0` |
 | `6B8A3BF8` | `SprintAfterSlideGpad` | `g.cod26.1.0.b@1`, `g.cod26.pm.1.0.b@0` |
@@ -659,12 +687,15 @@
 | `5ED27625` | `SwimDiveFromNonSprintGamepad` | `g.cod26.1.0.b@1` |
 | `677CE9E2` | `SwimDiveFromNonSprintKBM` | `g.cod26.1.0.b@1` |
 | `B8AF9E7F` | `TacticalADSGamepadSensitivityMultiplier` | `g.cod26.1.0.b@1` |
+| `AD3D5351` | `TacticalADSResetBehaviorGpad` | `g.cod26.1.0.b@1` |
+| `52D965B9` | `TacticalADSResetBehaviorKBM` | `g.cod26.1.0.b@1` |
 | `71618A92` | `TacticalSprintGpad` | `g.cod26.1.0.b@1`, `g.cod26.pm.1.0.b@0` |
 | `FE942404` | `TacticalSprintKBM` | `g.cod26.1.0.b@1`, `g.cod26.pm.1.0.b@0` |
 | `486BAB24` | `TakeCoverWarnings` | `g.cod26.1.0.b@0` |
 | `21CD51FF` | `TargetAssist` | `g.cod26.1.0.b@1` |
 | `8106F3B8` | `TargetHorizontalFoVSp` | `g.cod26.1.0.l.b@0`, `g.cod26.pm.1.0.l.b@0` |
 | `974CFD02` | `TelemetryScale` | `g.cod26.1.0.b@0` |
+| `2B1C307D` | `TextChatAlertSound` | `g.cod26.1.0.b@0` |
 | `31739CC1` | `TextChatEnabled` | `g.cod26.1.0.b@0`, `g.cod26.1.0.b@1` |
 | `8338F2E0` | `TextChatFontSizeIndex` | `g.cod26.1.0.b@0` |
 | `F05DFAB7` | `TextChatFontSizeIndex_Handheld` | `g.cod26.1.0.b@0` |
@@ -706,6 +737,8 @@
 | `D32022A0` | `ToggleTacticalADSConfig` | `g.cod26.1.0.b@1` |
 | `A7138DEC` | `ToggleTacticalADSConfigKBM` | `g.cod26.1.0.b@1` |
 | `CDB433EF` | `ToggleTooltipEnable` | `g.cod26.1.0.b@0` |
+| `623576FB` | `ToggleUseInteractEnableGpad` | `g.cod26.1.0.b@0` |
+| `F8CC6E93` | `ToggleUseInteractEnableKBM` | `g.cod26.1.0.b@0` |
 | `834CAB81` | `TwitchIdentityEnabled` | `g.cod26.1.0.b@0` |
 | `B7B9D920` | `UseAnonymization` | `g.cod26.1.0.b@0` |
 | `11FA6C9A` | `UseAnonymizationSelf` | `g.cod26.1.0.b@0` |

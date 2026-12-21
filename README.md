@@ -2,13 +2,29 @@
 
 A community-maintained, read-only reference for the Call of Duty COD26 player configuration format, including names, field IDs, and the owner's sanitized decoded profile snapshot (2026-12-19).
 
-**Download the full original sanitized research archive:** [player.26.zip](player.26.zip). Its checksum is in [SHA256SUMS](SHA256SUMS). The original 37-file archive is included byte for byte, and its complete directory tree is expanded here for browsing.
+**[Download the full original sanitized research archive](player.26.zip)**. Its checksum is in [SHA256SUMS](SHA256SUMS). The original 37-file archive is included byte for byte, and its complete directory tree is expanded here for browsing.
 
 ## Latest decoding results
 
 [Read the updated profiles](decoded/) · [See the new matches and evidence](PROGRESS.md) · [Browse the unresolved IDs](UNRESOLVED.md)
 
-The December 20 pass adds **100 distinct names** across 103 records. The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
+The December 20 pass adds **133 distinct names** across 136 records. The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
+
+### Read the files
+
+- [Updated main COD26 profile](decoded/g.cod26.1.0.b.txt) · [PM](decoded/g.cod26.pm.1.0.b.txt) · [Local](decoded/g.cod26.1.0.l.b.txt) · [Local PM](decoded/g.cod26.pm.1.0.l.b.txt)
+- [Favorites](decoded/favorites.md) · [Presets](decoded/presets.md) · [Menu ID directory](menu-ids.csv) · [Menu format notes](MENU-FORMAT.md)
+- [Offline binary reader](read_profile.py) · [Verification script](verify.py)
+
+With Python 3.9 or newer, run these commands from a local checkout. The first command prints the included COD25 profile in readable form. The second reads the COD25 favorites. The third checks the reference files.
+
+```sh
+python read_profile.py player.26/ACCOUNT/g.cod25.1.0.b0
+python read_profile.py player.26/ACCOUNT/favoritesettings.cod25.2.cdb
+python verify.py
+```
+
+The reader accepts offline copies of the observed COD25 and COD26 binary profiles and supported favorite and preset stores. Add `--json` for record metadata. It prints to standard output. Keep any unsanitized output private. The COD25 reader also uses [27 additional COD25 names](cod25-additional-names.csv). It can label 1,674 of 2,000 COD25 records across both saved slots, counting repeated fields in each file. The COD26 files inside the archive are already text, so open those directly.
 
 ## Browse the original snapshot
 - [Main profile (g.cod26.1.0.b)](player.26/ACCOUNT/g.cod26.1.0.b)
@@ -17,7 +33,7 @@ The December 20 pass adds **100 distinct names** across 103 records. The origina
 - [System configuration](player.26/s.1.0.cod26.txt)
 - [Full archive documentation](player.26/README.md) and [redaction notes](player.26/REDACTIONS.md)
 
-The COD26 profile files retain their original names but are human-readable research representations, not game-ready binary files.
+The COD26 profile files retain their original names but are human-readable research representations, and cannot be installed as game profiles.
 
 ## Field ID directory
 
@@ -25,11 +41,11 @@ The COD26 profile files retain their original names but are human-readable resea
 
 | Store | Records | Hash-matched names | Unresolved names |
 |---|---:|---:|---:|
-| Main profile | 916 | 762 | 154 |
+| Main profile | 916 | 795 | 121 |
 | PM profile | 34 | 31 | 3 |
 | Local main profile | 2 | 1 | 1 |
 | Local PM profile | 1 | 1 | 0 |
-| **Total** | **953** | **795** | **158** |
+| **Total** | **953** | **828** | **125** |
 
 The field map is one row per record, including repeated IDs with different suffixes or stores. All 953 record IDs, suffixes and descriptor pairs were cross-checked against an earlier supplied binary snapshot. A name is marked hash-matched only when its lowercase FNV-1a-32 hash matches the observed record ID. This supports the spelling, but it does not establish a setting's runtime behavior. Unmatched candidate names remain explicitly unresolved.
 

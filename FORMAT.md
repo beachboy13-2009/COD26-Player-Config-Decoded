@@ -31,7 +31,7 @@ For example, `field_id("ViewHorzSensitivity")` returns `3FBBBA5C`. Hash collisio
 
 - `store` and `line` locate the assignment within the corresponding expanded archive member.
 - `id_hex`, `suffix`, `descriptor_a`, and `descriptor_b` identify the record.
-- `name_status` is either `hash_matched` or `unresolved`. For hex-keyed rows, a source comment's verified name is accepted only if it actually hashes to the ID.
+- `name_status` is either `hash_matched` or `unresolved`. Hex-keyed rows can acquire a matching name through an earlier comment or a later candidate check. The original comment stays unchanged. See [decoding progress](PROGRESS.md) for evidence.
 - `earlier_binary_key_and_descriptors_match` records a direct cross-check against the supplied earlier binary snapshot. All 953 records match.
 - `earlier_binary_type` records the payload type in that snapshot.
 - `source_comment` preserves the commentary in the sanitized archive. This may include unverified proposals, not established names.

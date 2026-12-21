@@ -1,8 +1,8 @@
 // COD26 read-only profile view. Each record retains its ID, suffix, descriptors and snapshot value.
 // A hash match checks the name only. Original capitalization is unknown.
 
-// B2153D95 [unresolved] bool
-B2153D95@1;17649;48403 = false
+// B2153D95 [hash matched] bool
+AcceptedEULA@1;17649;48403 = false
 
 // 1A61A450 [hash matched] i32
 AccountVersion@1;6165;7764 = 0
@@ -127,8 +127,8 @@ AimAssistTouch@0;57752;20945 = true
 // D4E328E1 [hash matched] string
 AimAssistType@1;42127;11445 = standard
 
-// 86F953E6 [unresolved] f32
-86F953E6@1;6996;21371 = 0.86
+// 86F953E6 [hash matched] f32
+AimResponseCurveAdjustAccelValue@1;6996;21371 = 0.86
 
 // 8F3AF2B0 [hash matched] string
 AimResponseCurveType@1;16020;11445 = STANDARD // seen: STANDARD // historical: STANDARD, LINEAR, DYNAMIC
@@ -154,8 +154,8 @@ AllowDeathVoiceChat@0;57752;48403 = false
 // C2549714 [hash matched] bool
 AltFirePullsTriggerKBM@0;57752;20945 = true
 
-// B8841649 [unresolved] bool
-B8841649@0;57752;48403 = false
+// B8841649 [hash matched] bool
+AlwaysBlockClanInvites@0;57752;48403 = false
 
 // 1D21AA4B [hash matched] f32
 AmmoCounterOpacityPercent@0;27912;56539 = 100
@@ -187,11 +187,11 @@ AutoCrouchGpad@1;17649;48403 = false
 // E8580CE8 [hash matched] bool
 AutoCrouchKBM@1;17649;48403 = true
 
-// F2216204 [unresolved] bool
-F2216204@1;17649;48403 = false
+// F2216204 [hash matched] bool
+AutoCrouchTacSprintOnlyGpad@1;17649;48403 = false
 
-// 02403F26 [unresolved] bool
-02403F26@1;17649;48403 = false
+// 02403F26 [hash matched] bool
+AutoCrouchTacSprintOnlyKBM@1;17649;48403 = false
 
 // 3B1F7E23 [hash matched] bool
 AutoCrouchTouch@0;57752;20945 = true
@@ -1381,14 +1381,14 @@ MantleAssistSidewaysKBM@1;17649;48403 = true
 // 2F5F4431 [hash matched] bool
 MantleAssistSidewaysTouch@0;57752;48403 = false
 
-// D3F2A384 [unresolved] bool
-D3F2A384@1;17649;48403 = false
+// D3F2A384 [hash matched] bool
+MantleAssistTacSprintOnlyGamepad@1;17649;48403 = false
 
-// 1426BFA3 [unresolved] bool
-1426BFA3@1;17649;48403 = false
+// 1426BFA3 [hash matched] bool
+MantleAssistTacSprintOnlyKBM@1;17649;48403 = false
 
-// 346B17CC [unresolved] bool
-346B17CC@0;57752;48403 = false
+// 346B17CC [hash matched] bool
+MantleAssistTacSprintOnlyTouch@0;57752;48403 = false
 
 // F50462A1 [hash matched] bool
 MantleStanceQueueingGpad@0;57752;20945 = true
@@ -1630,8 +1630,8 @@ PingWheelDelayKBM@2;18516;43096 = default
 // 6ED97420 [hash matched] i32
 PlayerHudPromptsVisibility@0;6165;7764 = 0
 
-// 066CA09B [unresolved] bool
-066CA09B@1;57752;48403 = true
+// 066CA09B [hash matched] bool
+PlaylistDetailsHide@1;57752;48403 = true
 
 // 1FB4D3E6 [hash matched] i32
 PlaylistID@1;18684;7764 = 314
@@ -1972,8 +1972,8 @@ TakeCoverWarnings@0;6165;59387 = -1
 // 21CD51FF [hash matched] bool
 TargetAssist@1;17649;20945 = true
 
-// 2B1C307D [unresolved] bool
-2B1C307D@0;57752;20945 = true
+// 2B1C307D [hash matched] bool
+TextChatAlertSound@0;57752;20945 = true
 
 // 31739CC1 [hash matched] bool
 TextChatEnabled@0;57752;20945 = true
@@ -2089,11 +2089,11 @@ ToggleStaminaBar@0;57752;20945 = true
 // CDB433EF [hash matched] bool
 ToggleTooltipEnable@0;57752;20945 = true
 
-// 623576FB [unresolved] bool
-623576FB@0;57752;48403 = false
+// 623576FB [hash matched] bool
+ToggleUseInteractEnableGpad@0;57752;48403 = false
 
-// F8CC6E93 [unresolved] bool
-F8CC6E93@0;57752;48403 = false
+// F8CC6E93 [hash matched] bool
+ToggleUseInteractEnableKBM@0;57752;48403 = false
 
 // 670F8911 [unresolved] bool
 670F8911@0;57752;48403 = false
@@ -2566,53 +2566,53 @@ TextChatFontSizeIndex_Handheld@0;60079;11445 = 1
 // 25FB84E2 [hash matched] f32
 TextScaling_Handheld@0;22435;41424 = 1.4
 
-// 31C61B8C [unresolved] i32
-31C61B8C@0;6165;7764 = 0
+// 31C61B8C [hash matched] i32
+Sound_hcomp_Curve0@0;6165;7764 = 0
 
-// 32C61D1F [unresolved] i32
-32C61D1F@0;6165;7764 = 0
+// 32C61D1F [hash matched] i32
+Sound_hcomp_Curve1@0;6165;7764 = 0
 
-// 33C61EB2 [unresolved] i32
-33C61EB2@0;6165;7764 = 0
+// 33C61EB2 [hash matched] i32
+Sound_hcomp_Curve2@0;6165;7764 = 0
 
-// 34C62045 [unresolved] i32
-34C62045@0;6165;7764 = 0
+// 34C62045 [hash matched] i32
+Sound_hcomp_Curve3@0;6165;7764 = 0
 
-// 2DC61540 [unresolved] i32
-2DC61540@0;6165;7764 = 0
+// 2DC61540 [hash matched] i32
+Sound_hcomp_Curve4@0;6165;7764 = 0
 
-// 2EC616D3 [unresolved] i32
-2EC616D3@0;6165;7764 = 0
+// 2EC616D3 [hash matched] i32
+Sound_hcomp_Curve5@0;6165;7764 = 0
 
-// 2FC61866 [unresolved] i32
-2FC61866@0;6165;7764 = 0
+// 2FC61866 [hash matched] i32
+Sound_hcomp_Curve6@0;6165;7764 = 0
 
-// 30C619F9 [unresolved] i32
-30C619F9@0;6165;7764 = 0
+// 30C619F9 [hash matched] i32
+Sound_hcomp_Curve7@0;6165;7764 = 0
 
-// 39C62824 [unresolved] i32
-39C62824@0;6165;7764 = 0
+// 39C62824 [hash matched] i32
+Sound_hcomp_Curve8@0;6165;7764 = 0
 
-// 3AC629B7 [unresolved] i32
-3AC629B7@0;6165;7764 = 0
+// 3AC629B7 [hash matched] i32
+Sound_hcomp_Curve9@0;6165;7764 = 0
 
-// 1CDFF0FD [unresolved] i32
-1CDFF0FD@0;6165;7764 = 0
+// 1CDFF0FD [hash matched] i32
+Sound_hcomp_Curve10@0;6165;7764 = 0
 
-// 1BDFEF6A [unresolved] i32
-1BDFEF6A@0;6165;7764 = 0
+// 1BDFEF6A [hash matched] i32
+Sound_hcomp_Curve11@0;6165;7764 = 0
 
-// 1ADFEDD7 [unresolved] i32
-1ADFEDD7@0;6165;7764 = 0
+// 1ADFEDD7 [hash matched] i32
+Sound_hcomp_Curve12@0;6165;7764 = 0
 
-// 19DFEC44 [unresolved] i32
-19DFEC44@0;6165;7764 = 0
+// 19DFEC44 [hash matched] i32
+Sound_hcomp_Curve13@0;6165;7764 = 0
 
-// 18DFEAB1 [unresolved] i32
-18DFEAB1@0;6165;7764 = 0
+// 18DFEAB1 [hash matched] i32
+Sound_hcomp_Curve14@0;6165;7764 = 0
 
-// 17DFE91E [unresolved] i32
-17DFE91E@0;6165;7764 = 0
+// 17DFE91E [hash matched] i32
+Sound_hcomp_Curve15@0;6165;7764 = 0
 
 // 94973A7E [hash matched] bool
 Sound_hcomp_enabled@0;57752;48403 = false
@@ -2668,8 +2668,8 @@ MountMovementEnabledGamepad@0;57752;20945 = true
 // 4685D5AC [hash matched] bool
 MountMovementEnabledKBM@0;57752;20945 = true
 
-// 28B0BF82 [unresolved] string
-28B0BF82@0;10209;20945 = instant
+// 28B0BF82 [hash matched] string
+MountPullAwayDelayMovementTypeGamepad@0;10209;20945 = instant
 
 // D73701F9 [hash matched] string
 MountPullAwayDelayTypeGamepad@1;26709;8284 = medium
@@ -2701,11 +2701,11 @@ MountPullAwayEnabledKBM@0;53673;11445 = 1 // 0 to 1
 // A39A782B [hash matched] bool
 MountPullAwayEnabledTouch@0;57752;20945 = true
 
-// 99234598 [unresolved] bool
-99234598@0;57752;48403 = false
+// 99234598 [hash matched] bool
+MountReturnEnabledGamepad@0;57752;48403 = false
 
-// 05EA0C7F [unresolved] bool
-05EA0C7F@0;57752;48403 = false
+// 05EA0C7F [hash matched] bool
+MountReturnEnabledKBM@0;57752;48403 = false
 
 // B729A8B4 [hash matched] bool
 Rumble@1;17649;20945 = false
@@ -2716,11 +2716,11 @@ Rumble_Handheld@1;57752;48403 = false
 // EF0D9B8A [hash matched] bool
 HttpDownloadTexturesEnable@0;57752;20945 = true
 
-// AD3D5351 [unresolved] string
-AD3D5351@1;53916;7764 = disabled
+// AD3D5351 [hash matched] string
+TacticalADSResetBehaviorGpad@1;53916;7764 = disabled
 
-// 52D965B9 [unresolved] string
-52D965B9@1;53916;7764 = disabled
+// 52D965B9 [hash matched] string
+TacticalADSResetBehaviorKBM@1;53916;7764 = disabled
 
 // D32022A0 [hash matched] string
 ToggleTacticalADSConfig@1;5663;63380 = ads_dpad_down
