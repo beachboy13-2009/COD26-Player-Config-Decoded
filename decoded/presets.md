@@ -40,14 +40,14 @@ Each populated entry has an eight-byte little-endian menu ID and one raw code by
 
 | Slot | Offset | ID | Code | Token | Evidence |
 |---:|---:|---|---:|---|---|
-| 1 | 338 | `6F55DD06BFB917C2` | 1 | `redeployment` | updates suffix |
-| 2 | 347 | `480C76C3F21B03F6` | 1 | `killstreak_warnings` | updates suffix |
-| 3 | 356 | `160DA95D2444AB04` | 1 | `circle_movement` | updates suffix |
-| 4 | 365 | `14000EA9EFEC7A31` | 1 | `resurgence` | updates suffix |
-| 5 | 374 | `3AB6D7BDCE1338E2` | 1 | `plunder` | updates suffix |
-| 6 | 383 | `5B945CB2198B6AE8` | 1 | `gulag` | updates suffix |
-| 7 | 392 | `05EC4ADEF4A4C963` | 1 | `contracts` | updates suffix |
-| 8 | 401 | `0F3D9811FD3F989F` | 1 | `public_events` | updates suffix |
+| 1 | 338 | `6F55DD06BFB917C2` | 1 | `splashes_update_category_redeployment` | menu name |
+| 2 | 347 | `480C76C3F21B03F6` | 1 | `splashes_update_category_killstreak_warnings` | menu name |
+| 3 | 356 | `160DA95D2444AB04` | 1 | `splashes_update_category_circle_movement` | menu name |
+| 4 | 365 | `14000EA9EFEC7A31` | 1 | `splashes_update_category_resurgence` | menu name |
+| 5 | 374 | `3AB6D7BDCE1338E2` | 1 | `splashes_update_category_plunder` | menu name |
+| 6 | 383 | `5B945CB2198B6AE8` | 1 | `splashes_update_category_gulag` | menu name |
+| 7 | 392 | `05EC4ADEF4A4C963` | 1 | `splashes_update_category_contracts` | menu name |
+| 8 | 401 | `0F3D9811FD3F989F` | 1 | `splashes_update_category_public_events` | menu name |
 
 ## Quality
 
@@ -82,18 +82,18 @@ Each populated entry has an eight-byte little-endian menu ID and one raw code by
 
 | Slot | Offset | ID | Code | Token | Evidence |
 |---:|---:|---|---:|---|---|
-| 1 | 838 | `1BF20EEE37C9AF08` | 1 | `downs_mp` | callouts suffix |
+| 1 | 838 | `1BF20EEE37C9AF08` | 1 | `splashes_callout_category_downs_mp` | menu name |
 
 ## Callouts B
 
 | Slot | Offset | ID | Code | Token | Evidence |
 |---:|---:|---|---:|---|---|
-| 1 | 929 | `546C3E39AEE53C48` | 1 | `special_pickups` | callouts suffix |
-| 2 | 938 | `0E6EC52E178DF86F` | 1 | `revives` | callouts suffix |
-| 3 | 947 | `4A9EC958D5AF1275` | 1 | `gulag` | callouts suffix |
-| 4 | 956 | `18D7ACC9F81DD1E5` | 1 | `eliminations` | callouts suffix |
-| 5 | 965 | `623E02108BE328DD` | 1 | `redeployment` | callouts suffix |
-| 6 | 974 | `1BA710EE3789C6F4` | 1 | `downs_wz` | callouts suffix |
-| 7 | 983 | `266DC915939B7DD5` | 1 | `killstreak_use` | callouts suffix |
-| 8 | 992 | `736396CCDC5EC51E` | 1 | `contracts` | callouts suffix |
+| 1 | 929 | `546C3E39AEE53C48` | 1 | `splashes_callout_category_special_pickups` | menu name |
+| 2 | 938 | `0E6EC52E178DF86F` | 1 | `splashes_callout_category_revives` | menu name |
+| 3 | 947 | `4A9EC958D5AF1275` | 1 | `splashes_callout_category_gulag` | menu name |
+| 4 | 956 | `18D7ACC9F81DD1E5` | 1 | `splashes_callout_category_eliminations` | menu name |
+| 5 | 965 | `623E02108BE328DD` | 1 | `splashes_callout_category_redeployment` | menu name |
+| 6 | 974 | `1BA710EE3789C6F4` | 1 | `splashes_callout_category_downs_wz` | menu name |
+| 7 | 983 | `266DC915939B7DD5` | 1 | `splashes_callout_category_killstreak_use` | menu name |
+| 8 | 992 | `736396CCDC5EC51E` | 1 | `splashes_callout_category_contracts` | menu name |
 

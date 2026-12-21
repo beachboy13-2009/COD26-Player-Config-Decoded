@@ -33,3 +33,15 @@ A114EC8F,VehicleControlOptionIndex,2
 49291C49,ztronEnablePersistentRoundIndicator,2
 4B01A5E9,ztronEnableRemainingEnemy,2
 50B65B9D,ztronEnableScalePlayerHUD,2
+0D476338,ZtronEnableTextBubble,2
+51A0DC03,WallDiveBehaviorGpad,2
+66B431DB,HudScale_mp_Handheld,2
+69DB6A0B,WallDiveBehaviorKBM,2
+72575C0A,ZtronEnableAltFieldUpgradeMapping,2
+805713F5,ZtronEnableCrabTutorial,2
+81DDCA54,TextChatSoundFeedback,2
+920D494F,HudScale_Ob_Handheld,2
+C09F1DD3,ZtronEnablePickupDialogue,2
+C132AD82,ZtronEnableWeaponIndicator,2
+E112E463,HudScale_Zm_Handheld,2
+FBEDBA78,ZtronEnableTextHints,2

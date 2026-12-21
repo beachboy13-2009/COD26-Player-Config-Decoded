@@ -70,10 +70,21 @@ def verify():
                 totals["unresolved"] += 1
     check(not (unresolved & named.keys()), "A known name is missing in another store")
     names, lookup = read_profile.dictionary()
+    splash = {r["id_hex"]: (r["suffix"], r["descriptor_a"], r["descriptor_b"], r["earlier_binary_type"])
+              for r in records if r["store"] == "g.cod26.1.0.b"
+              and (r["name"] or "").startswith(("splashes_", "callout_splash_"))
+              and r["earlier_binary_type"] in ("i32","bool")}
+    check(len(splash) >= 25, "Missing splash profile entries")
     historical = []
     for member, data in files.items():
         if re.search(r"g\.cod25.*\.b[01]$", member):
-            historical.extend(read_profile.profile(data, names))
+            parsed = read_profile.profile(data, names)
+            historical.extend(parsed)
+            if re.search(r"g[.]cod25[.]1[.]0[.]b[01]$", member):
+                signatures = {r["id_hex"]: (r["suffix"], r["descriptor_a"], r["descriptor_b"], r["kind"])
+                              for r in parsed if r["id_hex"] in splash and r["section"] == 1
+                              and r["suffix"] == 0}
+                check(signatures == splash, f"Legacy splash signatures differ in {member}")
     check(len(historical) == 2000, "COD25 record count differs")
     counts = Counter(r["id_hex"] for r in historical)
     with (ROOT / "cod25-additional-names.csv").open(encoding="utf-8", newline="") as f:
@@ -106,14 +117,17 @@ def verify():
     print(f"{len(evidence)} source evidence rows checked")
     with (ROOT / "menu-ids.csv").open(encoding="utf-8", newline="") as f:
         catalog = list(csv.DictReader(f))
+    for family, state in (("updates", "357A8AA178720C50"), ("callouts", "6C7D5583EF583E9F")):
+        check(read_profile.menu_id("", family) == state, f"Invalid prefix for {family}")
     for version in ("COD25", "COD26"):
         for category, prefix in (("favorites", "favoritesettings"), ("presets", "settingspresets")):
             selected = [r for r in catalog if r["version"] == version and r["store"] == category]
             check(len({r["offset"] for r in selected}) == len(selected), "Duplicate slot")
             for row in selected:
                 key = row["id_hex"]
-                if row["token"]:
-                    check(read_profile.menu_id(row["token"], row["namespace"]) == key, f"Menu ID mismatch: {key}")
+                check(row["namespace"] == "menu" and row["token"] and row["status"] == "name_match",
+                      f"Missing full menu name: {key}")
+                check(read_profile.menu_id(row["token"]) == key, f"Menu ID mismatch: {key}")
             if version == "COD25":
                 raw = files[f"player.26/ACCOUNT/{prefix}.cod25.2.cdb"]
                 actual = [r for r in read_profile.menu(raw, lookup) if r["status"] != "empty"]
@@ -123,7 +137,6 @@ def verify():
                         check(str(a.get(col, "")) == b[col], f"COD25 {category} column mismatch: {col}")
             else:
                 check(len(selected) == (28 if category == "favorites" else 63), "COD26 catalog length")
-                check(all(r["token"] for r in selected), "Expected a COD26 name or suffix")
     # Validate the literal source-reference directory against the public ID maps.
     by_menu = {}
     for row in catalog:

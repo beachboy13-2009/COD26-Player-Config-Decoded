@@ -8,7 +8,7 @@ A community-maintained, read-only reference for the Call of Duty COD26 player co
 
 [Read the updated profiles](decoded/) · [See the new matches and evidence](PROGRESS.md) · [Browse the unresolved IDs](UNRESOLVED.md)
 
-The December 20–21 passes add **141 distinct names** across 144 records. See [external reference findings](UPSTREAM-REFERENCES.md) and the [source evidence index](upstream-field-evidence.csv). The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
+The updated directory covers **875 of 953 COD26 records (91.82%)**. It adds 36 hash-matched names across 39 records since `9751cbb`. The menu directory now contains full tokens for all 250 populated entries across both titles. See [external reference findings](UPSTREAM-REFERENCES.md) and the [source evidence index](upstream-field-evidence.csv). The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
 
 ### Read the files
 
@@ -24,7 +24,7 @@ python read_profile.py player.26/ACCOUNT/favoritesettings.cod25.2.cdb
 python verify.py
 ```
 
-The reader accepts offline copies of the observed COD25 and COD26 binary profiles and supported favorite and preset stores. Add `--json` for record metadata. It prints to standard output. Keep any unsanitized output private. The COD25 reader also uses [34 additional COD25 names](cod25-additional-names.csv). It can label 1,704 of 2,000 COD25 records across both saved slots, counting repeated fields in each file. The COD26 files inside the archive are already text, so open those directly.
+The reader accepts offline copies of the observed COD25 and COD26 binary profiles and supported favorite and preset stores. Add `--json` for record metadata. It prints to standard output. Keep any unsanitized output private. The COD25 reader also uses [46 additional COD25 names](cod25-additional-names.csv). It can label 1,806 of 2,000 COD25 records across both saved slots, counting repeated fields in each file. The COD26 files inside the archive are already text, so open those directly.
 
 ### Reference research tools
 
@@ -46,11 +46,11 @@ The COD26 profile files retain their original names but are human-readable resea
 
 | Store | Records | Hash-matched names | Unresolved names |
 |---|---:|---:|---:|
-| Main profile | 916 | 803 | 113 |
+| Main profile | 916 | 842 | 74 |
 | PM profile | 34 | 31 | 3 |
 | Local main profile | 2 | 1 | 1 |
 | Local PM profile | 1 | 1 | 0 |
-| **Total** | **953** | **836** | **117** |
+| **Total** | **953** | **875** | **78** |
 
 The field map is one row per record, including repeated IDs with different suffixes or stores. All 953 record IDs, suffixes and descriptor pairs were cross-checked against an earlier supplied binary snapshot. A name is marked hash-matched only when its lowercase FNV-1a-32 hash matches the observed record ID. This supports the spelling, but it does not establish a setting's runtime behavior. Unmatched candidate names remain explicitly unresolved.
 

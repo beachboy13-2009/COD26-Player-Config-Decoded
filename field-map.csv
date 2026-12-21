@@ -71,8 +71,8 @@ g.cod26.1.0.b,212,9B151877,1,17649,48403,AutoDoorPeekGpad,hash_matched,True,bool
 g.cod26.1.0.b,215,0F5BE31F,1,17649,48403,AutoDoorPeekKBM,hash_matched,True,bool,AutoDoorPeekKBM [verified]
 g.cod26.1.0.b,218,C0212788,0,57752,48403,AutoDoorPeekTouch,hash_matched,True,bool,AutoDoorPeekTouch [verified]
 g.cod26.1.0.b,221,60CAE15E,0,57752,48403,,unresolved,True,bool,60CAE15E [unverified]
-g.cod26.1.0.b,224,D5E7CBAD,0,57752,20945,,unresolved,True,bool,"gpad half of stem 6F5AE62F, sibling 31AE0BC5, true [unverified]"
-g.cod26.1.0.b,227,31AE0BC5,0,57752,20945,,unresolved,True,bool,"kbm half of stem 6F5AE62F, sibling D5E7CBAD, true [unverified]"
+g.cod26.1.0.b,224,D5E7CBAD,0,57752,20945,AutoFireAtEnemyEquipmentGpad,hash_matched,True,bool,"gpad half of stem 6F5AE62F, sibling 31AE0BC5, true [unverified]"
+g.cod26.1.0.b,227,31AE0BC5,0,57752,20945,AutoFireAtEnemyEquipmentKBM,hash_matched,True,bool,"kbm half of stem 6F5AE62F, sibling D5E7CBAD, true [unverified]"
 g.cod26.1.0.b,230,EDE6DC3C,0,57752,48403,AutoFireAtEnemyVehicles,hash_matched,True,bool,"base of stem EDE6DC3C, siblings 341407A6 gpad, 54F4A708 kbm, false [unverified]"
 g.cod26.1.0.b,233,341407A6,0,57752,20945,AutoFireAtEnemyVehiclesGpad,hash_matched,True,bool,"gpad of stem EDE6DC3C, siblings 54F4A708 kbm, EDE6DC3C base, true [unverified]"
 g.cod26.1.0.b,236,54F4A708,0,57752,20945,AutoFireAtEnemyVehiclesKBM,hash_matched,True,bool,"kbm of stem EDE6DC3C, siblings 341407A6 gpad, EDE6DC3C base, true [unverified]"
@@ -138,10 +138,10 @@ g.cod26.1.0.b,413,D1BADC9A,0,57752,20945,BRSquadmateOutline,hash_matched,True,bo
 g.cod26.1.0.b,416,FBEB5783,0,57752,20945,,unresolved,True,bool,FBEB5783 [unverified]
 g.cod26.1.0.b,419,EE754A3B,1,17649,48403,BumperPingEnabled,hash_matched,True,bool,BumperPingEnabled [verified]
 g.cod26.1.0.b,422,C52E0613,0,60079,7764,CalloutFontSize,hash_matched,True,i32,CalloutFontSize [verified]
-g.cod26.1.0.b,425,BB87574C,0,57752,20945,,unresolved,True,bool,BB87574C [unverified]
-g.cod26.1.0.b,428,99721E2B,0,53673,11445,,unresolved,True,i32,99721E2B [unverified]
-g.cod26.1.0.b,431,5002CB52,0,57752,20945,,unresolved,True,bool,5002CB52 [unverified]
-g.cod26.1.0.b,434,1666A016,0,60079,7764,,unresolved,True,i32,1666A016 [unverified]
+g.cod26.1.0.b,425,BB87574C,0,57752,20945,callout_splash_callout_messaging_toggle,hash_matched,True,bool,BB87574C [unverified]
+g.cod26.1.0.b,428,99721E2B,0,53673,11445,callout_splash_category_down_dropdown,hash_matched,True,i32,99721E2B [unverified]
+g.cod26.1.0.b,431,5002CB52,0,57752,20945,callout_splash_category_down_toggle,hash_matched,True,bool,5002CB52 [unverified]
+g.cod26.1.0.b,434,1666A016,0,60079,7764,callout_splash_visibility_preset,hash_matched,True,i32,1666A016 [unverified]
 g.cod26.1.0.b,437,09853B86,0,63540,21371,CamMovementMotionSickness,hash_matched,True,f32,CamMovementMotionSickness [verified]
 g.cod26.1.0.b,440,86BD8FF8,0,63540,21371,CamMovementThirdPersonMotionSickness,hash_matched,True,f32,CamMovementThirdPersonMotionSickness [verified]
 g.cod26.1.0.b,443,1376397B,0,57752,20945,,unresolved,True,bool,1376397B [unverified]
@@ -155,8 +155,8 @@ g.cod26.1.0.b,464,972F0E83,2,34190,7764,CenterDotScale,hash_matched,True,string,
 g.cod26.1.0.b,467,BF1E9986,0,57752,48403,CenterScoreboard,hash_matched,True,bool,CenterScoreboard [verified]
 g.cod26.1.0.b,470,B6E9F674,0,6165,11445,ChatProfanityFilterEnabled,hash_matched,True,i32,ChatProfanityFilterEnabled [verified]
 g.cod26.1.0.b,473,BA562D5D,1,17649,20945,CloseInventoryOnSprintEnabled,hash_matched,True,bool,CloseInventoryOnSprintEnabled [verified]
-g.cod26.1.0.b,476,EF0CC5DE,0,6165,7764,,unresolved,True,i32,EF0CC5DE [unverified]
-g.cod26.1.0.b,479,506B9FD7,0,56923,35888,,unresolved,True,string,506B9FD7 [unverified]
+g.cod26.1.0.b,476,EF0CC5DE,0,6165,7764,codeOfConductAcceptedVersion,hash_matched,True,i32,EF0CC5DE [unverified]
+g.cod26.1.0.b,479,506B9FD7,0,56923,35888,codHQLastPlayedGame,hash_matched,True,string,506B9FD7 [unverified]
 g.cod26.1.0.b,482,DA6B5EE3,0,54363,7764,CollapsedChatHudBgOpacity,hash_matched,True,f32,CollapsedChatHudBgOpacity [verified]
 g.cod26.1.0.b,485,DDFAD98D,0,54363,40397,CollapsedChatMenuBgOpacity,hash_matched,True,f32,CollapsedChatMenuBgOpacity [verified]
 g.cod26.1.0.b,488,1B733458,0,29045,7764,ColorCustomizationAllyAdvancedColor,hash_matched,True,word32,ColorCustomizationAllyAdvancedColor [verified]
@@ -286,8 +286,8 @@ g.cod26.1.0.b,857,6E06414B,0,63930,50806,DoubleTapJukeDelay,hash_matched,True,i3
 g.cod26.1.0.b,860,13A2530E,1,5024,51152,DoubleTapPingDelayGpad,hash_matched,True,i32,DoubleTapPingDelayGpad [verified]
 g.cod26.1.0.b,863,95012260,1,40676,51152,DoubleTapPingDelayKBM,hash_matched,True,i32,DoubleTapPingDelayKBM [verified]
 g.cod26.1.0.b,866,15717993,1,17649,20945,DynamicCrosshairEnabled,hash_matched,True,bool,DynamicCrosshairEnabled [verified]
-g.cod26.1.0.b,869,F904261A,0,6165,7764,,unresolved,True,i32,F904261A [unverified]
-g.cod26.1.0.b,872,18FF3277,0,6165,7764,,unresolved,True,i32,18FF3277 [unverified]
+g.cod26.1.0.b,869,F904261A,0,6165,7764,emoteWheelPositionGpd,hash_matched,True,i32,F904261A [unverified]
+g.cod26.1.0.b,872,18FF3277,0,6165,7764,emoteWheelPositionKbm,hash_matched,True,i32,18FF3277 [unverified]
 g.cod26.1.0.b,875,CBF76F06,0,57752,48403,EnableEquipmentMinimalMode,hash_matched,True,bool,EnableEquipmentMinimalMode [verified]
 g.cod26.1.0.b,878,7ECE64DC,0,57752,48403,EnableKillstreakMinimalMode,hash_matched,True,bool,7ECE64DC [unverified] inferred proposed EnableKillstreakMinimalMode
 g.cod26.1.0.b,881,98055EAF,0,57752,20945,EnablePAPCamo,hash_matched,True,bool,EnablePAPCamo [verified]
@@ -466,10 +466,10 @@ g.cod26.1.0.b,1397,F50462A1,0,57752,20945,MantleStanceQueueingGpad,hash_matched,
 g.cod26.1.0.b,1400,CF5C0649,0,57752,20945,MantleStanceQueueingKBM,hash_matched,True,bool,MantleStanceQueueingKBM [verified]
 g.cod26.1.0.b,1403,21AA3BA7,0,20095,11445,MapAssistOption,hash_matched,True,string,MapAssistOption [verified]
 g.cod26.1.0.b,1406,4772421C,0,6165,19513,MatchEndShouldRecordDLogInt,hash_matched,True,i32,MatchEndShouldRecordDLogInt [verified]
-g.cod26.1.0.b,1409,12CD9E97,0,29716,7764,,unresolved,True,string,"gpad half of stem 91631CB5, sibling E8B99BBF, double_tap [unverified]"
-g.cod26.1.0.b,1412,12CD9E97,1,9693,7764,,unresolved,True,string,"gpad half of stem 91631CB5, sibling E8B99BBF, double_tap [unverified]"
-g.cod26.1.0.b,1415,E8B99BBF,0,29716,7764,,unresolved,True,string,"kbm half of stem 91631CB5, sibling 12CD9E97, double_tap [unverified]"
-g.cod26.1.0.b,1418,E8B99BBF,1,9693,7764,,unresolved,True,string,"kbm half of stem 91631CB5, sibling 12CD9E97, double_tap [unverified]"
+g.cod26.1.0.b,1409,12CD9E97,0,29716,7764,MeatShieldInputTypeGpad,hash_matched,True,string,"gpad half of stem 91631CB5, sibling E8B99BBF, double_tap [unverified]"
+g.cod26.1.0.b,1412,12CD9E97,1,9693,7764,MeatShieldInputTypeGpad,hash_matched,True,string,"gpad half of stem 91631CB5, sibling E8B99BBF, double_tap [unverified]"
+g.cod26.1.0.b,1415,E8B99BBF,0,29716,7764,MeatShieldInputTypeKBM,hash_matched,True,string,"kbm half of stem 91631CB5, sibling 12CD9E97, double_tap [unverified]"
+g.cod26.1.0.b,1418,E8B99BBF,1,9693,7764,MeatShieldInputTypeKBM,hash_matched,True,string,"kbm half of stem 91631CB5, sibling 12CD9E97, double_tap [unverified]"
 g.cod26.1.0.b,1421,CD434263,0,57752,20945,MedalNotificationVis,hash_matched,True,bool,MedalNotificationVis [verified]
 g.cod26.1.0.b,1424,5F106759,0,57752,20945,MedalNotificationVis_OB,hash_matched,True,bool,MedalNotificationVis_OB [verified]
 g.cod26.1.0.b,1427,6BF02825,0,57752,20945,MedalNotificationVis_ZM,hash_matched,True,bool,MedalNotificationVis_ZM [verified]
@@ -529,7 +529,7 @@ g.cod26.1.0.b,1586,6FD7BEAD,1,15319,7764,ParachuteAutoDeployBehaviorTouch,hash_m
 g.cod26.1.0.b,1589,0FC9E144,0,57752,20945,ParallaxEffects,hash_matched,True,bool,ParallaxEffects [verified]
 g.cod26.1.0.b,1592,A3F194CC,1,1101,7764,PercentCompleteMP,hash_matched,True,i32,A3F194CC [unverified] inferred proposed PercentCompleteMP
 g.cod26.1.0.b,1595,CDB8B769,0,57752,20945,PersonalWeapon,hash_matched,True,bool,CDB8B769 [unverified] inferred proposed PersonalWeapon
-g.cod26.1.0.b,1598,6DDC7342,0,57752,48403,,unresolved,True,bool,6DDC7342 [unverified]
+g.cod26.1.0.b,1598,6DDC7342,0,57752,48403,phoneVerificationRestartPending,hash_matched,True,bool,6DDC7342 [unverified]
 g.cod26.1.0.b,1601,60F71709,0,57752,20945,PickUpFeedVis,hash_matched,True,bool,PickUpFeedVis [verified]
 g.cod26.1.0.b,1604,F825B90F,0,57752,20945,PickUpFeedVis_OB,hash_matched,True,bool,PickUpFeedVis_OB [verified]
 g.cod26.1.0.b,1607,D9415EBF,0,57752,20945,PickUpFeedVis_ZM,hash_matched,True,bool,PickUpFeedVis_ZM [verified]
@@ -599,28 +599,28 @@ g.cod26.1.0.b,1796,414E4285,1,17649,48403,SlideDiveSharedInputKBM,hash_matched,T
 g.cod26.1.0.b,1799,B9CEE4D1,0,5555,55139,SndHitMarkerAlias,hash_matched,True,string,SndHitMarkerAlias [verified]
 g.cod26.1.0.b,1802,D37301D0,0,11221,11445,SndHitmarkerPreset,hash_matched,True,string,SndHitmarkerPreset [verified]
 g.cod26.1.0.b,1805,40EA8D9E,1,17649,48403,SortKillstreaksByEarned,hash_matched,True,bool,SortKillstreaksByEarned [verified]
-g.cod26.1.0.b,1808,05F62D27,0,60079,7764,,unresolved,True,i32,05F62D27 [unverified]
-g.cod26.1.0.b,1811,676200AE,0,60079,7764,,unresolved,True,i32,676200AE [unverified]
-g.cod26.1.0.b,1814,A32BBA64,0,53673,7764,,unresolved,True,i32,"mp half of stem E41FB6F9, sibling 951E2CD0 wz, 0 [unverified]"
-g.cod26.1.0.b,1817,951E2CD0,0,60079,7764,,unresolved,True,i32,"wz half of stem E41FB6F9, sibling A32BBA64 mp, 0 [unverified]"
-g.cod26.1.0.b,1820,AEE0BA25,0,60079,7764,,unresolved,True,i32,AEE0BA25 [unverified]
-g.cod26.1.0.b,1823,FC6B16B3,0,60079,7764,,unresolved,True,i32,FC6B16B3 [unverified]
-g.cod26.1.0.b,1826,67C1A225,0,60079,7764,,unresolved,True,i32,67C1A225 [unverified]
-g.cod26.1.0.b,1829,B41025AD,0,60079,7764,,unresolved,True,i32,B41025AD [unverified]
-g.cod26.1.0.b,1832,FAA983D1,0,60079,7764,,unresolved,True,i32,FAA983D1 [unverified]
-g.cod26.1.0.b,1835,BD75F75C,0,60079,7764,,unresolved,True,i32,BD75F75C [unverified]
-g.cod26.1.0.b,1838,94200DDF,0,36847,34832,,unresolved,True,i32,94200DDF [unverified]
+g.cod26.1.0.b,1808,05F62D27,0,60079,7764,splashes_callout_body_shield_setting_wz,hash_matched,True,i32,05F62D27 [unverified]
+g.cod26.1.0.b,1811,676200AE,0,60079,7764,splashes_callout_contracts_setting_wz,hash_matched,True,i32,676200AE [unverified]
+g.cod26.1.0.b,1814,A32BBA64,0,53673,7764,splashes_callout_downs_setting_mp,hash_matched,True,i32,"mp half of stem E41FB6F9, sibling 951E2CD0 wz, 0 [unverified]"
+g.cod26.1.0.b,1817,951E2CD0,0,60079,7764,splashes_callout_downs_setting_wz,hash_matched,True,i32,"wz half of stem E41FB6F9, sibling A32BBA64 mp, 0 [unverified]"
+g.cod26.1.0.b,1820,AEE0BA25,0,60079,7764,splashes_callout_eliminations_setting_wz,hash_matched,True,i32,AEE0BA25 [unverified]
+g.cod26.1.0.b,1823,FC6B16B3,0,60079,7764,splashes_callout_gulag_setting_wz,hash_matched,True,i32,FC6B16B3 [unverified]
+g.cod26.1.0.b,1826,67C1A225,0,60079,7764,splashes_callout_killstreak_use_setting_wz,hash_matched,True,i32,67C1A225 [unverified]
+g.cod26.1.0.b,1829,B41025AD,0,60079,7764,splashes_callout_redeployment_setting_wz,hash_matched,True,i32,B41025AD [unverified]
+g.cod26.1.0.b,1832,FAA983D1,0,60079,7764,splashes_callout_revives_setting_wz,hash_matched,True,i32,FAA983D1 [unverified]
+g.cod26.1.0.b,1835,BD75F75C,0,60079,7764,splashes_callout_special_pickups_setting_wz,hash_matched,True,i32,BD75F75C [unverified]
+g.cod26.1.0.b,1838,94200DDF,0,36847,34832,splashes_display_duration_setting,hash_matched,True,i32,94200DDF [unverified]
 g.cod26.1.0.b,1841,4935CCFC,0,57752,48403,,unresolved,True,bool,4935CCFC [unverified]
-g.cod26.1.0.b,1844,D127D5ED,0,60079,7764,,unresolved,True,i32,D127D5ED [unverified]
-g.cod26.1.0.b,1847,823B40A3,0,60079,7764,,unresolved,True,i32,823B40A3 [unverified]
-g.cod26.1.0.b,1850,9F69147A,0,60079,7764,,unresolved,True,i32,9F69147A [unverified]
-g.cod26.1.0.b,1853,41942AA7,0,60079,7764,,unresolved,True,i32,41942AA7 [unverified]
-g.cod26.1.0.b,1856,2AF2833E,0,60079,7764,,unresolved,True,i32,2AF2833E [unverified]
-g.cod26.1.0.b,1859,EEC8D140,0,60079,7764,,unresolved,True,i32,EEC8D140 [unverified]
-g.cod26.1.0.b,1862,8F2560A0,0,60079,7764,,unresolved,True,i32,8F2560A0 [unverified]
-g.cod26.1.0.b,1865,51F40F5B,0,60079,7764,,unresolved,True,i32,51F40F5B [unverified]
-g.cod26.1.0.b,1868,D3935AB6,0,60079,7764,,unresolved,True,i32,D3935AB6 [unverified]
-g.cod26.1.0.b,1871,7554043F,0,60079,7764,,unresolved,True,i32,7554043F [unverified]
+g.cod26.1.0.b,1844,D127D5ED,0,60079,7764,splashes_messaging_expander_preset,hash_matched,True,i32,D127D5ED [unverified]
+g.cod26.1.0.b,1847,823B40A3,0,60079,7764,splashes_update_bounty_setting_dmz,hash_matched,True,i32,823B40A3 [unverified]
+g.cod26.1.0.b,1850,9F69147A,0,60079,7764,splashes_update_circle_movement_setting,hash_matched,True,i32,9F69147A [unverified]
+g.cod26.1.0.b,1853,41942AA7,0,60079,7764,splashes_update_contracts_setting_wz,hash_matched,True,i32,41942AA7 [unverified]
+g.cod26.1.0.b,1856,2AF2833E,0,60079,7764,splashes_update_gulag_setting_wz,hash_matched,True,i32,2AF2833E [unverified]
+g.cod26.1.0.b,1859,EEC8D140,0,60079,7764,splashes_update_killstreak_warnings_setting_wz,hash_matched,True,i32,EEC8D140 [unverified]
+g.cod26.1.0.b,1862,8F2560A0,0,60079,7764,splashes_update_plunder_setting_wz,hash_matched,True,i32,8F2560A0 [unverified]
+g.cod26.1.0.b,1865,51F40F5B,0,60079,7764,splashes_update_public_events_setting_wz,hash_matched,True,i32,51F40F5B [unverified]
+g.cod26.1.0.b,1868,D3935AB6,0,60079,7764,splashes_update_redeployment_setting_wz,hash_matched,True,i32,D3935AB6 [unverified]
+g.cod26.1.0.b,1871,7554043F,0,60079,7764,splashes_update_resurgence_setting_wz,hash_matched,True,i32,7554043F [unverified]
 g.cod26.1.0.b,1874,34DBA5EE,0,57752,20945,,unresolved,True,bool,34DBA5EE [unverified]
 g.cod26.1.0.b,1877,6B8A3BF8,1,17649,20945,SprintAfterSlideGpad,hash_matched,True,bool,SprintAfterSlideGpad [verified]
 g.cod26.1.0.b,1880,A47456EA,0,57752,20945,SprintAfterSlideKBM,hash_matched,True,bool,SprintAfterSlideKBM [verified]
@@ -682,7 +682,7 @@ g.cod26.1.0.b,2045,7827C8FD,1,17649,48403,ToggleHoldBreathEnabledKBM,hash_matche
 g.cod26.1.0.b,2048,A7AB04BE,1,17649,48403,ToggleHoldBreathEnabledTouch,hash_matched,True,bool,ToggleHoldBreathEnabledTouch [verified]
 g.cod26.1.0.b,2051,CF0E1667,0,57752,48403,ToggleKeybindVisibility,hash_matched,True,bool,ToggleKeybindVisibility [verified]
 g.cod26.1.0.b,2054,656B6FA4,1,17649,20945,ToggleMapCursorEnable,hash_matched,True,bool,ToggleMapCursorEnable [verified]
-g.cod26.1.0.b,2057,FE9C1329,1,17649,48403,,unresolved,True,bool,FE9C1329 [unverified]
+g.cod26.1.0.b,2057,FE9C1329,1,17649,48403,togglePingToStreakCycleUp,hash_matched,True,bool,FE9C1329 [unverified]
 g.cod26.1.0.b,2060,B531D428,1,17649,20945,ToggleQuickInventory,hash_matched,True,bool,ToggleQuickInventory [verified]
 g.cod26.1.0.b,2063,F2056CD9,0,57752,48403,ToggleQuickInventoryDynamic,hash_matched,True,bool,ToggleQuickInventoryDynamic [verified]
 g.cod26.1.0.b,2066,9C5B4265,1,17649,48403,ToggleRadialWidgetGamepad,hash_matched,True,bool,ToggleRadialWidgetGamepad [verified]
@@ -739,8 +739,8 @@ g.cod26.1.0.b,2216,E1322D65,0,57752,20945,,unresolved,True,bool,"gpad half of st
 g.cod26.1.0.b,2219,6B49E16D,0,57752,20945,,unresolved,True,bool,"kbm half of stem CA206207, sibling E1322D65, true [unverified]"
 g.cod26.1.0.b,2222,3B0C337E,0,57752,48403,,unresolved,True,bool,3B0C337E [unverified]
 g.cod26.1.0.b,2225,95F16879,0,57752,20945,,unresolved,True,bool,95F16879 [unverified]
-g.cod26.1.0.b,2228,96645C63,0,57752,20945,,unresolved,True,bool,96645C63 [unverified]
-g.cod26.1.0.b,2231,96645C63,1,6165,11445,,unresolved,True,i32,96645C63 [unverified]
+g.cod26.1.0.b,2228,96645C63,0,57752,20945,zmHealthbarVisible,hash_matched,True,bool,96645C63 [unverified]
+g.cod26.1.0.b,2231,96645C63,1,6165,11445,zmHealthbarVisible,hash_matched,True,i32,96645C63 [unverified]
 g.cod26.1.0.b,2234,307301CB,1,43928,7764,ZoomHybridCmdGamepad,hash_matched,True,string,ZoomHybridCmdGamepad [verified]
 g.cod26.1.0.b,2237,726CE464,1,43928,11445,ZoomHybridCmdKBM,hash_matched,True,string,ZoomHybridCmdKBM [verified]
 g.cod26.1.0.b,2240,B7B9D920,0,57752,48403,UseAnonymization,hash_matched,True,bool,UseAnonymization [verified]

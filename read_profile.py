@@ -11,16 +11,21 @@ import zlib
 ROOT = Path(__file__).resolve().parent
 LAYOUTS = {
     "COD26": (1020, ((38, 6), (93, 27), (338, 30), (612, 25), (838, 10), (929, 10))),
-    "COD25": (1543, ((38, 5), (84, 25), (311, 10), (402, 39), (754, 42), (1135, 25), (1361, 10), (1452, 10))),
+    "COD25": (1543, ((38, 5), (84, 15), (311, 10), (402, 39), (754, 42), (1135, 25), (1361, 10), (1452, 10))),
 }
-SEEDS = {"menu": 0x1C3DF88F34CD8249, "updates": 0x357A8AA178720C50, "callouts": 0x6C7D5583EF583E9F}
+PREFIXES = {"menu": "", "updates": "splashes_update_category_", "callouts": "splashes_callout_category_"}
 
 
 def menu_id(token, namespace="menu"):
-    h = SEEDS[namespace]
+    token = PREFIXES[namespace] + token
+    h = 0x1C3DF88F34CD8249
     for b in token.lower().encode("ascii"):
         h = ((h ^ b) * 1099511628211) & 0x7FFFFFFFFFFFFFFF
     return f"{h:016X}"
+
+
+# Preserve the scanner API for callers using the original suffix groups.
+SEEDS = {group: int(menu_id("", group), 16) for group in PREFIXES}
 
 
 def need(valid, message):

@@ -19,7 +19,7 @@ The [source evidence index](upstream-field-evidence.csv) contains references to 
 
 The source also explicitly references the previously mapped `hasEverSeen_CODAccountOTP` ([source](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/optionsdata.dec.lua#L8193-L8213)). This corroborates a settings/UI reference in that build; it provides no evidence of matchmaking or enforcement behavior.
 
-Three legacy menu IDs initially unresolved occur as option-table keys with explicit references to separately identified profile names (below). In the follow-up pass, two of their exact menu tokens were recovered by snake-case normalization of the literal profile names and independent 63-bit seed hashing: `gobblegum_vis` and `display_player_healthbars`. The `soundImmerseEnable` association still has no matched menu token.
+Three legacy menu IDs initially unresolved occur as option-table keys with explicit references to separately identified profile names (below). In the follow-up pass, two of their exact menu tokens were recovered by snake-case normalization of the literal profile names and independent 63-bit seed hashing: `gobblegum_vis` and `display_player_healthbars`. The `soundImmerseEnable` association now has a matching menu token, `speaker_output_immerse`.
 
 | COD25 menu ID | Associated profile name | Source |
 |---|---|---|
@@ -43,6 +43,14 @@ The editor documents an older CSB layout distinct from the eleven-byte record he
 
 [warzonesaver/Warzone-Settings-Manager](https://github.com/warzonesaver/Warzone-Settings-Manager), inspected at commit `b0865124b59e6ead73a70f068e466cd7fea6cf34`. The public tree contains documentation and a compressed executable, not inspectable parser source. The README describes backup, restore and export; it offers no verified binary field directory. The executable was not downloaded or executed.
 
+## Additional Lua references
+
+Six literal names were checked against UI conditions, emote utilities, COD HQ, phone verification and the scorestreak layer. See the [line references](upstream-field-evidence.csv) for the exact strings. Both emote keys occur in a conditional that selects the profile name before calling the reader.
+
+## October shared settings
+
+The [shared settings asset](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2026-10-17/scriptbundle/sharedsettingslist/hashed/code_post_gfx.json#L44) gives the literal profile reference `zmHealthbarVisible` for `96645C63`. Both revisions remain in the field maps.
+
 ## Remaining work
 
-After the [dynamic mode-name follow-up](REFERENCE-SCAN.md), 113 COD26 IDs (117 records) remain without matched names. The strongest follow-up source is a version-matched settings/menu definition or more literal identifiers from the BO7 interface scripts. Use source links, full identifiers, and independently reproduced hashes; retain raw IDs when spelling is uncertain.
+After the [menu and profile updates](PROGRESS.md), 77 COD26 IDs (78 records) remain without matched names. The strongest follow-up source is a version-matched settings/menu definition or more literal identifiers from the BO7 interface scripts. Use source links, full identifiers, and independently reproduced hashes; retain raw IDs when spelling is uncertain.

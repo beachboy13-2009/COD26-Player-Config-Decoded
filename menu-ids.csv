@@ -49,14 +49,14 @@ COD26,presets,2,telemetry,13,201,20A3A6AA5C0DADC5,menu,telemetry_system_clock,na
 COD26,presets,2,telemetry,14,210,690F57A17B2F8C5F,menu,telemetry_fps_counter,name_match,2
 COD26,presets,2,telemetry,15,219,2D38E00F3F8FB9F8,menu,telemetry_vram_counter,name_match,1
 COD26,presets,2,telemetry,16,228,2A443612CE4BB517,menu,telemetry_cpu_time,name_match,1
-COD26,presets,3,updates,1,338,6F55DD06BFB917C2,updates,redeployment,suffix_match,1
-COD26,presets,3,updates,2,347,480C76C3F21B03F6,updates,killstreak_warnings,suffix_match,1
-COD26,presets,3,updates,3,356,160DA95D2444AB04,updates,circle_movement,suffix_match,1
-COD26,presets,3,updates,4,365,14000EA9EFEC7A31,updates,resurgence,suffix_match,1
-COD26,presets,3,updates,5,374,3AB6D7BDCE1338E2,updates,plunder,suffix_match,1
-COD26,presets,3,updates,6,383,5B945CB2198B6AE8,updates,gulag,suffix_match,1
-COD26,presets,3,updates,7,392,05EC4ADEF4A4C963,updates,contracts,suffix_match,1
-COD26,presets,3,updates,8,401,0F3D9811FD3F989F,updates,public_events,suffix_match,1
+COD26,presets,3,updates,1,338,6F55DD06BFB917C2,menu,splashes_update_category_redeployment,name_match,1
+COD26,presets,3,updates,2,347,480C76C3F21B03F6,menu,splashes_update_category_killstreak_warnings,name_match,1
+COD26,presets,3,updates,3,356,160DA95D2444AB04,menu,splashes_update_category_circle_movement,name_match,1
+COD26,presets,3,updates,4,365,14000EA9EFEC7A31,menu,splashes_update_category_resurgence,name_match,1
+COD26,presets,3,updates,5,374,3AB6D7BDCE1338E2,menu,splashes_update_category_plunder,name_match,1
+COD26,presets,3,updates,6,383,5B945CB2198B6AE8,menu,splashes_update_category_gulag,name_match,1
+COD26,presets,3,updates,7,392,05EC4ADEF4A4C963,menu,splashes_update_category_contracts,name_match,1
+COD26,presets,3,updates,8,401,0F3D9811FD3F989F,menu,splashes_update_category_public_events,name_match,1
 COD26,presets,4,quality,1,612,2C5AAC0AFC7649E8,menu,model_quality,name_match,3
 COD26,presets,4,quality,2,621,6DC4997B9F974C1A,menu,shader_quality,name_match,3
 COD26,presets,4,quality,3,630,6763BF8598117C2F,menu,ssr,name_match,4
@@ -81,17 +81,17 @@ COD26,presets,4,quality,21,792,657E73B355AB955C,menu,terrain_quality,name_match,
 COD26,presets,4,quality,22,801,24D840E1F996D568,menu,reflection_probes_quality,name_match,2
 COD26,presets,4,quality,23,810,6E3720BA754AE7C6,menu,shadow_filtering_quality,name_match,3
 COD26,presets,4,quality,24,819,656F732710BE86C1,menu,streaming_quality,name_match,2
-COD26,presets,5,callouts A,1,838,1BF20EEE37C9AF08,callouts,downs_mp,suffix_match,1
-COD26,presets,6,callouts B,1,929,546C3E39AEE53C48,callouts,special_pickups,suffix_match,1
-COD26,presets,6,callouts B,2,938,0E6EC52E178DF86F,callouts,revives,suffix_match,1
-COD26,presets,6,callouts B,3,947,4A9EC958D5AF1275,callouts,gulag,suffix_match,1
-COD26,presets,6,callouts B,4,956,18D7ACC9F81DD1E5,callouts,eliminations,suffix_match,1
-COD26,presets,6,callouts B,5,965,623E02108BE328DD,callouts,redeployment,suffix_match,1
-COD26,presets,6,callouts B,6,974,1BA710EE3789C6F4,callouts,downs_wz,suffix_match,1
-COD26,presets,6,callouts B,7,983,266DC915939B7DD5,callouts,killstreak_use,suffix_match,1
-COD26,presets,6,callouts B,8,992,736396CCDC5EC51E,callouts,contracts,suffix_match,1
+COD26,presets,5,callouts A,1,838,1BF20EEE37C9AF08,menu,splashes_callout_category_downs_mp,name_match,1
+COD26,presets,6,callouts B,1,929,546C3E39AEE53C48,menu,splashes_callout_category_special_pickups,name_match,1
+COD26,presets,6,callouts B,2,938,0E6EC52E178DF86F,menu,splashes_callout_category_revives,name_match,1
+COD26,presets,6,callouts B,3,947,4A9EC958D5AF1275,menu,splashes_callout_category_gulag,name_match,1
+COD26,presets,6,callouts B,4,956,18D7ACC9F81DD1E5,menu,splashes_callout_category_eliminations,name_match,1
+COD26,presets,6,callouts B,5,965,623E02108BE328DD,menu,splashes_callout_category_redeployment,name_match,1
+COD26,presets,6,callouts B,6,974,1BA710EE3789C6F4,menu,splashes_callout_category_downs_wz,name_match,1
+COD26,presets,6,callouts B,7,983,266DC915939B7DD5,menu,splashes_callout_category_killstreak_use,name_match,1
+COD26,presets,6,callouts B,8,992,736396CCDC5EC51E,menu,splashes_callout_category_contracts,name_match,1
 COD25,favorites,0,favorites,1,38,5EFB333F67E2521A,menu,color_customization,name_match,
-COD25,favorites,0,favorites,2,46,4EA857C305ED8857,,,unresolved,
+COD25,favorites,0,favorites,2,46,4EA857C305ED8857,menu,speaker_output_immerse,name_match,
 COD25,favorites,0,favorites,3,54,64F5881E9741AC33,menu,third_person_ads,name_match,
 COD25,favorites,0,favorites,4,62,3B42ABB86F5F5178,menu,rumble,name_match,
 COD25,favorites,0,favorites,5,70,5C2198711A8A95F4,menu,gyro_flick_stick_turn_smoothing_threshold,name_match,
@@ -108,7 +108,7 @@ COD25,favorites,0,favorites,15,150,1F28C930E83E969E,menu,stick_deadzone_min_righ
 COD25,favorites,0,favorites,16,158,18CC4DB2662D0A23,menu,invert_pitch_kbm,name_match,
 COD25,favorites,0,favorites,17,166,5EFB333F67E2521A,menu,color_customization,name_match,
 COD25,favorites,0,favorites,18,174,5B61B069FE6D64A2,menu,mouse_horz_sens,name_match,
-COD25,favorites,0,favorites,19,182,4EA857C305ED8857,,,unresolved,
+COD25,favorites,0,favorites,19,182,4EA857C305ED8857,menu,speaker_output_immerse,name_match,
 COD25,favorites,0,favorites,20,190,64F5881E9741AC33,menu,third_person_ads,name_match,
 COD25,favorites,0,favorites,21,198,3B42ABB86F5F5178,menu,rumble,name_match,
 COD25,favorites,0,favorites,22,206,5C2198711A8A95F4,menu,gyro_flick_stick_turn_smoothing_threshold,name_match,
@@ -140,15 +140,14 @@ COD25,presets,2,telemetry,12,183,690F57A17B2F8C5F,menu,telemetry_fps_counter,nam
 COD25,presets,2,telemetry,13,192,2D38E00F3F8FB9F8,menu,telemetry_vram_counter,name_match,1
 COD25,presets,2,telemetry,14,201,2A443612CE4BB517,menu,telemetry_cpu_time,name_match,1
 COD25,presets,2,telemetry,15,210,26A241247452FC59,menu,telemetry_hitch_severity,name_match,0
-COD25,presets,2,telemetry,16,219,0000000000000001,,,unclassified_word,0
-COD25,presets,3,updates,1,311,6F55DD06BFB917C2,updates,redeployment,suffix_match,0
-COD25,presets,3,updates,2,320,480C76C3F21B03F6,updates,killstreak_warnings,suffix_match,0
-COD25,presets,3,updates,3,329,160DA95D2444AB04,updates,circle_movement,suffix_match,0
-COD25,presets,3,updates,4,338,14000EA9EFEC7A31,updates,resurgence,suffix_match,0
-COD25,presets,3,updates,5,347,3AB6D7BDCE1338E2,updates,plunder,suffix_match,0
-COD25,presets,3,updates,6,356,5B945CB2198B6AE8,updates,gulag,suffix_match,0
-COD25,presets,3,updates,7,365,05EC4ADEF4A4C963,updates,contracts,suffix_match,0
-COD25,presets,3,updates,8,374,0F3D9811FD3F989F,updates,public_events,suffix_match,0
+COD25,presets,3,updates,1,311,6F55DD06BFB917C2,menu,splashes_update_category_redeployment,name_match,0
+COD25,presets,3,updates,2,320,480C76C3F21B03F6,menu,splashes_update_category_killstreak_warnings,name_match,0
+COD25,presets,3,updates,3,329,160DA95D2444AB04,menu,splashes_update_category_circle_movement,name_match,0
+COD25,presets,3,updates,4,338,14000EA9EFEC7A31,menu,splashes_update_category_resurgence,name_match,0
+COD25,presets,3,updates,5,347,3AB6D7BDCE1338E2,menu,splashes_update_category_plunder,name_match,0
+COD25,presets,3,updates,6,356,5B945CB2198B6AE8,menu,splashes_update_category_gulag,name_match,0
+COD25,presets,3,updates,7,365,05EC4ADEF4A4C963,menu,splashes_update_category_contracts,name_match,0
+COD25,presets,3,updates,8,374,0F3D9811FD3F989F,menu,splashes_update_category_public_events,name_match,0
 COD25,presets,4,HUD A,1,402,1932E5A68F2E0449,menu,pickup_prompt_vis,name_match,0
 COD25,presets,4,HUD A,2,411,39A7A72F8572B36E,menu,global_player_splash_opacity_zm,name_match,0
 COD25,presets,4,HUD A,3,420,284F41CBCABD0424,menu,score_feed_opacity,name_match,0
@@ -173,7 +172,7 @@ COD25,presets,4,HUD A,21,582,3F0D959C2758C67D,menu,progression_splash_vis_mp,nam
 COD25,presets,4,HUD A,22,591,4D6716C0E3D14301,menu,medal_notification_vis_ob,name_match,0
 COD25,presets,4,HUD A,23,600,0115552FEF654295,menu,interact_prompt_vis_ob,name_match,0
 COD25,presets,4,HUD A,24,609,6820C09CFB5003D1,menu,notification_feed_opacity,name_match,0
-COD25,presets,4,HUD A,25,618,6E5539CDBF272408,,,unresolved,0
+COD25,presets,4,HUD A,25,618,6E5539CDBF272408,menu,in_game_text_chat,name_match,0
 COD25,presets,4,HUD A,26,627,67358E1F3668DB28,menu,obit_feed_opacity_mp,name_match,0
 COD25,presets,4,HUD A,27,636,052F71B5F4C8ACD2,menu,global_player_splash_opacity,name_match,0
 COD25,presets,4,HUD A,28,645,4D5FF8C0E3CAF159,menu,medal_notification_vis_mp,name_match,0
@@ -240,13 +239,13 @@ COD25,presets,6,quality,17,1279,657E73B355AB955C,menu,terrain_quality,name_match
 COD25,presets,6,quality,18,1288,24D840E1F996D568,menu,reflection_probes_quality,name_match,2
 COD25,presets,6,quality,19,1297,0F8FF76B86074B2E,menu,tex_filter_aniso,name_match,4
 COD25,presets,6,quality,20,1306,656F732710BE86C1,menu,streaming_quality,name_match,2
-COD25,presets,7,callouts A,1,1361,1BF20EEE37C9AF08,callouts,downs_mp,suffix_match,0
-COD25,presets,8,callouts B,1,1452,0E6EC52E178DF86F,callouts,revives,suffix_match,0
-COD25,presets,8,callouts B,2,1461,736396CCDC5EC51E,callouts,contracts,suffix_match,0
-COD25,presets,8,callouts B,3,1470,18D7ACC9F81DD1E5,callouts,eliminations,suffix_match,0
-COD25,presets,8,callouts B,4,1479,1BA710EE3789C6F4,callouts,downs_wz,suffix_match,0
-COD25,presets,8,callouts B,5,1488,4A9EC958D5AF1275,callouts,gulag,suffix_match,0
-COD25,presets,8,callouts B,6,1497,623E02108BE328DD,callouts,redeployment,suffix_match,0
-COD25,presets,8,callouts B,7,1506,546C3E39AEE53C48,callouts,special_pickups,suffix_match,0
-COD25,presets,8,callouts B,8,1515,329C35B3CF8BEDC1,,,unresolved,0
-COD25,presets,8,callouts B,9,1524,266DC915939B7DD5,callouts,killstreak_use,suffix_match,0
+COD25,presets,7,callouts A,1,1361,1BF20EEE37C9AF08,menu,splashes_callout_category_downs_mp,name_match,0
+COD25,presets,8,callouts B,1,1452,0E6EC52E178DF86F,menu,splashes_callout_category_revives,name_match,0
+COD25,presets,8,callouts B,2,1461,736396CCDC5EC51E,menu,splashes_callout_category_contracts,name_match,0
+COD25,presets,8,callouts B,3,1470,18D7ACC9F81DD1E5,menu,splashes_callout_category_eliminations,name_match,0
+COD25,presets,8,callouts B,4,1479,1BA710EE3789C6F4,menu,splashes_callout_category_downs_wz,name_match,0
+COD25,presets,8,callouts B,5,1488,4A9EC958D5AF1275,menu,splashes_callout_category_gulag,name_match,0
+COD25,presets,8,callouts B,6,1497,623E02108BE328DD,menu,splashes_callout_category_redeployment,name_match,0
+COD25,presets,8,callouts B,7,1506,546C3E39AEE53C48,menu,splashes_callout_category_special_pickups,name_match,0
+COD25,presets,8,callouts B,8,1515,329C35B3CF8BEDC1,menu,splashes_callout_category_body_shield,name_match,0
+COD25,presets,8,callouts B,9,1524,266DC915939B7DD5,menu,splashes_callout_category_killstreak_use,name_match,0

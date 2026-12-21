@@ -1,6 +1,6 @@
 # Hash-matched field names
 
-779 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
+815 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
 
 | Field ID | Name | Stores and suffixes |
 |---|---|---|
@@ -83,6 +83,8 @@
 | `9B151877` | `AutoDoorPeekGpad` | `g.cod26.1.0.b@1` |
 | `0F5BE31F` | `AutoDoorPeekKBM` | `g.cod26.1.0.b@1` |
 | `C0212788` | `AutoDoorPeekTouch` | `g.cod26.1.0.b@0` |
+| `D5E7CBAD` | `AutoFireAtEnemyEquipmentGpad` | `g.cod26.1.0.b@0` |
+| `31AE0BC5` | `AutoFireAtEnemyEquipmentKBM` | `g.cod26.1.0.b@0` |
 | `EDE6DC3C` | `AutoFireAtEnemyVehicles` | `g.cod26.1.0.b@0` |
 | `341407A6` | `AutoFireAtEnemyVehiclesGpad` | `g.cod26.1.0.b@0` |
 | `54F4A708` | `AutoFireAtEnemyVehiclesKBM` | `g.cod26.1.0.b@0` |
@@ -140,6 +142,10 @@
 | `EB5B4A31` | `BodyFontSize` | `g.cod26.1.0.b@0` |
 | `D1BADC9A` | `BRSquadmateOutline` | `g.cod26.1.0.b@0` |
 | `EE754A3B` | `BumperPingEnabled` | `g.cod26.1.0.b@1` |
+| `BB87574C` | `callout_splash_callout_messaging_toggle` | `g.cod26.1.0.b@0` |
+| `99721E2B` | `callout_splash_category_down_dropdown` | `g.cod26.1.0.b@0` |
+| `5002CB52` | `callout_splash_category_down_toggle` | `g.cod26.1.0.b@0` |
+| `1666A016` | `callout_splash_visibility_preset` | `g.cod26.1.0.b@0` |
 | `C52E0613` | `CalloutFontSize` | `g.cod26.1.0.b@0` |
 | `4D934C4D` | `Camera_smooth_factor` | `g.cod26.1.0.b@0` |
 | `09853B86` | `CamMovementMotionSickness` | `g.cod26.1.0.b@0`, `g.cod26.pm.1.0.b@0` |
@@ -207,6 +213,8 @@
 | `A16F17BD` | `Codcaster_xray_loadout` | `g.cod26.1.0.b@0` |
 | `9C5E456F` | `Codcaster_xray_objectives` | `g.cod26.1.0.b@0` |
 | `DA2C2B53` | `Codcaster_xray_type` | `g.cod26.1.0.b@0` |
+| `EF0CC5DE` | `codeOfConductAcceptedVersion` | `g.cod26.1.0.b@0` |
+| `506B9FD7` | `codHQLastPlayedGame` | `g.cod26.1.0.b@0` |
 | `DA6B5EE3` | `CollapsedChatHudBgOpacity` | `g.cod26.1.0.b@0` |
 | `DDFAD98D` | `CollapsedChatMenuBgOpacity` | `g.cod26.1.0.b@0` |
 | `A1D167DC` | `ColorBlindFilterUIIntensity` | `g.cod26.1.0.b@0` |
@@ -332,6 +340,8 @@
 | `13A2530E` | `DoubleTapPingDelayGpad` | `g.cod26.1.0.b@1` |
 | `95012260` | `DoubleTapPingDelayKBM` | `g.cod26.1.0.b@1` |
 | `15717993` | `DynamicCrosshairEnabled` | `g.cod26.1.0.b@1` |
+| `F904261A` | `emoteWheelPositionGpd` | `g.cod26.1.0.b@0` |
+| `18FF3277` | `emoteWheelPositionKbm` | `g.cod26.1.0.b@0` |
 | `CBF76F06` | `EnableEquipmentMinimalMode` | `g.cod26.1.0.b@0` |
 | `7ECE64DC` | `EnableKillstreakMinimalMode` | `g.cod26.1.0.b@0` |
 | `98055EAF` | `EnablePAPCamo` | `g.cod26.1.0.b@0` |
@@ -522,6 +532,8 @@
 | `CF5C0649` | `MantleStanceQueueingKBM` | `g.cod26.1.0.b@0` |
 | `21AA3BA7` | `MapAssistOption` | `g.cod26.1.0.b@0` |
 | `4772421C` | `MatchEndShouldRecordDLogInt` | `g.cod26.1.0.b@0` |
+| `12CD9E97` | `MeatShieldInputTypeGpad` | `g.cod26.1.0.b@0`, `g.cod26.1.0.b@1` |
+| `E8B99BBF` | `MeatShieldInputTypeKBM` | `g.cod26.1.0.b@0`, `g.cod26.1.0.b@1` |
 | `CD434263` | `MedalNotificationVis` | `g.cod26.1.0.b@0` |
 | `5F106759` | `MedalNotificationVis_OB` | `g.cod26.1.0.b@0` |
 | `6BF02825` | `MedalNotificationVis_ZM` | `g.cod26.1.0.b@0` |
@@ -594,6 +606,7 @@
 | `0FC9E144` | `ParallaxEffects` | `g.cod26.1.0.b@0` |
 | `A3F194CC` | `PercentCompleteMP` | `g.cod26.1.0.b@1` |
 | `CDB8B769` | `PersonalWeapon` | `g.cod26.1.0.b@0` |
+| `6DDC7342` | `phoneVerificationRestartPending` | `g.cod26.1.0.b@0` |
 | `60F71709` | `PickUpFeedVis` | `g.cod26.1.0.b@0` |
 | `F825B90F` | `PickUpFeedVis_OB` | `g.cod26.1.0.b@0` |
 | `D9415EBF` | `PickUpFeedVis_ZM` | `g.cod26.1.0.b@0` |
@@ -668,6 +681,27 @@
 | `3AC629B7` | `Sound_hcomp_Curve9` | `g.cod26.1.0.b@0` |
 | `94973A7E` | `Sound_hcomp_enabled` | `g.cod26.1.0.b@0` |
 | `67BBC2FE` | `SoundControllerSpeakerEnabled` | `g.cod26.1.0.b@0` |
+| `05F62D27` | `splashes_callout_body_shield_setting_wz` | `g.cod26.1.0.b@0` |
+| `676200AE` | `splashes_callout_contracts_setting_wz` | `g.cod26.1.0.b@0` |
+| `A32BBA64` | `splashes_callout_downs_setting_mp` | `g.cod26.1.0.b@0` |
+| `951E2CD0` | `splashes_callout_downs_setting_wz` | `g.cod26.1.0.b@0` |
+| `AEE0BA25` | `splashes_callout_eliminations_setting_wz` | `g.cod26.1.0.b@0` |
+| `FC6B16B3` | `splashes_callout_gulag_setting_wz` | `g.cod26.1.0.b@0` |
+| `67C1A225` | `splashes_callout_killstreak_use_setting_wz` | `g.cod26.1.0.b@0` |
+| `B41025AD` | `splashes_callout_redeployment_setting_wz` | `g.cod26.1.0.b@0` |
+| `FAA983D1` | `splashes_callout_revives_setting_wz` | `g.cod26.1.0.b@0` |
+| `BD75F75C` | `splashes_callout_special_pickups_setting_wz` | `g.cod26.1.0.b@0` |
+| `94200DDF` | `splashes_display_duration_setting` | `g.cod26.1.0.b@0` |
+| `D127D5ED` | `splashes_messaging_expander_preset` | `g.cod26.1.0.b@0` |
+| `823B40A3` | `splashes_update_bounty_setting_dmz` | `g.cod26.1.0.b@0` |
+| `9F69147A` | `splashes_update_circle_movement_setting` | `g.cod26.1.0.b@0` |
+| `41942AA7` | `splashes_update_contracts_setting_wz` | `g.cod26.1.0.b@0` |
+| `2AF2833E` | `splashes_update_gulag_setting_wz` | `g.cod26.1.0.b@0` |
+| `EEC8D140` | `splashes_update_killstreak_warnings_setting_wz` | `g.cod26.1.0.b@0` |
+| `8F2560A0` | `splashes_update_plunder_setting_wz` | `g.cod26.1.0.b@0` |
+| `51F40F5B` | `splashes_update_public_events_setting_wz` | `g.cod26.1.0.b@0` |
+| `D3935AB6` | `splashes_update_redeployment_setting_wz` | `g.cod26.1.0.b@0` |
+| `7554043F` | `splashes_update_resurgence_setting_wz` | `g.cod26.1.0.b@0` |
 | `6B8A3BF8` | `SprintAfterSlideGpad` | `g.cod26.1.0.b@1`, `g.cod26.pm.1.0.b@0` |
 | `A47456EA` | `SprintAfterSlideKBM` | `g.cod26.1.0.b@0`, `g.cod26.pm.1.0.b@0` |
 | `FDEB806F` | `SprintCancelsReloadGpad` | `g.cod26.1.0.b@1`, `g.cod26.1.0.b@2`, `g.cod26.pm.1.0.b@0`, `g.cod26.pm.1.0.b@1` |
@@ -731,6 +765,7 @@
 | `A7AB04BE` | `ToggleHoldBreathEnabledTouch` | `g.cod26.1.0.b@1` |
 | `CF0E1667` | `ToggleKeybindVisibility` | `g.cod26.1.0.b@0` |
 | `656B6FA4` | `ToggleMapCursorEnable` | `g.cod26.1.0.b@1` |
+| `FE9C1329` | `togglePingToStreakCycleUp` | `g.cod26.1.0.b@1` |
 | `B531D428` | `ToggleQuickInventory` | `g.cod26.1.0.b@1` |
 | `F2056CD9` | `ToggleQuickInventoryDynamic` | `g.cod26.1.0.b@0` |
 | `9C5B4265` | `ToggleRadialWidgetGamepad` | `g.cod26.1.0.b@1` |
@@ -781,5 +816,6 @@
 | `336E893B` | `WarTrackPassengerEnable` | `g.cod26.1.0.b@0` |
 | `A3C1877A` | `WeaponFOVScale` | `g.cod26.1.0.b@0` |
 | `4B501694` | `WeaponSwitchWrapAround` | `g.cod26.1.0.b@1` |
+| `96645C63` | `zmHealthbarVisible` | `g.cod26.1.0.b@0`, `g.cod26.1.0.b@1` |
 | `307301CB` | `ZoomHybridCmdGamepad` | `g.cod26.1.0.b@1` |
 | `726CE464` | `ZoomHybridCmdKBM` | `g.cod26.1.0.b@1`, `g.cod26.pm.1.0.b@0` |

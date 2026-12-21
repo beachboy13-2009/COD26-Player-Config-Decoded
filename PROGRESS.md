@@ -1,6 +1,17 @@
 # Decoding progress · December 20–21, 2026
 
-The first field map identified 692 records. The current map identifies 836 of 953 records (87.7%), with 113 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
+The first field map identified 692 records. The current map identifies 875 of 953 records (91.82%), with 77 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
+
+## December 21 · Profile families and full menu names
+
+Compared with `9751cbb`, the main profile gains **36 spellings across 39 records**. The 77 remaining IDs cover 78 records because `60B73FCE` occurs in both main and PM.
+
+- Six additional literal names from the November 2025 BO7 UI scripts match these records and both older saved slots. The [evidence index](upstream-field-evidence.csv) preserves the source spelling, including the unusual `Gpd` ending in `emoteWheelPositionGpd`.
+- The [October shared settings list](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2026-10-17/scriptbundle/sharedsettingslist/hashed/code_post_gfx.json#L44) names `zmHealthbarVisible` directly. Its ID `96645C63` occurs as a Boolean at suffix 0 and an integer at suffix 1 in COD26 and both COD25 main slots. The meaning of the integer remains open.
+- The two `AutoFireAtEnemyEquipment` and two `MeatShieldInputType` device variants match the observed order and IDs. The latter pair each has two string revisions. A shared stem means the two endings provide dependent evidence.
+- Twenty-five messaging and splash names match the profile IDs. The verifier checks their suffixes, descriptors and types against both archived COD25 main slots. For example, menu token `splashes_callout_category_downs_mp` corresponds to candidate profile name `splashes_callout_downs_setting_mp`. Keep menu codes separate from profile values.
+- The [menu prefix check](MENU-FORMAT.md) now accounts for every populated favorite and preset entry. The legacy reader treats byte 219 as probable metadata and skips the following 91 bytes. The catalog contains 156 distinct menu IDs across 250 entries.
+- Including 46 legacy-only names, the reader labels 1,806 of 2,000 COD25 records. The paired `WallDiveBehaviorGpad` and `WallDiveBehaviorKBM` spellings fit adjacent records. The former shares ID `51A0DC03` with `Walkkeybindlayoutdefault`, so the preferred reading remains provisional.
 
 ## What changed
 
@@ -17,7 +28,7 @@ The first update added 100 distinct names across 103 records. This pass adds ano
 - `86F953E6` matches `AimResponseCurveAdjustAccelValue`. It is a float between `AimAssistType` and `AimResponseCurveType`. The archive alias `AimResponseCurveSlopeScale` produces `7882BF47`. The spelling is a strong candidate based on the ID, value type and position. Its runtime meaning remains open.
 - All 16 `Sound_hcomp_Curve` IDs match in order immediately before `Sound_hcomp_enabled`.
 - The Gpad and KBM pairs for `AutoCrouchTacSprintOnly`, `TacticalADSResetBehavior` and `ToggleUseInteractEnable` match. `MantleAssistTacSprintOnly` has Gamepad, KBM and Touch entries. `MountReturnEnabled` has Gamepad and KBM entries.
-- The [menu ID directory](menu-ids.csv) is independent of the 953 profile records. All 28 populated COD26 favorite references and 46 preset entries have token matches using a shared starting value. Another 17 preset entries have reproducible suffixes in two groups with unresolved text prefixes. See the [menu format notes](MENU-FORMAT.md).
+- The [menu ID directory](menu-ids.csv) is independent of the 953 profile records. The first pass matched all 28 populated COD26 favorites and 46 preset entries. The remaining 17 preset entries initially had only suffix matches. See the [menu format notes](MENU-FORMAT.md).
 
 ## Legacy profiles
 
@@ -27,7 +38,7 @@ Before the external-reference pass, the offline reader labeled 1,674 of 2,000 CO
 
 The BO7 Lua reference supplies four previously unresolved names directly; two more follow from the device-suffix family. Seven additional ID/name pairs occur only in the COD25 snapshots. See [external reference findings](UPSTREAM-REFERENCES.md) for the evidence, version caveats, and comparison against other projects.
 
-The legacy reader now labels 1,700 of 2,000 records, including 34 additional COD25-only names. The [source evidence index](upstream-field-evidence.csv) also links 133 previously mapped COD26 IDs to literal profile arguments in the BO7 Lua scripts.
+At that point the legacy reader labeled 1,700 of 2,000 records, including 34 additional COD25-only names. The [source evidence index](upstream-field-evidence.csv) also links 133 previously mapped COD26 IDs to literal profile arguments in the BO7 Lua scripts.
 
 ## Follow-up: dynamic mode names, menu cross-references and large dictionary scan
 
@@ -35,7 +46,7 @@ Two more COD26 profile names match the HUD editor's mode-suffixed fields: `94E9F
 
 Two previously unresolved legacy CDB tokens now match the observed IDs: `gobblegum_vis` and `display_player_healthbars`. The [menu source index](menu-profile-evidence.csv) records 139 literal option-to-profile references covering 127 distinct menu keys and 117 known COD26 profile IDs. These are version-specific source associations, not additional COD26 field-name matches.
 
-The [offline candidate scanner](scan_reference_names.py) supports plain-text hash dictionaries and local Lua references. The full BO7/global hash index is a larger local research job; the [handoff](ASUS-RESEARCH-HANDOFF.md) describes the inputs and checks. Results from the large dictionaries have not yet been obtained.
+The [offline candidate scanner](scan_reference_names.py) supports plain-text hash dictionaries and local Lua references. The full BO7/global hash index is a larger local research job; the [handoff](ASUS-RESEARCH-HANDOFF.md) describes the inputs and checks. This release makes no completeness claim for the larger dictionaries.
 
 ## How to read the results
 
@@ -178,6 +189,42 @@ The lowercase FNV-1a check is documented in [FORMAT.md](FORMAT.md). It cannot es
 | `6967B7E9` | `VehicleControlOptionIndexKillstreaksGamepad` | 1 | archive proposal |
 | `D1B655EE` | `VehicleControlOptionIndexKillstreaksKBM` | 1 | archive proposal |
 | `239EFDA1` | `ViewAccelerationBehaviorTouch` | 1 | archive proposal |
+| `D5E7CBAD` | `AutoFireAtEnemyEquipmentGpad` | 1 | device family, order and type |
+| `31AE0BC5` | `AutoFireAtEnemyEquipmentKBM` | 1 | device family, order and type |
+| `BB87574C` | `callout_splash_callout_messaging_toggle` | 1 | splash family and legacy signatures |
+| `99721E2B` | `callout_splash_category_down_dropdown` | 1 | splash family and legacy signatures |
+| `5002CB52` | `callout_splash_category_down_toggle` | 1 | splash family and legacy signatures |
+| `1666A016` | `callout_splash_visibility_preset` | 1 | splash family and legacy signatures |
+| `12CD9E97` | `MeatShieldInputTypeGpad` | 2 | device family, order and type |
+| `E8B99BBF` | `MeatShieldInputTypeKBM` | 2 | device family, order and type |
+| `05F62D27` | `splashes_callout_body_shield_setting_wz` | 1 | splash family and legacy signatures |
+| `676200AE` | `splashes_callout_contracts_setting_wz` | 1 | splash family and legacy signatures |
+| `A32BBA64` | `splashes_callout_downs_setting_mp` | 1 | splash family and legacy signatures |
+| `951E2CD0` | `splashes_callout_downs_setting_wz` | 1 | splash family and legacy signatures |
+| `AEE0BA25` | `splashes_callout_eliminations_setting_wz` | 1 | splash family and legacy signatures |
+| `FC6B16B3` | `splashes_callout_gulag_setting_wz` | 1 | splash family and legacy signatures |
+| `67C1A225` | `splashes_callout_killstreak_use_setting_wz` | 1 | splash family and legacy signatures |
+| `B41025AD` | `splashes_callout_redeployment_setting_wz` | 1 | splash family and legacy signatures |
+| `FAA983D1` | `splashes_callout_revives_setting_wz` | 1 | splash family and legacy signatures |
+| `BD75F75C` | `splashes_callout_special_pickups_setting_wz` | 1 | splash family and legacy signatures |
+| `94200DDF` | `splashes_display_duration_setting` | 1 | splash family and legacy signatures |
+| `D127D5ED` | `splashes_messaging_expander_preset` | 1 | splash family and legacy signatures |
+| `823B40A3` | `splashes_update_bounty_setting_dmz` | 1 | splash family and legacy signatures |
+| `9F69147A` | `splashes_update_circle_movement_setting` | 1 | splash family and legacy signatures |
+| `41942AA7` | `splashes_update_contracts_setting_wz` | 1 | splash family and legacy signatures |
+| `2AF2833E` | `splashes_update_gulag_setting_wz` | 1 | splash family and legacy signatures |
+| `EEC8D140` | `splashes_update_killstreak_warnings_setting_wz` | 1 | splash family and legacy signatures |
+| `8F2560A0` | `splashes_update_plunder_setting_wz` | 1 | splash family and legacy signatures |
+| `51F40F5B` | `splashes_update_public_events_setting_wz` | 1 | splash family and legacy signatures |
+| `D3935AB6` | `splashes_update_redeployment_setting_wz` | 1 | splash family and legacy signatures |
+| `7554043F` | `splashes_update_resurgence_setting_wz` | 1 | splash family and legacy signatures |
+| `96645C63` | `zmHealthbarVisible` | 2 | literal shared settings profile reference |
+| `EF0CC5DE` | `codeOfConductAcceptedVersion` | 1 | [literal BO7 UI name](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/conditions.dec.lua#L6080) |
+| `506B9FD7` | `codHQLastPlayedGame` | 1 | [literal BO7 UI name](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/codhqutils.dec.lua#L430) |
+| `F904261A` | `emoteWheelPositionGpd` | 1 | [literal BO7 UI name](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/emoteutils.dec.lua#L200) |
+| `18FF3277` | `emoteWheelPositionKbm` | 1 | [literal BO7 UI name](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/emoteutils.dec.lua#L202) |
+| `6DDC7342` | `phoneVerificationRestartPending` | 1 | [literal BO7 UI name](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/fencesmschallenge.dec.lua#L179) |
+| `FE9C1329` | `togglePingToStreakCycleUp` | 1 | [literal BO7 UI name](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/luiscorestreaklayer.dec.lua#L66) |
 
 ## Reproduce the checks
 

@@ -1,6 +1,6 @@
 # Open field IDs
 
-113 distinct unresolved IDs cover 117 profile records. Select a store and line to see the original comment, value and surrounding settings. Repeated IDs are grouped together.
+77 distinct unresolved IDs cover 78 profile records. Select a store and line to see the original comment, value and surrounding settings. Repeated IDs are grouped together.
 
 | ID | Payload type | Source lines |
 |---|---|---|
@@ -9,30 +9,20 @@
 | `E7067785` | string | [g.cod26.1.0.b L38](player.26/ACCOUNT/g.cod26.1.0.b#L38) |
 | `6AD6F0C2` | bool | [g.cod26.1.0.b L83](player.26/ACCOUNT/g.cod26.1.0.b#L83) |
 | `60CAE15E` | bool | [g.cod26.1.0.b L221](player.26/ACCOUNT/g.cod26.1.0.b#L221) |
-| `D5E7CBAD` | bool | [g.cod26.1.0.b L224](player.26/ACCOUNT/g.cod26.1.0.b#L224) |
-| `31AE0BC5` | bool | [g.cod26.1.0.b L227](player.26/ACCOUNT/g.cod26.1.0.b#L227) |
 | `0902D982` | string | [g.cod26.1.0.b L278](player.26/ACCOUNT/g.cod26.1.0.b#L278) |
 | `B02762B4` | string | [g.cod26.1.0.b L281](player.26/ACCOUNT/g.cod26.1.0.b#L281) |
 | `0B98CD7D` | bool | [g.cod26.1.0.b L314](player.26/ACCOUNT/g.cod26.1.0.b#L314) |
 | `8AC4532F` | bool | [g.cod26.1.0.b L317](player.26/ACCOUNT/g.cod26.1.0.b#L317) |
 | `FBEB5783` | bool | [g.cod26.1.0.b L416](player.26/ACCOUNT/g.cod26.1.0.b#L416) |
-| `BB87574C` | bool | [g.cod26.1.0.b L425](player.26/ACCOUNT/g.cod26.1.0.b#L425) |
-| `99721E2B` | i32 | [g.cod26.1.0.b L428](player.26/ACCOUNT/g.cod26.1.0.b#L428) |
-| `5002CB52` | bool | [g.cod26.1.0.b L431](player.26/ACCOUNT/g.cod26.1.0.b#L431) |
-| `1666A016` | i32 | [g.cod26.1.0.b L434](player.26/ACCOUNT/g.cod26.1.0.b#L434) |
 | `1376397B` | bool | [g.cod26.1.0.b L443](player.26/ACCOUNT/g.cod26.1.0.b#L443) |
 | `36080FC5` | bool | [g.cod26.1.0.b L446](player.26/ACCOUNT/g.cod26.1.0.b#L446) |
 | `AE0BD414` | bool | [g.cod26.1.0.b L449](player.26/ACCOUNT/g.cod26.1.0.b#L449) |
 | `D5A709D6` | bool | [g.cod26.1.0.b L452](player.26/ACCOUNT/g.cod26.1.0.b#L452) |
 | `45D49299` | bool | [g.cod26.1.0.b L455](player.26/ACCOUNT/g.cod26.1.0.b#L455) |
-| `EF0CC5DE` | i32 | [g.cod26.1.0.b L476](player.26/ACCOUNT/g.cod26.1.0.b#L476) |
-| `506B9FD7` | string | [g.cod26.1.0.b L479](player.26/ACCOUNT/g.cod26.1.0.b#L479) |
 | `5A52900D` | string | [g.cod26.1.0.b L788](player.26/ACCOUNT/g.cod26.1.0.b#L788) |
 | `FC8711C1` | i32 | [g.cod26.1.0.b L794](player.26/ACCOUNT/g.cod26.1.0.b#L794) |
 | `D6583800` | i32 | [g.cod26.1.0.b L797](player.26/ACCOUNT/g.cod26.1.0.b#L797) |
 | `D5E98718` | bool | [g.cod26.1.0.b L812](player.26/ACCOUNT/g.cod26.1.0.b#L812) |
-| `F904261A` | i32 | [g.cod26.1.0.b L869](player.26/ACCOUNT/g.cod26.1.0.b#L869) |
-| `18FF3277` | i32 | [g.cod26.1.0.b L872](player.26/ACCOUNT/g.cod26.1.0.b#L872) |
 | `317DFAE4` | i32 | [g.cod26.1.0.b L890](player.26/ACCOUNT/g.cod26.1.0.b#L890) |
 | `77C9A62B` | string | [g.cod26.1.0.b L935](player.26/ACCOUNT/g.cod26.1.0.b#L935) |
 | `E588BB71` | string | [g.cod26.1.0.b L938](player.26/ACCOUNT/g.cod26.1.0.b#L938) |
@@ -52,14 +42,11 @@
 | `8AD3AEBF` | bool | [g.cod26.1.0.b L1337](player.26/ACCOUNT/g.cod26.1.0.b#L1337) |
 | `FC4F9D9E` | i32 | [g.cod26.1.0.b L1352](player.26/ACCOUNT/g.cod26.1.0.b#L1352) |
 | `10BE4C86` | opaque8 | [g.cod26.1.0.b L1361](player.26/ACCOUNT/g.cod26.1.0.b#L1361) |
-| `12CD9E97` | string | [g.cod26.1.0.b L1409](player.26/ACCOUNT/g.cod26.1.0.b#L1409), [g.cod26.1.0.b L1412](player.26/ACCOUNT/g.cod26.1.0.b#L1412) |
-| `E8B99BBF` | string | [g.cod26.1.0.b L1415](player.26/ACCOUNT/g.cod26.1.0.b#L1415), [g.cod26.1.0.b L1418](player.26/ACCOUNT/g.cod26.1.0.b#L1418) |
 | `C2AB938D` | bool | [g.cod26.1.0.b L1460](player.26/ACCOUNT/g.cod26.1.0.b#L1460) |
 | `4B1600BE` | bool | [g.cod26.1.0.b L1508](player.26/ACCOUNT/g.cod26.1.0.b#L1508) |
 | `2AA5AB76` | bool | [g.cod26.1.0.b L1523](player.26/ACCOUNT/g.cod26.1.0.b#L1523) |
 | `B2209DC1` | bool | [g.cod26.1.0.b L1547](player.26/ACCOUNT/g.cod26.1.0.b#L1547) |
 | `9646328E` | word32 | [g.cod26.1.0.b L1568](player.26/ACCOUNT/g.cod26.1.0.b#L1568) |
-| `6DDC7342` | bool | [g.cod26.1.0.b L1598](player.26/ACCOUNT/g.cod26.1.0.b#L1598) |
 | `FC310957` | i32 | [g.cod26.1.0.b L1658](player.26/ACCOUNT/g.cod26.1.0.b#L1658) |
 | `0742CE0F` | bool | [g.cod26.1.0.b L1667](player.26/ACCOUNT/g.cod26.1.0.b#L1667) |
 | `01C7AE46` | bool | [g.cod26.1.0.b L1703](player.26/ACCOUNT/g.cod26.1.0.b#L1703) |
@@ -72,32 +59,10 @@
 | `C33A8DA6` | string | [g.cod26.1.0.b L1778](player.26/ACCOUNT/g.cod26.1.0.b#L1778) |
 | `1E790B0B` | string | [g.cod26.1.0.b L1781](player.26/ACCOUNT/g.cod26.1.0.b#L1781) |
 | `70A09DA3` | string | [g.cod26.1.0.b L1784](player.26/ACCOUNT/g.cod26.1.0.b#L1784) |
-| `05F62D27` | i32 | [g.cod26.1.0.b L1808](player.26/ACCOUNT/g.cod26.1.0.b#L1808) |
-| `676200AE` | i32 | [g.cod26.1.0.b L1811](player.26/ACCOUNT/g.cod26.1.0.b#L1811) |
-| `A32BBA64` | i32 | [g.cod26.1.0.b L1814](player.26/ACCOUNT/g.cod26.1.0.b#L1814) |
-| `951E2CD0` | i32 | [g.cod26.1.0.b L1817](player.26/ACCOUNT/g.cod26.1.0.b#L1817) |
-| `AEE0BA25` | i32 | [g.cod26.1.0.b L1820](player.26/ACCOUNT/g.cod26.1.0.b#L1820) |
-| `FC6B16B3` | i32 | [g.cod26.1.0.b L1823](player.26/ACCOUNT/g.cod26.1.0.b#L1823) |
-| `67C1A225` | i32 | [g.cod26.1.0.b L1826](player.26/ACCOUNT/g.cod26.1.0.b#L1826) |
-| `B41025AD` | i32 | [g.cod26.1.0.b L1829](player.26/ACCOUNT/g.cod26.1.0.b#L1829) |
-| `FAA983D1` | i32 | [g.cod26.1.0.b L1832](player.26/ACCOUNT/g.cod26.1.0.b#L1832) |
-| `BD75F75C` | i32 | [g.cod26.1.0.b L1835](player.26/ACCOUNT/g.cod26.1.0.b#L1835) |
-| `94200DDF` | i32 | [g.cod26.1.0.b L1838](player.26/ACCOUNT/g.cod26.1.0.b#L1838) |
 | `4935CCFC` | bool | [g.cod26.1.0.b L1841](player.26/ACCOUNT/g.cod26.1.0.b#L1841) |
-| `D127D5ED` | i32 | [g.cod26.1.0.b L1844](player.26/ACCOUNT/g.cod26.1.0.b#L1844) |
-| `823B40A3` | i32 | [g.cod26.1.0.b L1847](player.26/ACCOUNT/g.cod26.1.0.b#L1847) |
-| `9F69147A` | i32 | [g.cod26.1.0.b L1850](player.26/ACCOUNT/g.cod26.1.0.b#L1850) |
-| `41942AA7` | i32 | [g.cod26.1.0.b L1853](player.26/ACCOUNT/g.cod26.1.0.b#L1853) |
-| `2AF2833E` | i32 | [g.cod26.1.0.b L1856](player.26/ACCOUNT/g.cod26.1.0.b#L1856) |
-| `EEC8D140` | i32 | [g.cod26.1.0.b L1859](player.26/ACCOUNT/g.cod26.1.0.b#L1859) |
-| `8F2560A0` | i32 | [g.cod26.1.0.b L1862](player.26/ACCOUNT/g.cod26.1.0.b#L1862) |
-| `51F40F5B` | i32 | [g.cod26.1.0.b L1865](player.26/ACCOUNT/g.cod26.1.0.b#L1865) |
-| `D3935AB6` | i32 | [g.cod26.1.0.b L1868](player.26/ACCOUNT/g.cod26.1.0.b#L1868) |
-| `7554043F` | i32 | [g.cod26.1.0.b L1871](player.26/ACCOUNT/g.cod26.1.0.b#L1871) |
 | `34DBA5EE` | bool | [g.cod26.1.0.b L1874](player.26/ACCOUNT/g.cod26.1.0.b#L1874) |
 | `3A3AB7D0` | bool | [g.cod26.1.0.b L1913](player.26/ACCOUNT/g.cod26.1.0.b#L1913) |
 | `0C5D6D96` | bool | [g.cod26.1.0.b L1946](player.26/ACCOUNT/g.cod26.1.0.b#L1946) |
-| `FE9C1329` | bool | [g.cod26.1.0.b L2057](player.26/ACCOUNT/g.cod26.1.0.b#L2057) |
 | `670F8911` | bool | [g.cod26.1.0.b L2102](player.26/ACCOUNT/g.cod26.1.0.b#L2102) |
 | `DFF9FB39` | bool | [g.cod26.1.0.b L2111](player.26/ACCOUNT/g.cod26.1.0.b#L2111) |
 | `C5F63E29` | bool | [g.cod26.1.0.b L2114](player.26/ACCOUNT/g.cod26.1.0.b#L2114) |
@@ -107,7 +72,6 @@
 | `6B49E16D` | bool | [g.cod26.1.0.b L2219](player.26/ACCOUNT/g.cod26.1.0.b#L2219) |
 | `3B0C337E` | bool | [g.cod26.1.0.b L2222](player.26/ACCOUNT/g.cod26.1.0.b#L2222) |
 | `95F16879` | bool | [g.cod26.1.0.b L2225](player.26/ACCOUNT/g.cod26.1.0.b#L2225) |
-| `96645C63` | bool, i32 | [g.cod26.1.0.b L2228](player.26/ACCOUNT/g.cod26.1.0.b#L2228), [g.cod26.1.0.b L2231](player.26/ACCOUNT/g.cod26.1.0.b#L2231) |
 | `1AFB5471` | bool | [g.cod26.1.0.b L2246](player.26/ACCOUNT/g.cod26.1.0.b#L2246) |
 | `81BF08E1` | string | [g.cod26.1.0.b L2549](player.26/ACCOUNT/g.cod26.1.0.b#L2549) |
 | `C33E7394` | bool | [g.cod26.1.0.b L2558](player.26/ACCOUNT/g.cod26.1.0.b#L2558) |

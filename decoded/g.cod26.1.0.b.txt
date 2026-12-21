@@ -217,11 +217,11 @@ AutoDoorPeekTouch@0;57752;48403 = false
 // 60CAE15E [unresolved] bool
 60CAE15E@0;57752;48403 = false
 
-// D5E7CBAD [unresolved] bool
-D5E7CBAD@0;57752;20945 = true
+// D5E7CBAD [hash matched] bool
+AutoFireAtEnemyEquipmentGpad@0;57752;20945 = true
 
-// 31AE0BC5 [unresolved] bool
-31AE0BC5@0;57752;20945 = true
+// 31AE0BC5 [hash matched] bool
+AutoFireAtEnemyEquipmentKBM@0;57752;20945 = true
 
 // EDE6DC3C [hash matched] bool
 AutoFireAtEnemyVehicles@0;57752;48403 = false
@@ -418,17 +418,17 @@ BumperPingEnabled@1;17649;48403 = false
 // C52E0613 [hash matched] i32
 CalloutFontSize@0;60079;7764 = 0
 
-// BB87574C [unresolved] bool
-BB87574C@0;57752;20945 = true
+// BB87574C [hash matched] bool
+callout_splash_callout_messaging_toggle@0;57752;20945 = true
 
-// 99721E2B [unresolved] i32
-99721E2B@0;53673;11445 = 1 // 0 to 1
+// 99721E2B [hash matched] i32
+callout_splash_category_down_dropdown@0;53673;11445 = 1 // 0 to 1
 
-// 5002CB52 [unresolved] bool
-5002CB52@0;57752;20945 = true
+// 5002CB52 [hash matched] bool
+callout_splash_category_down_toggle@0;57752;20945 = true
 
-// 1666A016 [unresolved] i32
-1666A016@0;60079;7764 = 0
+// 1666A016 [hash matched] i32
+callout_splash_visibility_preset@0;60079;7764 = 0
 
 // 09853B86 [hash matched] f32
 CamMovementMotionSickness@0;63540;21371 = 0.25
@@ -469,11 +469,11 @@ ChatProfanityFilterEnabled@0;6165;11445 = 1
 // BA562D5D [hash matched] bool
 CloseInventoryOnSprintEnabled@1;17649;20945 = true
 
-// EF0CC5DE [unresolved] i32
-EF0CC5DE@0;6165;7764 = 1
+// EF0CC5DE [hash matched] i32
+codeOfConductAcceptedVersion@0;6165;7764 = 1
 
-// 506B9FD7 [unresolved] string
-506B9FD7@0;56923;35888 = wz26
+// 506B9FD7 [hash matched] string
+codHQLastPlayedGame@0;56923;35888 = wz26
 
 // DA6B5EE3 [hash matched] f32
 CollapsedChatHudBgOpacity@0;54363;7764 = 0 // 0.000000 to 1.000000
@@ -862,11 +862,11 @@ DoubleTapPingDelayKBM@1;40676;51152 = 1000
 // 15717993 [hash matched] bool
 DynamicCrosshairEnabled@1;17649;20945 = true
 
-// F904261A [unresolved] i32
-F904261A@0;6165;7764 = 0
+// F904261A [hash matched] i32
+emoteWheelPositionGpd@0;6165;7764 = 0
 
-// 18FF3277 [unresolved] i32
-18FF3277@0;6165;7764 = 0
+// 18FF3277 [hash matched] i32
+emoteWheelPositionKbm@0;6165;7764 = 0
 
 // CBF76F06 [hash matched] bool
 EnableEquipmentMinimalMode@0;57752;48403 = false
@@ -1402,17 +1402,17 @@ MapAssistOption@0;20095;11445 = Center on the player every time you open the tac
 // 4772421C [hash matched] i32
 MatchEndShouldRecordDLogInt@0;6165;19513 = 8
 
-// 12CD9E97 [unresolved] string
-12CD9E97@0;29716;7764 = double_tap
+// 12CD9E97 [hash matched] string
+MeatShieldInputTypeGpad@0;29716;7764 = double_tap
 
-// 12CD9E97 [unresolved] string
-12CD9E97@1;9693;7764 = double_tap
+// 12CD9E97 [hash matched] string
+MeatShieldInputTypeGpad@1;9693;7764 = double_tap
 
-// E8B99BBF [unresolved] string
-E8B99BBF@0;29716;7764 = double_tap
+// E8B99BBF [hash matched] string
+MeatShieldInputTypeKBM@0;29716;7764 = double_tap
 
-// E8B99BBF [unresolved] string
-E8B99BBF@1;9693;7764 = double_tap
+// E8B99BBF [hash matched] string
+MeatShieldInputTypeKBM@1;9693;7764 = double_tap
 
 // CD434263 [hash matched] bool
 MedalNotificationVis@0;57752;20945 = true
@@ -1591,8 +1591,8 @@ PercentCompleteMP@1;1101;7764 = 5
 // CDB8B769 [hash matched] bool
 PersonalWeapon@0;57752;20945 = true
 
-// 6DDC7342 [unresolved] bool
-6DDC7342@0;57752;48403 = false
+// 6DDC7342 [hash matched] bool
+phoneVerificationRestartPending@0;57752;48403 = false
 
 // 60F71709 [hash matched] bool
 PickUpFeedVis@0;57752;20945 = true
@@ -1801,71 +1801,71 @@ SndHitmarkerPreset@0;11221;11445 = default
 // 40EA8D9E [hash matched] bool
 SortKillstreaksByEarned@1;17649;48403 = false
 
-// 05F62D27 [unresolved] i32
-05F62D27@0;60079;7764 = 0
+// 05F62D27 [hash matched] i32
+splashes_callout_body_shield_setting_wz@0;60079;7764 = 0
 
-// 676200AE [unresolved] i32
-676200AE@0;60079;7764 = 0
+// 676200AE [hash matched] i32
+splashes_callout_contracts_setting_wz@0;60079;7764 = 0
 
-// A32BBA64 [unresolved] i32
-A32BBA64@0;53673;7764 = 0 // 0 to 1
+// A32BBA64 [hash matched] i32
+splashes_callout_downs_setting_mp@0;53673;7764 = 0 // 0 to 1
 
-// 951E2CD0 [unresolved] i32
-951E2CD0@0;60079;7764 = 0
+// 951E2CD0 [hash matched] i32
+splashes_callout_downs_setting_wz@0;60079;7764 = 0
 
-// AEE0BA25 [unresolved] i32
-AEE0BA25@0;60079;7764 = 0
+// AEE0BA25 [hash matched] i32
+splashes_callout_eliminations_setting_wz@0;60079;7764 = 0
 
-// FC6B16B3 [unresolved] i32
-FC6B16B3@0;60079;7764 = 0
+// FC6B16B3 [hash matched] i32
+splashes_callout_gulag_setting_wz@0;60079;7764 = 0
 
-// 67C1A225 [unresolved] i32
-67C1A225@0;60079;7764 = 0
+// 67C1A225 [hash matched] i32
+splashes_callout_killstreak_use_setting_wz@0;60079;7764 = 0
 
-// B41025AD [unresolved] i32
-B41025AD@0;60079;7764 = 0
+// B41025AD [hash matched] i32
+splashes_callout_redeployment_setting_wz@0;60079;7764 = 0
 
-// FAA983D1 [unresolved] i32
-FAA983D1@0;60079;7764 = 0
+// FAA983D1 [hash matched] i32
+splashes_callout_revives_setting_wz@0;60079;7764 = 0
 
-// BD75F75C [unresolved] i32
-BD75F75C@0;60079;7764 = 0
+// BD75F75C [hash matched] i32
+splashes_callout_special_pickups_setting_wz@0;60079;7764 = 0
 
-// 94200DDF [unresolved] i32
-94200DDF@0;36847;34832 = 5
+// 94200DDF [hash matched] i32
+splashes_display_duration_setting@0;36847;34832 = 5
 
 // 4935CCFC [unresolved] bool
 4935CCFC@0;57752;48403 = false
 
-// D127D5ED [unresolved] i32
-D127D5ED@0;60079;7764 = 0
+// D127D5ED [hash matched] i32
+splashes_messaging_expander_preset@0;60079;7764 = 0
 
-// 823B40A3 [unresolved] i32
-823B40A3@0;60079;7764 = 0
+// 823B40A3 [hash matched] i32
+splashes_update_bounty_setting_dmz@0;60079;7764 = 0
 
-// 9F69147A [unresolved] i32
-9F69147A@0;60079;7764 = 0
+// 9F69147A [hash matched] i32
+splashes_update_circle_movement_setting@0;60079;7764 = 0
 
-// 41942AA7 [unresolved] i32
-41942AA7@0;60079;7764 = 0
+// 41942AA7 [hash matched] i32
+splashes_update_contracts_setting_wz@0;60079;7764 = 0
 
-// 2AF2833E [unresolved] i32
-2AF2833E@0;60079;7764 = 0
+// 2AF2833E [hash matched] i32
+splashes_update_gulag_setting_wz@0;60079;7764 = 0
 
-// EEC8D140 [unresolved] i32
-EEC8D140@0;60079;7764 = 0
+// EEC8D140 [hash matched] i32
+splashes_update_killstreak_warnings_setting_wz@0;60079;7764 = 0
 
-// 8F2560A0 [unresolved] i32
-8F2560A0@0;60079;7764 = 0
+// 8F2560A0 [hash matched] i32
+splashes_update_plunder_setting_wz@0;60079;7764 = 0
 
-// 51F40F5B [unresolved] i32
-51F40F5B@0;60079;7764 = 0
+// 51F40F5B [hash matched] i32
+splashes_update_public_events_setting_wz@0;60079;7764 = 0
 
-// D3935AB6 [unresolved] i32
-D3935AB6@0;60079;7764 = 0
+// D3935AB6 [hash matched] i32
+splashes_update_redeployment_setting_wz@0;60079;7764 = 0
 
-// 7554043F [unresolved] i32
-7554043F@0;60079;7764 = 0
+// 7554043F [hash matched] i32
+splashes_update_resurgence_setting_wz@0;60079;7764 = 0
 
 // 34DBA5EE [unresolved] bool
 34DBA5EE@0;57752;20945 = true
@@ -2050,8 +2050,8 @@ ToggleKeybindVisibility@0;57752;48403 = false
 // 656B6FA4 [hash matched] bool
 ToggleMapCursorEnable@1;17649;20945 = true
 
-// FE9C1329 [unresolved] bool
-FE9C1329@1;17649;48403 = false
+// FE9C1329 [hash matched] bool
+togglePingToStreakCycleUp@1;17649;48403 = false
 
 // B531D428 [hash matched] bool
 ToggleQuickInventory@1;17649;20945 = true
@@ -2221,11 +2221,11 @@ E1322D65@0;57752;20945 = true
 // 95F16879 [unresolved] bool
 95F16879@0;57752;20945 = true
 
-// 96645C63 [unresolved] bool
-96645C63@0;57752;20945 = true
+// 96645C63 [hash matched] bool
+zmHealthbarVisible@0;57752;20945 = true
 
-// 96645C63 [unresolved] i32
-96645C63@1;6165;11445 = 1
+// 96645C63 [hash matched] i32
+zmHealthbarVisible@1;6165;11445 = 1
 
 // 307301CB [hash matched] string
 ZoomHybridCmdGamepad@1;43928;7764 = breath

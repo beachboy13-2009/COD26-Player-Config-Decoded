@@ -18,7 +18,7 @@ The extended Lua scan also resolves two previously unknown COD26 profile IDs:
 | 94E9FA29 | appliedhudlayoutindex_wz |
 | ACD5F698 | appliedhudthemeindex_wz |
 
-The HUD editor [suffix helper](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/hudeditorutils.dec.lua#L320-L348) explicitly appends mode suffixes, including `_wz`, and [calls its setter with these two stems](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/hudeditorutils.dec.lua#L952-L976). Both reconstructed names hash to adjacent integer records immediately before `ThemeHueShift_wz`. Both IDs occur in the supplied COD25 snapshots as well. Coverage becomes 836/953 (87.7%); 113 distinct COD26 profile IDs remain open.
+The HUD editor [suffix helper](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/hudeditorutils.dec.lua#L320-L348) explicitly appends mode suffixes, including `_wz`, and [calls its setter with these two stems](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/hudeditorutils.dec.lua#L952-L976). Both reconstructed names hash to adjacent integer records immediately before `ThemeHueShift_wz`. Both IDs occur in the supplied COD25 snapshots as well. This step brought coverage to 836/953. See [current results](PROGRESS.md) for subsequent additions.
 
 ## Larger public dictionaries
 
@@ -29,7 +29,7 @@ Atian COD Tools' [hash-index downloader source](https://github.com/ate47/atian-c
 - [BO7 script dictionary](https://github.com/ate47/HashIndex/blob/main/hashes/scr/bo7.csv), 2,036,099 bytes.
 - [echo000/cod-name-db package](https://github.com/echo000/cod-name-db/releases/tag/0.0.400), 72,423,450-byte compressed asset.
 
-The two smaller BO4/BO6 Lua dictionaries (11,372 combined lines) were scanned against the then-current 115 outstanding profile IDs and the two BO7 options files. No additional profile name candidate was found. The larger dictionaries were not scanned in this environment. The scanner accepts the plain-text CSVs; unpacked binary dictionary formats require a separate reader or conversion to hash/name CSV.
+The two smaller BO4/BO6 Lua dictionaries (11,372 combined lines) were scanned against the then-current 115 outstanding profile IDs and the two BO7 options files. No additional profile name candidate was found. A later scan of expanded sources recovered six more literal names from BO7 UI scripts. See [the evidence index](upstream-field-evidence.csv). The scanner accepts the plain-text CSVs; unpacked binary dictionary formats require a separate reader or conversion to hash/name CSV.
 
 ## Candidate scanner
 
