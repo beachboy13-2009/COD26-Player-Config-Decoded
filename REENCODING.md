@@ -2,6 +2,25 @@
 
 This page tracks a separate prototype that works on copies of original binary profiles and native text files. The public repository remains a read-only reference. Its decoded COD26 files contain readable text, even when the filenames end in .b. They cannot serve as binary inputs.
 
+## December 21, 2026 · 616 supported records
+
+[Search the coverage table](editor-coverage.csv) for a setting by name, key or file. There are **452 directly editable records** and **164 more that support copying from a matching backup**. The 616 records use 574 distinct names, ignoring capitalization. A name can recur in multiple stores or under different suffixes.
+
+| Mode | Records | What the offline prototype accepts |
+|---|---:|---|
+| Direct | 452 | A typed value checked against the listed kind of evidence |
+| Copy only | 164 | A value already present under the same signature in a second COD26 copy |
+
+The copy-only group comprises 81 strings, 49 signed integers and 34 floats. It includes horizontal and vertical gyro sensitivity, the aim response curve type, mouse wheel delay and several camera controls. No numeric bounds or internal strings were guessed from UI label order.
+
+Two archived snapshots had **19 differences** among the 164 copy-only settings. Each was tested separately, then all 19 were transferred together. The other ten files stayed unchanged. The independent reader validated the output. A separate test combined a transfer with a manual Boolean edit and then reversed both, reproducing all 12 input files byte for byte. Generated fixtures exercised all 164 signatures. A generated value tests file handling only.
+
+### Reading the coverage table
+
+- **Mode** distinguishes direct edits from copy-only transfers. Search for the exact store, section and key together. Section zero denotes native text.
+- **Name source** identifies the [public map](field-map.csv), a native text assignment or the [October registry](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2026-10-17/scriptbundle/hash_58d62b561648bc74/hashed/code_post_gfx.json). Thirteen binary labels come from October declarations for IDs still unnamed in the published map. Each spelling reproduces the field ID. The example bundle is a public UI lookup key. No profile values are included.
+- **Basis** describes the evidence for editing. The original four categories appear below. The expansion adds registry_bool for a two-choice Boolean and donor for a matching backup only. A domain proposed from a peer or chosen for offline tests still needs independent menu confirmation.
+
 ## December 21, 2026 · 452 directly editable settings
 
 The prototype now supports **452 independently selectable records across eight stores**, up from 166. Every record passed an isolated offline edit. All 452 also passed a combined edit, independent readback and reverse transfer using generated alternatives. No live acceptance test has been performed.

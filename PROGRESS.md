@@ -4,7 +4,7 @@ The first field map identified 692 records. The current map identifies 875 of 95
 
 ## December 21 · Offline editor research
 
-[Offline editor progress](REENCODING.md) now covers 452 directly editable records on copies, up from 166. The published reader and the 875 mapped records here remain unchanged.
+[Offline editor progress](REENCODING.md) covers 452 directly editable records on copies, up from 166. Another 164 support matching-backup transfers. [Search all 616 records](editor-coverage.csv). The published reader and the 875 mapped records here remain unchanged.
 
 ## December 21 · Profile families and full menu names
 

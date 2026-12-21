@@ -10,6 +10,12 @@ A community-maintained, read-only reference for the Call of Duty COD26 player co
 
 The updated directory covers **875 of 953 COD26 records (91.82%)**. It adds 36 hash-matched names across 39 records since `9751cbb`. The menu directory now contains full tokens for all 250 populated entries across both titles. See [external reference findings](UPSTREAM-REFERENCES.md) and the [source evidence index](upstream-field-evidence.csv). The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
 
+### Offline editor research
+
+[Check coverage by setting](editor-coverage.csv) · [Read the test results](REENCODING.md)
+
+The separate offline prototype supports 452 direct edits and 164 additional settings that can be copied from a matching backup. The 616 records include native text and binary settings. The counts measure a different set from the 953 binary records above. Game acceptance and persistence remain untested.
+
 ### Read the files
 
 - [Updated main COD26 profile](decoded/g.cod26.1.0.b.txt) · [PM](decoded/g.cod26.pm.1.0.b.txt) · [Local](decoded/g.cod26.1.0.l.b.txt) · [Local PM](decoded/g.cod26.pm.1.0.l.b.txt)

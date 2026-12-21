@@ -1,0 +1,617 @@
+name,mode,store,section,key,type,basis,name_source,example_bundle
+AATechniquePreferredMP,direct,s.1.0.cod26.txt,0,AATechniquePreferredMP@0,enum,native,native,
+AbsoluteTargetResolution,direct,s.1.0.cod26.txt,0,AbsoluteTargetResolution@0,enum,native,native,
+ActiveRollAssistGpad,copy only,g.cod26.1.0.b,1,10CF77F5@0,string,donor,map,#hash_6295b3fc39e0cfab
+ActiveRollAssistKBM,copy only,g.cod26.1.0.b,1,4762653D@0,string,donor,map,#hash_4916304cdba12004
+ActiveRollAutoMountaineerGpad,copy only,g.cod26.1.0.b,1,FD7AF77E@0,string,donor,october,#hash_4d80bbaa3b554829
+ActiveRollAutoMountaineerKBM,copy only,g.cod26.1.0.b,1,1D452990@0,string,donor,october,#hash_55e5946cc4118aee
+ActiveRollBehaviorGpad,copy only,g.cod26.1.0.b,1,11F4AE08@0,string,donor,map,#hash_6cf17ee32a49e24a
+ActiveRollBehaviorGpad,copy only,g.cod26.pm.1.0.b,1,11F4AE08@0,string,donor,map,#hash_6cf17ee32a49e24a
+ActiveRollBehaviorKBM,copy only,g.cod26.1.0.b,1,811E5D7A@0,string,donor,map,#hash_360e0ae11913c6e5
+ActiveRollBehaviorKBM,copy only,g.cod26.pm.1.0.b,1,811E5D7A@0,string,donor,map,#hash_360e0ae11913c6e5
+ActiveRollCameraGpad,copy only,g.cod26.1.0.b,1,C6AC825D@0,string,donor,map,#hash_516964e9f3b605f3
+ActiveRollCameraKBM,copy only,g.cod26.1.0.b,1,3A6382B5@0,string,donor,map,#hash_710cfa1349ae30fc
+Ads2xZoomGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,BBB0F415@1,f32,peer,map,
+Ads2xZoomGyroSensitivityMultiplier,direct,g.cod26.1.0.b,1,38ED5DC1@1,f32,peer,map,
+ADS2xZoomSensitivity,direct,g.cod26.1.0.l.txt,0,ADS2xZoomSensitivity@1,f32,native,native,
+Ads4xZoomGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,ABBD1FB3@1,f32,peer,map,
+Ads4xZoomGyroSensitivityMultiplier,direct,g.cod26.1.0.b,1,E4B7984B@1,f32,peer,map,
+ADS4xZoomSensitivity,direct,g.cod26.1.0.l.txt,0,ADS4xZoomSensitivity@1,f32,native,native,
+Ads6xZoomGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,F61B8D29@1,f32,peer,map,
+Ads6xZoomGyroSensitivityMultiplier,direct,g.cod26.1.0.b,1,4804A37D@1,f32,peer,map,
+ADS6xZoomSensitivity,direct,g.cod26.1.0.l.txt,0,ADS6xZoomSensitivity@1,f32,native,native,
+Ads8xZoomGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,13B71507@1,f32,peer,map,
+Ads8xZoomGyroSensitivityMultiplier,direct,g.cod26.1.0.b,1,9340F187@1,f32,peer,map,
+ADS8xZoomSensitivity,direct,g.cod26.1.0.l.txt,0,ADS8xZoomSensitivity@1,f32,native,native,
+ADSFovScaling,direct,g.cod26.1.0.l.txt,0,ADSFovScaling@0,bool,native,native,
+AdsGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,C822F9E4@1,f32,peer,map,
+AdsGyroSensitivityMultiplier,direct,g.cod26.1.0.b,1,CDBA907A@1,f32,peer,map,
+AdsHighZoomGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,283DF09F@1,f32,peer,map,
+AdsHighZoomGyroSensitivityMultiplier,direct,g.cod26.1.0.b,1,E4AC1CBF@1,f32,peer,map,
+ADSHighZoomSensitivity,direct,g.cod26.1.0.l.txt,0,ADSHighZoomSensitivity@1,f32,native,native,
+ADSHoldBreathSensitivity,direct,g.cod26.1.0.l.txt,0,ADSHoldBreathSensitivity@1,f32,native,native,
+AdsLowZoomGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,9418903B@1,f32,peer,map,
+AdsLowZoomGyroSensitivityMultiplier,direct,g.cod26.1.0.b,1,40A07BD3@1,f32,peer,map,
+ADSLowZoomSensitivity,direct,g.cod26.1.0.l.txt,0,ADSLowZoomSensitivity@1,f32,native,native,
+ADSSensitivity,direct,g.cod26.1.0.l.txt,0,ADSSensitivity@1,f32,native,native,
+ADSSensitivityMultiplierTimingGpad,direct,g.cod26.1.0.b,1,B47BE3AB@1,string,peer,map,
+ADSSensitivityMultiplierTimingGyro,direct,g.cod26.1.0.b,1,D307EB3A@1,string,peer,map,
+ADSStickSwap,copy only,g.cod26.1.0.b,1,802B84C4@1,string,donor,map,#hash_599ef9bd4688d3bc
+ADSTimingSensitivity,direct,g.cod26.1.0.l.txt,0,ADSTimingSensitivity@1,enum,native,native,
+ADSTimingSensitivityTouch,direct,g.cod26.1.0.l.txt,0,ADSTimingSensitivityTouch@0,enum,native,native,
+Aerialcam_animation_min_duration,copy only,g.cod26.1.0.b,1,68C5EF59@0,f32,donor,map,#hash_f894968c1213c78
+Aerialcam_default_tethered,direct,g.cod26.1.0.b,1,43DD4AE8@0,bool,registry_bool,map,#hash_1e34390a3ba7ea1f
+Aerialcam_horizontal_smooth_modifier,copy only,g.cod26.1.0.b,1,FC537D8A@0,f32,donor,map,#hash_393338105b16ee1a
+Aerialcam_horizontal_speed,copy only,g.cod26.1.0.b,1,8EAF5B13@0,f32,donor,map,#hash_25ca963272b3e913
+Aerialcam_pucks_enabled,direct,g.cod26.1.0.b,1,A78AB851@0,bool,registry_bool,map,#hash_7681c0cc1629a54e
+Aerialcam_rotation_smooth_modifier,copy only,g.cod26.1.0.b,1,EF81447C@0,f32,donor,map,#hash_66ae1bfaa4b45115
+Aerialcam_vertical_smooth_modifier,copy only,g.cod26.1.0.b,1,8554DCBC@0,f32,donor,map,#hash_6272aeb01edc83c5
+Aerialcam_vertical_speed,copy only,g.cod26.1.0.b,1,D72CD185@0,f32,donor,map,#hash_6b6405300693f284
+AimResponseCurveAdjustAccelValue,direct,g.cod26.1.0.b,1,86F953E6@1,f32,trial,map,
+AimResponseCurveType,copy only,g.cod26.1.0.b,1,8F3AF2B0@1,string,donor,map,#hash_540d61636e0e8f4d
+AirVehicleStickSensitivityMultiplier,direct,g.cod26.1.0.b,1,02AE19FD@1,f32,peer,map,
+AkimboBehaviorGpad,direct,g.cod26.1.0.b,1,2B95AEFC@1,bool,registry_bool,map,#hash_50c9115d1124ccea
+AkimboBehaviorKBM,direct,g.cod26.1.0.b,1,5171670E@1,bool,registry_bool,map,#hash_7aad7ba89bb82eec
+AltShellShock,direct,g.cod26.1.0.l.txt,0,AltShellShock@0,bool,native,native,
+AmbientLightingQuality,direct,s.1.0.cod26.txt,0,AmbientLightingQuality@0,enum,native,native,
+AmdAntilag2,direct,s.1.0.cod26.txt,0,AmdAntilag2@0,bool,native,native,
+AMDContrastAdaptiveSharpeningStrength,direct,s.1.0.cod26.txt,0,AMDContrastAdaptiveSharpeningStrength@0,f32,native,native,
+AMDFidelityFX,direct,s.1.0.cod26.txt,0,AMDFidelityFX@1,enum,native,native,
+AMDSuperResolution2Quality,direct,s.1.0.cod26.txt,0,AMDSuperResolution2Quality@0,enum,native,native,
+AMDSuperResolutionQuality,direct,s.1.0.cod26.txt,0,AMDSuperResolutionQuality@0,enum,native,native,
+AmmoCounterOpacityPercent,copy only,g.cod26.1.0.b,1,1D21AA4B@0,f32,donor,map,#hash_29af22a7925f9e6e
+ArachnophobiaMode,direct,g.cod26.1.0.b,1,BD36F045@0,bool,registry_bool,map,#hash_116445baae6fb860
+ArmorPlateApplyKBM,copy only,g.cod26.1.0.b,1,A5232A50@1,string,donor,map,#hash_79c24bd424bb64f
+AspectRatio,direct,s.1.0.cod26.txt,0,AspectRatio@0,enum,native,native,
+AutoAim,direct,g.cod26.1.0.b,1,68F63ADB@1,bool,registry_bool,map,#hash_44f243c824ac587f
+AutoCrouchGpad,direct,g.cod26.1.0.b,1,598DCC06@1,bool,registry_bool,map,#hash_3d225d6d0079d302
+AutoCrouchKBM,direct,g.cod26.1.0.b,1,E8580CE8@1,bool,registry_bool,map,#hash_3ee39aa30b66a274
+AutoCrouchTacSprintOnlyGpad,direct,g.cod26.1.0.b,1,F2216204@1,bool,registry_bool,map,#hash_29b9974d2e35d62b
+AutoCrouchTacSprintOnlyKBM,direct,g.cod26.1.0.b,1,02403F26@1,bool,registry_bool,map,#hash_6dcc0fba80661ea3
+AutoDoorBashGpad,direct,g.cod26.1.0.b,1,43018FFA@1,bool,registry_bool,map,#hash_57fabdd1243cccc1
+AutoDoorBashKbm,direct,g.cod26.1.0.b,1,1C74F13C@1,bool,registry_bool,map,#hash_502b018f9165cc09
+AutoDoorPeekGpad,direct,g.cod26.1.0.b,1,9B151877@1,bool,registry_bool,map,#hash_58b48d6385f9343a
+AutoDoorPeekKBM,direct,g.cod26.1.0.b,1,0F5BE31F@1,bool,registry_bool,map,#hash_6cfe67ad546a90bc
+AutoForwardInputSequence,copy only,g.cod26.1.0.b,1,9AF06424@1,string,donor,map,#hash_2c480f46e7d758da
+AutoGroundMantleGamepad,copy only,g.cod26.1.0.b,1,585F99A5@1,string,donor,map,#hash_42076bcd8a4dd559
+AutoGroundMantleKeyboard,copy only,g.cod26.1.0.b,1,EC24CAE7@1,string,donor,map,#hash_2ea7c6225f56c231
+AutoHangShouldMantleGamepad,direct,g.cod26.1.0.b,1,0B98CD7D@0,bool,registry_bool,october,#hash_61981d09b8054f56
+AutoHangShouldMantleKeyboard,direct,g.cod26.1.0.b,1,8AC4532F@0,bool,registry_bool,october,#hash_3b662c567663c5b8
+AutoMantleAirborneGamepad,copy only,g.cod26.1.0.b,1,45DCBC72@1,string,donor,map,#hash_457f24874921dc37
+AutoMantleAirborneGamepad,copy only,g.cod26.pm.1.0.b,1,45DCBC72@0,string,donor,map,#hash_457f24874921dc37
+AutoMantleAirborneKeyboard,copy only,g.cod26.1.0.b,1,FBBE29E6@1,string,donor,map,#hash_30b2b1246150dd2b
+AutoMantleAirborneKeyboard,copy only,g.cod26.pm.1.0.b,1,FBBE29E6@0,string,donor,map,#hash_30b2b1246150dd2b
+AutoMantleCancelsReloadGpad,direct,g.cod26.1.0.b,1,79B5415F@0,bool,registry_bool,map,#hash_f7579e2f08a9d2f
+AutoMantleCancelsReloadKBM,direct,g.cod26.1.0.b,1,79FAE1F7@0,bool,registry_bool,map,#hash_6ae51ba95a398ea7
+AutoSprintBackwardGpad,direct,g.cod26.1.0.b,1,A7B3B2F1@1,bool,registry_bool,map,#hash_2b09d1b7d057b97e
+AutoSprintBackwardKBM,direct,g.cod26.1.0.b,1,D1E7C6D9@1,bool,registry_bool,map,#hash_470d397fc5a11c50
+AutoSprintGamepad,copy only,g.cod26.1.0.b,1,79BB2C71@1,string,donor,map,#hash_38c5ce60a34b4b87
+AutoSprintKBM,copy only,g.cod26.1.0.b,1,00DA37A6@1,string,donor,map,#hash_3a9c98f2ea5c3bd8
+AutoSprintSideGpad,direct,g.cod26.1.0.b,1,94C80FC7@1,bool,registry_bool,map,#hash_5af8b7e6ee95608c
+AutoSprintSideKBM,direct,g.cod26.1.0.b,1,4A5F29AF@1,bool,registry_bool,map,#hash_66c620eff8f2281e
+AutoWeaponSwitchGamepad,direct,g.cod26.1.0.b,1,E09B89D9@1,bool,registry_bool,map,#hash_7817394a49b48502
+AutoWeaponSwitchKeyboard,direct,g.cod26.1.0.b,1,5EE33DDB@1,bool,registry_bool,map,#hash_3a3c592b06882916
+BloodLimit,direct,s.1.0.cod26.txt,0,BloodLimit@0,bool,native,native,
+BloodLimitInterval,direct,s.1.0.cod26.txt,0,BloodLimitInterval@0,i32,native,native,
+Brightness,direct,g.cod26.1.0.l.txt,0,Brightness@0,f32,native,native,
+BulletImpacts,direct,s.1.0.cod26.txt,0,BulletImpacts@0,bool,native,native,
+BumperPingEnabled,direct,g.cod26.1.0.b,1,EE754A3B@1,bool,registry_bool,map,#hash_4afba81ded3903fd
+CamMovementMotionSickness,direct,g.cod26.1.0.b,1,09853B86@0,f32,trial,map,
+CamMovementMotionSickness,direct,g.cod26.pm.1.0.b,1,09853B86@0,f32,trial,map,
+CamMovementThirdPersonMotionSickness,direct,g.cod26.1.0.b,1,86BD8FF8@0,f32,trial,map,
+CamMovementThirdPersonMotionSickness,direct,g.cod26.pm.1.0.b,1,86BD8FF8@0,f32,trial,map,
+CapFps,direct,s.1.0.cod26.txt,0,CapFps@0,bool,native,native,
+CenterDotEnabled,direct,g.cod26.1.0.b,1,1462CDD0@1,bool,type,map,
+CenterDotScale,direct,g.cod26.1.0.b,1,972F0E83@1,f32,peer,map,
+CenterScoreboard,direct,g.cod26.1.0.b,1,BF1E9986@0,bool,registry_bool,map,#hash_2df89454ab34ea8b
+CinematicEmissive,direct,s.1.0.cod26.txt,0,CinematicEmissive@0,bool,native,native,
+CinematicQuality,direct,s.1.0.cod26.txt,0,CinematicQuality@0,bool,native,native,
+CinematicVolume,direct,g.cod26.1.0.l.txt,0,CinematicVolume@0,f32,native,native,
+CinematicVolume,direct,s.1.0.cod26.txt,0,CinematicVolume@0,f32,native,native,
+CloseInventoryOnSprintEnabled,direct,g.cod26.1.0.b,1,BA562D5D@1,bool,registry_bool,map,#hash_1a96222ddc0c45fb
+CollapsedChatHudBgOpacity,direct,g.cod26.1.0.b,1,DA6B5EE3@0,f32,peer,map,
+CollapsedChatMenuBgOpacity,direct,g.cod26.1.0.b,1,DDFAD98D@0,f32,peer,map,
+ColorBlindFilterUIIntensity,direct,g.cod26.1.0.b,1,A1D167DC@0,f32,peer,map,
+ColorBlindFilterWorldIntensity,direct,g.cod26.1.0.b,1,D5DFC564@0,f32,peer,map,
+CompassVis,direct,g.cod26.1.0.b,1,0BCC90DF@0,bool,registry_bool,map,#hash_16b8b1484d119502
+CompassVis_Ob,direct,g.cod26.1.0.b,1,EE0B1E8D@0,bool,registry_bool,map,#hash_7d286ff628f4576e
+CompassVis_zm,direct,g.cod26.1.0.b,1,C326B159@0,bool,registry_bool,map,#hash_7d6f4ef6293021fe
+ConstrainMouse,direct,s.1.0.cod26.txt,0,ConstrainMouse@1,bool,native,native,
+ControllerHapticsLevel,copy only,g.cod26.1.0.b,1,C3418FC7@1,string,donor,map,#hash_1187e35ff4b6def
+ControllerVibrationIntensity,copy only,g.cod26.1.0.b,1,70BAAD02@1,f32,donor,map,#hash_43c01c90127f8c0c
+ControllerVibrationIntensity_Handheld,direct,g.cod26.1.0.b,1,04BD4A3D@0,f32,peer,map,
+CornerSliceEnabled,direct,g.cod26.1.0.b,1,5B3F4E9F@1,bool,registry_bool,map,#hash_641068ec860ee8a3
+CorpseLimit,direct,s.1.0.cod26.txt,0,CorpseLimit@0,i32,native,native,
+CorpsesCullingThreshold,direct,s.1.0.cod26.txt,0,CorpsesCullingThreshold@0,f32,native,native,
+CrosshairAlpha,copy only,g.cod26.1.0.b,1,1BDFFD65@1,f32,donor,map,#hash_148949115253248d
+CrosshairEnabled,direct,g.cod26.1.0.b,1,7F6CDED8@1,bool,type,map,
+CrosshairSpreadEnabled,direct,g.cod26.1.0.b,1,12F80C95@1,bool,registry_bool,map,#hash_18e1d1d7b2dcc27c
+CrouchType,copy only,g.cod26.1.0.b,1,22AD4813@1,string,donor,map,#hash_726925cad160a0af
+CustomKillfeedDisplayTime,copy only,g.cod26.1.0.b,1,6C067CD9@0,string,donor,map,#hash_186c040dc782e46e
+CustomPingDurationEnabled,copy only,g.cod26.1.0.b,1,DDFCEDE7@0,string,donor,map,#hash_2ba83c853a88c9da
+CustomZoomSensitivityEnabledGpad,direct,g.cod26.1.0.b,1,9C222497@1,bool,registry_bool,map,#hash_77cf8c7da4b893a3
+CustomZoomSensitivityEnabledGyro,direct,g.cod26.1.0.b,1,8879CAB6@1,bool,registry_bool,map,#hash_4371e67dcee6d392
+CustomZoomSensitivityEnabledKBM,direct,g.cod26.1.0.b,1,2A7EBDBF@1,bool,registry_bool,map,#hash_3a4eb7ecf31bfe8b
+DamageBasedHitMarkersEnabled,direct,g.cod26.1.0.b,1,F399CCDC@1,bool,registry_bool,map,#hash_32629b6916d67d3a
+DangerPingBehavior,copy only,g.cod26.1.0.b,1,4DC2F760@0,string,donor,map,#hash_18cc91e290700d5e
+DeferredPhysics,direct,s.1.0.cod26.txt,0,DeferredPhysics@0,enum,native,native,
+DepthOfFieldQuality,direct,s.1.0.cod26.txt,0,DepthOfFieldQuality@0,enum,native,native,
+DirectionalCompassType,copy only,g.cod26.1.0.b,1,AAE113FD@0,string,donor,map,#hash_4cd154c95c39f404
+DirectionalCompassType,copy only,g.cod26.pm.1.0.b,1,AAE113FD@0,string,donor,map,#hash_4cd154c95c39f404
+DisableWinKey,direct,g.cod26.1.0.b,1,5F099DAA@0,bool,registry_bool,map,#hash_52017266a79c3c9f
+Display Gamma,direct,g.cod26.1.0.l.txt,0,Display Gamma@0,f32,native,native,
+DisplayGamma,direct,s.1.0.cod26.txt,0,DisplayGamma@0,enum,native,native,
+DisplayHardwareAlertIcon,direct,g.cod26.1.0.b,1,4BBF56C8@0,bool,type,map,
+DisplayMode,direct,s.1.0.cod26.txt,0,DisplayMode@0,enum,native,native,
+DisplayNetworkAlertIcon,direct,g.cod26.1.0.b,1,87205484@0,bool,type,map,
+DisplayTelemetryBattery,copy only,g.cod26.1.0.b,1,89DE577D@0,string,donor,map,#hash_5a1d9379b0410e6a
+DisplayTelemetryCpuTime,direct,g.cod26.1.0.b,1,52FB1D4B@0,bool,type,map,
+DisplayTelemetryFPS,direct,g.cod26.1.0.b,1,9ED6157F@0,bool,type,map,
+DisplayTelemetryGpuClock,direct,g.cod26.1.0.b,1,BE791250@0,bool,type,map,
+DisplayTelemetryGpuTemperature,direct,g.cod26.1.0.b,1,DBBA2414@0,bool,type,map,
+DisplayTelemetryGpuTime,direct,g.cod26.1.0.b,1,983ECF37@0,bool,type,map,
+DisplayTelemetryHitchSeverity,direct,g.cod26.1.0.b,1,565CA6D9@0,bool,type,map,
+DisplayTelemetryInputLatency,direct,g.cod26.1.0.b,1,966E401E@0,bool,type,map,
+DisplayTelemetryLatency,direct,g.cod26.1.0.b,1,2DCB0B52@0,bool,type,map,
+DisplayTelemetrySystemClock,direct,g.cod26.1.0.b,1,584FE801@0,bool,type,map,
+DisplayTelemetryVRAMUsage,direct,g.cod26.1.0.b,1,EE369365@0,bool,type,map,
+DLSSFrameGeneration,direct,s.1.0.cod26.txt,0,DLSSFrameGeneration@0,bool,native,native,
+DLSSFrameGenerationDynamicMulti,direct,s.1.0.cod26.txt,0,DLSSFrameGenerationDynamicMulti@0,f32,native,native,
+DLSSFrameGenerationDynamicMulti,direct,s.1.0.cod26.txt,0,DLSSFrameGenerationDynamicMulti@1,f32,native,native,
+DLSSFrameGenerationmultiType,direct,s.1.0.cod26.txt,0,DLSSFrameGenerationmultiType@0,enum,native,native,
+DLSSModelUI,direct,s.1.0.cod26.txt,0,DLSSModelUI@0,enum,native,native,
+DLSSPerfModeMP,direct,s.1.0.cod26.txt,0,DLSSPerfModeMP@0,enum,native,native,
+DLSSSharpnessMP,direct,s.1.0.cod26.txt,0,DLSSSharpnessMP@0,f32,native,native,
+DofEnable,direct,s.1.0.cod26.txt,0,DofEnable@0,enum,native,native,
+DofWeaponDisable,direct,s.1.0.cod26.txt,0,DofWeaponDisable@0,bool,native,native,
+DofWorldDisable,direct,s.1.0.cod26.txt,0,DofWorldDisable@0,bool,native,native,
+DoubleTapPingDelayGpad,copy only,g.cod26.1.0.b,1,13A2530E@1,i32,donor,map,#hash_59d266f2ab020fa2
+DoubleTapPingDelayKBM,copy only,g.cod26.1.0.b,1,95012260@1,i32,donor,map,#hash_4ca094d8e501ba94
+DxrDenoiser,direct,s.1.0.cod26.txt,0,DxrDenoiser@0,enum,native,native,
+DxrMode,direct,s.1.0.cod26.txt,0,DxrMode@0,enum,native,native,
+DxrMode,direct,s.1.0.cod26.txt,0,DxrMode@1,enum,native,native,
+DynamicSceneResolution,direct,s.1.0.cod26.txt,0,DynamicSceneResolution@0,bool,native,native,
+DynamicSceneResolutionTarget,direct,s.1.0.cod26.txt,0,DynamicSceneResolutionTarget@0,f32,native,native,
+EffectsVolume,direct,g.cod26.1.0.l.txt,0,EffectsVolume@0,f32,native,native,
+EffectsVolume,direct,s.1.0.cod26.txt,0,EffectsVolume@0,f32,native,native,
+EnableEquipmentMinimalMode,direct,g.cod26.1.0.b,1,CBF76F06@0,bool,registry_bool,map,#hash_a70dd47664ac0ed
+EnableGamepad,direct,g.cod26.1.0.l.txt,0,EnableGamepad@0,bool,native,native,
+EnableGamepadHandheld,direct,g.cod26.1.0.l.txt,0,EnableGamepadHandheld@0,bool,native,native,
+EnableHUD,direct,s.1.0.cod26.txt,0,EnableHUD@0,bool,native,native,
+EnablePAPCamo,direct,g.cod26.1.0.b,1,98055EAF@0,bool,registry_bool,map,#hash_78cb2a63853c488
+EnableVelocityBasedBlur,direct,s.1.0.cod26.txt,0,EnableVelocityBasedBlur@0,bool,native,native,
+EquipmentPanelOpacityPercent,copy only,g.cod26.1.0.b,1,F4BB84E5@0,f32,donor,map,#hash_66036d915c94f8a4
+FilmGrainAttenuation,direct,g.cod26.1.0.b,1,13B89782@0,f32,peer,map,
+FlickStickActivatesGyro,direct,g.cod26.1.0.b,1,CA16EDE9@1,bool,registry_bool,map,#hash_27f36fb837adf22c
+FocusedMode,direct,s.1.0.cod26.txt,0,FocusedMode@0,bool,native,native,
+FocusedModeOpacity,direct,s.1.0.cod26.txt,0,FocusedModeOpacity@0,f32,native,native,
+Fov,direct,g.cod26.1.0.l.txt,0,Fov@1,f32,native,native,
+Fov,direct,g.cod26.pm.1.0.l.txt,0,Fov@0,f32,native,native,
+Freecam_br_exit_closest_behavior_enabled,direct,g.cod26.1.0.b,1,8CB76275@0,bool,registry_bool,map,#hash_412afab2bc0c74a2
+Freecam_br_horizontal_speed,copy only,g.cod26.1.0.b,1,BB399740@0,f32,donor,map,#hash_18ed8c7997bf64c7
+Freecam_br_speed_fast_factor,copy only,g.cod26.1.0.b,1,1A44AD98@0,f32,donor,map,#hash_6ded8912802ce1a
+Freecam_br_speed_slow_factor,copy only,g.cod26.1.0.b,1,0222A38D@0,f32,donor,map,#hash_59a76e15c166f2b9
+Freecam_br_vertical_speed,copy only,g.cod26.1.0.b,1,17279162@0,f32,donor,map,#hash_dddc6b88831aed2
+Freecam_default_fov,copy only,g.cod26.1.0.b,1,D4261084@0,f32,donor,map,#hash_5e8a4d2d1747221d
+Freecam_horizontal_smooth_modifier,copy only,g.cod26.1.0.b,1,1FD0468A@0,f32,donor,map,#hash_10eead37bfecd814
+Freecam_horizontal_speed,copy only,g.cod26.1.0.b,1,72EB9C13@0,f32,donor,map,#hash_7d8a2d4f2c83a7b2
+Freecam_mouse_smooth_factor,copy only,g.cod26.1.0.b,1,3EE8D0D9@0,f32,donor,map,#hash_905d9a867293332
+Freecam_speed_fast_factor,copy only,g.cod26.1.0.b,1,AABE3BFD@0,f32,donor,map,#hash_7767ba8a24d5509d
+Freecam_speed_slow_factor,copy only,g.cod26.1.0.b,1,8C4603CC@0,f32,donor,map,#hash_29f390f567095ecc
+Freecam_speed_toggle,direct,g.cod26.1.0.b,1,F6C5413B@0,bool,registry_bool,map,#hash_5fcbdebf64b8b13e
+Freecam_translation_ignore_pitch,direct,g.cod26.1.0.b,1,4333FA80@0,bool,registry_bool,map,#hash_3457e434e28ea83c
+Freecam_vertical_smooth_modifier,copy only,g.cod26.1.0.b,1,EE383DBC@0,f32,donor,map,#hash_6876a859d5368092
+Freecam_vertical_speed,copy only,g.cod26.1.0.b,1,B234EA85@0,f32,donor,map,#hash_641b444f0e8273d5
+FreeLook,direct,g.cod26.1.0.l.txt,0,FreeLook@0,bool,native,native,
+FSRFrameInterpolation,direct,s.1.0.cod26.txt,0,FSRFrameInterpolation@0,bool,native,native,
+GamepadMenuScrollDelayFirst,direct,s.1.0.cod26.txt,0,GamepadMenuScrollDelayFirst@0,i32,native,native,
+GamepadMenuScrollDelayRestAccel,direct,s.1.0.cod26.txt,0,GamepadMenuScrollDelayRestAccel@0,i32,native,native,
+GamepadMenuScrollDelayRestEnd,direct,s.1.0.cod26.txt,0,GamepadMenuScrollDelayRestEnd@0,i32,native,native,
+GamepadMenuScrollDelayRestStart,direct,s.1.0.cod26.txt,0,GamepadMenuScrollDelayRestStart@0,i32,native,native,
+GlobalPlayerSplashOpacityPercent_Ob,direct,g.cod26.1.0.b,1,A6856886@0,bool,registry_bool,map,#hash_39cc882f85919afe
+GlobalPlayerSplashOpacityPercent_zm,direct,g.cod26.1.0.b,1,B5B95B86@0,bool,registry_bool,map,#hash_39a7a72f8572b36e
+GpadLeftTrigDeadzone,direct,g.cod26.1.0.b,1,23521CC0@1,f32,trial,map,
+GpadMaxDeadzoneLeft,direct,g.cod26.1.0.b,1,F83593EA@1,f32,trial,map,
+GpadMaxDeadzoneRight,direct,g.cod26.1.0.b,1,F4C4D5B7@1,f32,trial,map,
+GpadMinDeadzoneLeft,direct,g.cod26.1.0.b,1,93D9F49C@1,f32,trial,map,
+GpadMinDeadzoneRight,direct,g.cod26.1.0.b,1,83680AE9@1,f32,trial,map,
+GpadRightTrigDeadzone,direct,g.cod26.1.0.b,1,211C4E99@1,f32,trial,map,
+GpadUseReloadProfile,copy only,g.cod26.1.0.b,1,8E0D45EC@1,string,donor,map,#hash_4eea2d0627e29d5c
+GpadUseReloadProfileBr,copy only,g.cod26.1.0.b,1,A3B3E068@0,string,donor,map,#hash_69fea59f36f89269
+GraphicsQuality,direct,s.1.0.cod26.txt,0,GraphicsQuality@0,enum,native,native,
+GrenadeHold,direct,g.cod26.1.0.b,1,746AFDC0@1,bool,registry_bool,map,#hash_64a82806361aedc6
+GrenadeHoldKBM,copy only,g.cod26.1.0.b,1,63AD4E8C@1,i32,donor,map,#hash_189abb6af5d47bc1
+GyroBehavior,copy only,g.cod26.1.0.b,1,37E2A820@1,string,donor,map,#hash_1b90b606c384a369
+GyroFlickStickActivation,copy only,g.cod26.1.0.b,1,5E0CDFE7@1,string,donor,map,#hash_2d6c8f0fb8d01052
+GyroFlickStickThreshold,copy only,g.cod26.1.0.b,1,537C0362@1,f32,donor,map,#hash_65fbb9909ba8ad4d
+GyroFlickStickTime,copy only,g.cod26.1.0.b,1,6D34D3C6@1,f32,donor,map,#hash_15c4d684f309e4c3
+GyroFlickStickTurnSmoothingThreshold,direct,g.cod26.1.0.b,1,3027EE09@1,f32,peer,map,
+GyroFovSensitivityScaling,direct,g.cod26.1.0.b,1,24D4FCBD@1,bool,registry_bool,map,#hash_73b6c85533c949fc
+GyroGravityVectorEnabled,direct,g.cod26.1.0.b,1,4B265050@1,bool,registry_bool,map,#hash_7bccaaae61d2f5b9
+GyroInputSteadyingInitialScale,copy only,g.cod26.1.0.b,1,B3E42582@1,f32,donor,map,#hash_6613f886a828138e
+GyroInputSteadyingThreshold,copy only,g.cod26.1.0.b,1,E3ED959F@1,f32,donor,map,#hash_32bb1ef8cd9f4e98
+GyroInvertHorizontal,direct,g.cod26.1.0.b,1,F08B00C2@1,bool,registry_bool,map,#hash_6be0a639c7419ec0
+GyroInvertVertical,direct,g.cod26.1.0.b,1,5CE2FAA4@1,bool,registry_bool,map,#hash_2f64de172ec12caa
+GyroRatchetingAction,copy only,g.cod26.1.0.b,1,0204AEAF@1,string,donor,map,#hash_e6de9132970c367
+GyroSensitivityHorizontal,copy only,g.cod26.1.0.b,1,886A7671@1,f32,donor,map,#hash_630eadabf00a3a6f
+GyroSensitivityVertical,copy only,g.cod26.1.0.b,1,EA196973@1,f32,donor,map,#hash_17938da8309f8541
+GyroUsesAdsStickSensitivity,direct,g.cod26.1.0.b,1,4C517513@1,bool,registry_bool,map,#hash_709922d119d22831
+Handheld Fov,direct,g.cod26.1.0.l.txt,0,Handheld Fov@0,f32,native,native,
+Handheld Fov,direct,g.cod26.pm.1.0.l.txt,0,Handheld Fov@0,f32,native,native,
+HDR,direct,s.1.0.cod26.txt,0,HDR@0,enum,native,native,
+HDRGamma,direct,g.cod26.1.0.l.txt,0,HDRGamma@0,f32,native,native,
+HDRMaxLum,direct,g.cod26.1.0.l.txt,0,HDRMaxLum@0,f32,native,native,
+HDRMinLum,direct,g.cod26.1.0.l.txt,0,HDRMinLum@0,f32,native,native,
+HDRUseWindowsDisplayMapping,direct,g.cod26.1.0.l.txt,0,HDRUseWindowsDisplayMapping@0,bool,native,native,
+HealthWidgetVisibility,direct,g.cod26.1.0.b,1,CAA049C3@0,bool,registry_bool,map,#hash_6dd1f0f1eb4d8ccd
+HideWeaponUI,direct,g.cod26.1.0.b,1,5414AEE7@0,bool,registry_bool,map,#hash_633e38142a2357d5
+HighVisibilityModeAllies,direct,g.cod26.1.0.b,1,5E9B884C@0,bool,registry_bool,map,#hash_e71b1cf50b22995
+HighVisibilityModeContested,direct,g.cod26.1.0.b,1,19BEE04F@0,bool,registry_bool,map,#hash_6b1974421deda54
+HighVisibilityModeDarkBackground,direct,g.cod26.1.0.b,1,2F01E91E@0,bool,registry_bool,map,#hash_3bd3fbcd5c02d6c
+HighVisibilityModeEnabled,direct,g.cod26.1.0.b,1,D1E2BA07@0,bool,registry_bool,map,#hash_1dec4705a8377cf4
+HighVisibilityModeEnemies,direct,g.cod26.1.0.b,1,177C84BE@0,bool,registry_bool,map,#hash_57dd0928be1e4cc1
+HighVisibilityModeNeutrals,direct,g.cod26.1.0.b,1,29DF4682@0,bool,registry_bool,map,#hash_1caa6547a736b787
+HighVisibilityModeOutlineOnly,direct,g.cod26.1.0.b,1,80DF662E@0,bool,registry_bool,map,#hash_75dd975a9167407b
+HitMarkersVisualsEnabled,direct,g.cod26.1.0.b,1,300D2F2F@0,bool,registry_bool,map,#hash_1615c4bb514ee6dc
+HitMarkersVisualsEnabledSP,direct,g.cod26.1.0.b,1,D4B1F92C@0,bool,type,map,
+HitMarkersVisualsEnabledSP,direct,g.cod26.pm.1.0.b,1,D4B1F92C@0,bool,type,map,
+HitMarkersVolume,direct,g.cod26.1.0.l.txt,0,HitMarkersVolume@0,f32,native,native,
+HitMarkersVolume,direct,s.1.0.cod26.txt,0,HitMarkersVolume@0,f32,native,native,
+HoldBreathGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,B83B71AB@1,f32,peer,map,
+HoldManualFireGamepad,direct,g.cod26.1.0.b,1,3DECD60D@1,bool,registry_bool,map,#hash_69ce3dd79dba7fbc
+HoldManualFireKBM,direct,g.cod26.1.0.b,1,EC598BBA@1,bool,registry_bool,map,#hash_19936459aae97d2b
+HoldSprintGamepad,direct,g.cod26.1.0.b,1,41376C97@1,bool,registry_bool,map,#hash_1f4f4a3c5f7d6570
+HoldSprintKeyboard,direct,g.cod26.1.0.b,1,EAE1F5C1@1,bool,registry_bool,map,#hash_31b5cf5dbaa4b140
+HoldWalk,direct,g.cod26.1.0.b,1,CC478319@1,bool,registry_bool,map,#hash_5b31fa06bdf6911d
+HorizontalCompassEnabled,direct,g.cod26.1.0.b,1,12916EC0@1,bool,registry_bool,map,#hash_46c91341bde343a2
+HUDHorizBound,direct,g.cod26.1.0.l.txt,0,HUDHorizBound@0,f32,native,native,
+HUDVertBound,direct,g.cod26.1.0.l.txt,0,HUDVertBound@0,f32,native,native,
+ImmerseSpatialAudio,direct,g.cod26.1.0.l.txt,0,ImmerseSpatialAudio@0,bool,native,native,
+InputRelatedPrompts,copy only,g.cod26.1.0.b,1,93E6170D@0,i32,donor,map,#hash_12d45eca94caa5fb
+IntelXeFG,direct,s.1.0.cod26.txt,0,IntelXeFG@0,bool,native,native,
+IntelXEFGMulti,direct,s.1.0.cod26.txt,0,IntelXEFGMulti@0,i32,native,native,
+IntelXeLL,direct,s.1.0.cod26.txt,0,IntelXeLL@0,bool,native,native,
+IntelXeLL,direct,s.1.0.cod26.txt,0,IntelXeLL@1,bool,native,native,
+InteractPromptVis,direct,g.cod26.1.0.b,1,62D9B809@0,bool,registry_bool,map,#hash_10f572fef60da4d
+InteractPromptVis_OB,direct,g.cod26.1.0.b,1,A21DE40F@0,bool,registry_bool,map,#hash_115552fef654295
+InteractPromptVis_ZM,direct,g.cod26.1.0.b,1,833989BF@0,bool,registry_bool,map,#hash_ce3a2fef291211
+InvalidCmdHintBlinkInterval,direct,s.1.0.cod26.txt,0,InvalidCmdHintBlinkInterval@0,i32,native,native,
+InvalidCmdHintDuration,direct,s.1.0.cod26.txt,0,InvalidCmdHintDuration@0,i32,native,native,
+InvertedFlashEnabled,direct,g.cod26.1.0.b,1,81F3FC8F@0,bool,registry_bool,map,#hash_4af6e9a81ee89dd5
+InvertPitchFlyingGamepad,direct,g.cod26.1.0.b,1,05A24F81@1,bool,registry_bool,map,#hash_20dd6fb976f94d2f
+InvertPitchGamepad,direct,g.cod26.1.0.b,1,F3BCD960@1,bool,registry_bool,map,#hash_aca9544a7e2e449
+InvertPitchThirdPersonGamepad,direct,g.cod26.1.0.b,1,030793BE@1,bool,registry_bool,map,#hash_1c64082b03c831c2
+InvertPitchThirdPersonKBM,direct,g.cod26.1.0.b,1,FE538A91@1,bool,registry_bool,map,#hash_62d18c650486558d
+InvertPitchVehicleGroundGamepad,direct,g.cod26.1.0.b,1,CCC00C1B@1,bool,registry_bool,map,#hash_66b1ec9ce1a618a3
+IsAlternateDetonateGpad,direct,g.cod26.1.0.b,1,09E8298B@1,bool,registry_bool,map,#hash_3c214764a392e53f
+IsAlternateDetonateGpad,direct,g.cod26.pm.1.0.b,1,09E8298B@1,bool,registry_bool,map,#hash_3c214764a392e53f
+IsAlternateDetonateKBM,direct,g.cod26.1.0.b,1,97021523@1,bool,registry_bool,map,#hash_7f546d65d46c937
+IsAlternateDetonateKBM,direct,g.cod26.pm.1.0.b,1,97021523@1,bool,registry_bool,map,#hash_7f546d65d46c937
+IsAutoSkipKillcam,direct,g.cod26.1.0.b,1,366169A8@0,bool,registry_bool,map,#hash_294157b585d04f62
+JoystickInventoryNavEnabled,direct,g.cod26.1.0.b,1,8C794723@1,bool,registry_bool,map,#hash_6b8edb8b47ebd49b
+JumpScareEnabled,direct,g.cod26.1.0.b,1,5F844418@0,bool,registry_bool,map,#hash_d62ae56c14c850d
+KBMUseReloadProfile,copy only,g.cod26.1.0.b,1,BC39C7E4@1,string,donor,map,#hash_45b3080245e7a8c1
+KilledMessageOpacityPercent_Ob,direct,g.cod26.1.0.b,1,5B39E40B@0,bool,registry_bool,map,#hash_13008b2be1ce1d5a
+KilledMessageOpacityPercent_zm,direct,g.cod26.1.0.b,1,7469699B@0,bool,registry_bool,map,#hash_12c0822be1982a1a
+LandVehicleStickSensitivityMultiplier,direct,g.cod26.1.0.b,1,665138AC@1,f32,peer,map,
+LedgeHangMantleBehaviorGpad,copy only,g.cod26.1.0.b,1,1967B75D@1,string,donor,map,#hash_6a1533e064942c7d
+LoadoutInfoVis,direct,g.cod26.1.0.b,1,2A784487@0,bool,registry_bool,map,#hash_11af75f294f8153
+LoadoutInfoVis_Ob,direct,g.cod26.1.0.b,1,F05AD5C5@0,bool,registry_bool,map,#hash_113f95f2949660b
+LoadoutInfoVis_zm,direct,g.cod26.1.0.b,1,15755381@0,bool,registry_bool,map,#hash_154125f297f747b
+LocationSelectorCursorGamepadSpeedMultiplier,direct,g.cod26.1.0.b,1,D950645C@1,f32,peer,map,
+LookKeybindsSensitivityHorizontal,direct,g.cod26.1.0.b,1,FADFF106@1,f32,peer,map,
+LookKeybindsSensitivityVertical,direct,g.cod26.1.0.b,1,F46638B0@1,f32,peer,map,
+MantleAssistBackwardsGamepad,direct,g.cod26.1.0.b,1,29918B4C@1,bool,registry_bool,map,#hash_72085ea1126d9e25
+MantleAssistBackwardsKBM,direct,g.cod26.1.0.b,1,E024395B@1,bool,registry_bool,map,#hash_6f07ae79a90171a2
+MantleAssistCheckAngleGamepad,copy only,g.cod26.1.0.b,1,4FC49A3D@0,string,donor,map,#hash_20f7815aae1aebbb
+MantleAssistCheckAngleKBM,copy only,g.cod26.1.0.b,1,75C4214A@0,string,donor,map,#hash_781c337773eaa1b3
+MantleAssistSidewaysGamepad,direct,g.cod26.1.0.b,1,64175AD9@1,bool,registry_bool,map,#hash_29a962d6ceec524e
+MantleAssistSidewaysKBM,direct,g.cod26.1.0.b,1,9695223E@1,bool,registry_bool,map,#hash_3c28441543782a81
+MantleAssistTacSprintOnlyGamepad,direct,g.cod26.1.0.b,1,D3F2A384@1,bool,registry_bool,map,#hash_20167b23ec923753
+MantleAssistTacSprintOnlyKBM,direct,g.cod26.1.0.b,1,1426BFA3@1,bool,registry_bool,map,#hash_5374a05cf572d65c
+MapAssistOption,copy only,g.cod26.1.0.b,1,21AA3BA7@0,string,donor,map,#hash_7b68a760832b73ff
+MapLocationSelectionCursorSpeed,direct,s.1.0.cod26.txt,0,MapLocationSelectionCursorSpeed@0,f32,native,native,
+MapLocationSelectionCursorSpeedMouse,direct,s.1.0.cod26.txt,0,MapLocationSelectionCursorSpeedMouse@0,f32,native,native,
+MarksEntsPlayerOnly,direct,s.1.0.cod26.txt,0,MarksEntsPlayerOnly@0,bool,native,native,
+MaxFpsInGame,direct,s.1.0.cod26.txt,0,MaxFpsInGame@0,i32,native,native,
+MaxFpsInMenu,direct,s.1.0.cod26.txt,0,MaxFpsInMenu@0,i32,native,native,
+MaxFpsOutOfFocus,direct,s.1.0.cod26.txt,0,MaxFpsOutOfFocus@0,i32,native,native,
+MedalNotificationVis,direct,g.cod26.1.0.b,1,CD434263@0,bool,registry_bool,map,#hash_485adee9dec2e8bb
+MedalNotificationVis_OB,direct,g.cod26.1.0.b,1,5F106759@0,bool,registry_bool,map,#hash_4d6716c0e3d14301
+MedalNotificationVis_ZM,direct,g.cod26.1.0.b,1,6BF02825@0,bool,registry_bool,map,#hash_4da6f3c0e406eb7d
+MicrophoneVolume,direct,g.cod26.1.0.l.txt,0,MicrophoneVolume@0,f32,native,native,
+MicThreshold,direct,s.1.0.cod26.txt,0,MicThreshold@0,f32,native,native,
+MinimapIconScalePercent,copy only,g.cod26.1.0.b,1,BE4C5DBE@0,f32,donor,map,#hash_6a9a0096353eeec9
+MinimapInfoVisibility,copy only,g.cod26.1.0.b,1,3B3FE214@0,string,donor,map,#hash_3416357957d5e495
+MinimapOpacityPercent_Ob,direct,g.cod26.1.0.b,1,4166ED62@0,bool,registry_bool,map,#hash_fde4b085aa9f25a
+MinimapOpacityPercent_zm,direct,g.cod26.1.0.b,1,283767D2@0,bool,registry_bool,map,#hash_f9e42085a73ff1a
+MinimapRadarBackingEnabled,direct,g.cod26.1.0.b,1,66E470C6@1,bool,registry_bool,map,#hash_580fcb2be772c0f1
+MinimapScalePercent,copy only,g.cod26.1.0.b,1,B4C88037@0,f32,donor,map,#hash_17a8573ac3a0d4d1
+MinimapStyleBR,copy only,g.cod26.1.0.b,1,F9E81DF9@0,string,donor,map,#hash_3f6496805789bfdb
+ModelQuality,direct,s.1.0.cod26.txt,0,ModelQuality@0,enum,native,native,
+MonoSound,direct,g.cod26.1.0.l.txt,0,MonoSound@0,bool,native,native,
+MonoSoundAmount,direct,g.cod26.1.0.l.txt,0,MonoSoundAmount@0,f32,native,native,
+MotionBlur,direct,s.1.0.cod26.txt,0,MotionBlur@0,enum,native,native,
+MotionControlBorder,copy only,g.cod26.1.0.b,1,CFF36C76@0,string,donor,map,#hash_a8417c1b6634024
+MotionControlBorderColor,copy only,g.cod26.1.0.b,1,73201359@0,string,donor,map,#hash_5e6f31aad8fbbce4
+MotionControlBorderOpacity,copy only,g.cod26.1.0.b,1,2A61A1FF@0,f32,donor,map,#hash_6caac8ba700709fa
+MotionControlDotGrid,copy only,g.cod26.1.0.b,1,5C1A2EB3@0,string,donor,map,#hash_4cb4dd6ca68b07ce
+MotionControlDotGridThickness,copy only,g.cod26.1.0.b,1,3E3997CB@0,i32,donor,map,#hash_5ce9b642a6d2b79b
+MotionControlHorizontalLine,copy only,g.cod26.1.0.b,1,4C4765A2@0,string,donor,map,#hash_cce08aa299078dd
+MotionControlHorizontalLineThickness,copy only,g.cod26.1.0.b,1,2EA5F49C@0,i32,donor,map,#hash_1e7769afee1f6db0
+MotionControlVignettage,direct,g.cod26.1.0.b,1,AFF891EA@0,bool,registry_bool,map,#hash_149b82068078fff0
+MotionControlVignettageColor,copy only,g.cod26.1.0.b,1,A58C087D@0,string,donor,map,#hash_9e2f643e182bef0
+MotionControlVignettageOpacity,copy only,g.cod26.1.0.b,1,3920F1FB@0,f32,donor,map,#hash_23945834c1ea0e7e
+MotionControlVisualAnchorsOpacity,copy only,g.cod26.1.0.b,1,C1FF4C53@0,f32,donor,map,#hash_5755c012c62ffcb5
+MountButtonConfig,copy only,g.cod26.1.0.b,1,6C92030C@1,string,donor,map,#hash_1096c04feb3ccd31
+MountButtonConfigKBM,copy only,g.cod26.1.0.b,1,D7061878@1,string,donor,map,#hash_5a6abe0c5d42970a
+MountMovementEnabledGamepad,direct,g.cod26.1.0.b,1,BFF1DEC3@0,bool,registry_bool,map,#hash_126100396e6de116
+MountMovementEnabledKBM,direct,g.cod26.1.0.b,1,4685D5AC@0,bool,registry_bool,map,#hash_208b6a4f683a732e
+MountPullAwayDelayTypeGamepad,copy only,g.cod26.1.0.b,1,D73701F9@1,string,donor,map,#hash_3a270389f058565b
+MountPullAwayDelayTypeGamepad,copy only,g.cod26.1.0.b,1,D73701F9@2,string,donor,map,#hash_3a270389f058565b
+MountPullAwayDelayTypeKBM,copy only,g.cod26.1.0.b,1,043A605E@1,string,donor,map,#hash_6c525e44b6b751d7
+MountPullAwayDelayTypeKBM,copy only,g.cod26.1.0.b,1,043A605E@2,string,donor,map,#hash_6c525e44b6b751d7
+MountReturnEnabledGamepad,direct,g.cod26.1.0.b,1,99234598@0,bool,registry_bool,map,#hash_2f66a9a7981e8939
+MountReturnEnabledKBM,direct,g.cod26.1.0.b,1,05EA0C7F@0,bool,registry_bool,map,#hash_4374ef2872cb7985
+MouseAcceleration,direct,g.cod26.1.0.l.txt,0,MouseAcceleration@1,f32,native,native,
+MouseAdsUseMonitorDistance,direct,g.cod26.1.0.b,1,CD3CE852@1,bool,registry_bool,map,#hash_63c17ed9aa0311ba
+MouseAirSensitivityMultiplier,direct,g.cod26.1.0.l.txt,0,MouseAirSensitivityMultiplier@1,f32,native,native,
+MouseFilter,direct,g.cod26.1.0.l.txt,0,MouseFilter@1,f32,native,native,
+MouseFlightHorizontalSensibility,direct,g.cod26.1.0.l.txt,0,MouseFlightHorizontalSensibility@0,f32,native,native,
+MouseFlightVerticalSensibility,direct,g.cod26.1.0.l.txt,0,MouseFlightVerticalSensibility@0,f32,native,native,
+MouseFlyingVehicleInvertPitch,direct,g.cod26.1.0.l.txt,0,MouseFlyingVehicleInvertPitch@1,bool,native,native,
+MouseGroundVehicleInvertPitch,direct,g.cod26.1.0.l.txt,0,MouseGroundVehicleInvertPitch@1,bool,native,native,
+MouseHorizontalSensibility,direct,g.cod26.1.0.l.txt,0,MouseHorizontalSensibility@0,f32,native,native,
+MouseInGameTabletSensitivity,direct,g.cod26.1.0.l.txt,0,MouseInGameTabletSensitivity@1,f32,native,native,
+MouseInvertPitch,direct,g.cod26.1.0.l.txt,0,MouseInvertPitch@0,bool,native,native,
+MouseLandSensitivityMultiplier,direct,g.cod26.1.0.l.txt,0,MouseLandSensitivityMultiplier@1,f32,native,native,
+MouseMonitorDistanceCoeff,direct,g.cod26.1.0.l.txt,0,MouseMonitorDistanceCoeff@1,f32,native,native,
+MouseSmoothing,direct,g.cod26.1.0.l.txt,0,MouseSmoothing@1,bool,native,native,
+MouseVerticalSensibility,direct,g.cod26.1.0.l.txt,0,MouseVerticalSensibility@1,f32,native,native,
+MouseWheelDelay,copy only,g.cod26.1.0.b,1,4AB2B98A@1,i32,donor,map,#hash_3eb463f2e4d978f4
+MusicVolume,direct,g.cod26.1.0.l.txt,0,MusicVolume@0,f32,native,native,
+MusicVolume,direct,s.1.0.cod26.txt,0,MusicVolume@0,f32,native,native,
+MuteAllNotifications,direct,g.cod26.1.0.b,1,E0717279@0,bool,type,map,
+MuteAudioWhileOutOfFocus,direct,g.cod26.1.0.l.txt,0,MuteAudioWhileOutOfFocus@0,bool,native,native,
+MuteLicensedMusic,direct,g.cod26.1.0.l.txt,0,MuteLicensedMusic@0,bool,native,native,
+NameplateDisplay,copy only,g.cod26.1.0.b,1,47568AFC@0,string,donor,map,#hash_1ebf4a89de262ad7
+NotificationAlertChallenges,direct,g.cod26.1.0.b,1,FA9A58E2@0,bool,registry_bool,map,#hash_2ed562c837f31613
+NotificationAlertChannelRequests,direct,g.cod26.1.0.b,1,25A8F7F1@0,bool,registry_bool,map,#hash_59c45ea5d8b1c60e
+NotificationAlertChannelWhisper,direct,g.cod26.1.0.b,1,E70C0A87@0,bool,registry_bool,map,#hash_1ff23bd7538b55d
+NotificationAlertFriendRequests,direct,g.cod26.1.0.b,1,C56979B2@0,bool,registry_bool,map,#hash_77b54facc02ea673
+NotificationAlertGameMessages,direct,g.cod26.1.0.b,1,51086B6A@0,bool,registry_bool,map,#hash_46b1fa017acc4db7
+NotificationAlertMyChannelMessages,direct,g.cod26.1.0.b,1,728DAB31@0,bool,registry_bool,map,#hash_39a4be3a703b5c80
+NotificationAlertPartyRequests,direct,g.cod26.1.0.b,1,34D2CDCE@0,bool,registry_bool,map,#hash_1df5d042865bff61
+notificationAlertWeaponBuilds,direct,g.cod26.1.0.b,1,B2209DC1@0,bool,registry_bool,october,#hash_83fb8d8b7c71e04
+NVIDIAImageScalingMP,direct,s.1.0.cod26.txt,0,NVIDIAImageScalingMP@0,bool,native,native,
+NVIDIAImageScalingQualityMP,direct,s.1.0.cod26.txt,0,NVIDIAImageScalingQualityMP@0,enum,native,native,
+NVIDIAImageScalingSharpnessMP,direct,s.1.0.cod26.txt,0,NVIDIAImageScalingSharpnessMP@0,f32,native,native,
+NvidiaReflex,direct,s.1.0.cod26.txt,0,NvidiaReflex@0,enum,native,native,
+ObitFeedOpacityPercent_Ob,direct,g.cod26.1.0.b,1,F36CA369@0,bool,registry_bool,map,#hash_673c881f366eefa4
+ObitFeedOpacityPercent_zm,direct,g.cod26.1.0.b,1,009C1615@0,bool,registry_bool,map,#hash_67169b1f364e40b0
+Orbitalcam_angle_is_fixed,direct,g.cod26.1.0.b,1,87DDA917@0,bool,registry_bool,map,#hash_1b551e2c40ac4b3f
+Orbitalcam_mouse_smooth_factor,copy only,g.cod26.1.0.b,1,61B1BFE2@0,f32,donor,map,#hash_45baeb0940c02be5
+ParachuteAutoDeployBehaviorGpadPremium,copy only,g.cod26.1.0.b,1,D3297631@1,string,donor,map,#hash_64f29fb51ab97fee
+ParachuteAutoDeployBehaviorKBM,copy only,g.cod26.1.0.b,1,67DCB58A@1,string,donor,map,#hash_792517085e02ecef
+ParticleQuality,direct,s.1.0.cod26.txt,0,ParticleQuality@0,enum,native,native,
+PersistentDamageLayer,direct,s.1.0.cod26.txt,0,PersistentDamageLayer@0,bool,native,native,
+PickUpFeedVis_OB,direct,g.cod26.1.0.b,1,F825B90F@0,bool,registry_bool,map,#hash_4005411ae48097a5
+PickUpFeedVis_ZM,direct,g.cod26.1.0.b,1,D9415EBF@0,bool,registry_bool,map,#hash_402a661ae49ff2c1
+PickupPromptVis,direct,g.cod26.1.0.b,1,F823B36B@0,bool,registry_bool,map,#hash_1932e5a68f2e0449
+PickupPromptVis_OB,direct,g.cod26.1.0.b,1,0D151231@0,bool,registry_bool,map,#hash_25bea4e752afc1cf
+PickupPromptVis_ZM,direct,g.cod26.1.0.b,1,29F4EC2D@0,bool,registry_bool,map,#hash_25e385e752cea95f
+PingDurationOption,copy only,g.cod26.1.0.b,1,1E6FF538@0,i32,donor,map,#hash_4fc8810d16a1ba5a
+PitchSpeed,direct,s.1.0.cod26.txt,0,PitchSpeed@0,f32,native,native,
+PlayerHudPromptsVisibility,copy only,g.cod26.1.0.b,1,6ED97420@0,i32,donor,map,#hash_2432de843ca3e682
+PreferredDisplayMode,direct,s.1.0.cod26.txt,0,PreferredDisplayMode@0,enum,native,native,
+ProgressionSplashVis,direct,g.cod26.1.0.b,1,19728767@0,bool,registry_bool,map,#hash_3f0d959c2758c67d
+ProgressionSplashVis_OB,direct,g.cod26.1.0.b,1,11B668E5@0,bool,registry_bool,map,#hash_3f14739c275eab65
+ProgressionSplashVis_ZM,direct,g.cod26.1.0.b,1,36D279A1@0,bool,registry_bool,map,#hash_3f3a989c277fb981
+ProneType,copy only,g.cod26.1.0.b,1,71ABE9AD@1,string,donor,map,#hash_638601f92d1dee39
+quitScreenOnDamageEnabled,direct,g.cod26.1.0.b,1,0742CE0F@0,bool,registry_bool,october,#hash_71bb60dfbf549213
+ReflectionProbeHalfResolution,direct,s.1.0.cod26.txt,0,ReflectionProbeHalfResolution@0,bool,native,native,
+ReflectionProbeRelighting,direct,s.1.0.cod26.txt,0,ReflectionProbeRelighting@0,i32,native,native,
+Rumble,direct,g.cod26.1.0.b,1,B729A8B4@1,bool,type,map,
+Rumble_Handheld,direct,g.cod26.1.0.b,1,708AC333@1,bool,registry_bool,map,#hash_4130a8f0c11780f
+ScoreFeedOpacityPercent_Ob,direct,g.cod26.1.0.b,1,D459C3DD@0,bool,registry_bool,map,#hash_3e142fe8eeeb1a18
+ScoreFeedOpacityPercent_zm,direct,g.cod26.1.0.b,1,E9260989@0,bool,registry_bool,map,#hash_3e412ae8ef11ff84
+ScorestreakVis,direct,g.cod26.1.0.b,1,078C10F3@0,bool,registry_bool,map,#hash_240c5ee532b875a6
+ScorestreakVis_Ob,direct,g.cod26.1.0.b,1,33FB67A9@0,bool,registry_bool,map,#hash_240564e532b2612a
+ScorestreakVis_zm,direct,g.cod26.1.0.b,1,412ADA55@0,bool,registry_bool,map,#hash_24315be532d78cca
+ScoreVis,direct,g.cod26.1.0.b,1,38CB1359@0,bool,registry_bool,map,#hash_38a13676ec6421c
+ScoreVis_OB,direct,g.cod26.1.0.b,1,AC5D4F1F@0,bool,registry_bool,map,#hash_1425c0ee8a3c7460
+ScoreVis_ZM,direct,g.cod26.1.0.b,1,CD29A7AF@0,bool,registry_bool,map,#hash_13e4ebee8a05267c
+ScreenSpaceShadowQuality,direct,s.1.0.cod26.txt,0,ScreenSpaceShadowQuality@0,enum,native,native,
+SelectBrStaminaBar,copy only,g.cod26.1.0.b,1,2311D7B7@0,i32,donor,map,#hash_7299ca6b053a700d
+ShaderQuality,direct,s.1.0.cod26.txt,0,ShaderQuality@0,enum,native,native,
+ShadingQuality,direct,s.1.0.cod26.txt,0,ShadingQuality@0,enum,native,native,
+ShadowFilteringQuality,direct,s.1.0.cod26.txt,0,ShadowFilteringQuality@0,enum,native,native,
+ShadowQuality,direct,s.1.0.cod26.txt,0,ShadowQuality@0,enum,native,native,
+ShoulderSwapSharedInputKBM,direct,g.cod26.1.0.b,1,2B930083@1,bool,registry_bool,map,#hash_143fc92f976a1eff
+showAttachmentsDuringInspect,direct,g.cod26.1.0.b,1,42D9D341@0,bool,registry_bool,october,#hash_7392b90fcbae5de0
+ShowBlood,direct,s.1.0.cod26.txt,0,ShowBlood@0,bool,native,native,
+ShowBrass,direct,s.1.0.cod26.txt,0,ShowBrass@0,bool,native,native,
+ShowFPSCounter,direct,s.1.0.cod26.txt,0,ShowFPSCounter@0,bool,native,native,
+ShowSoundMuted,direct,g.cod26.1.0.b,1,280C227A@0,bool,type,map,
+ShowVoiceChatMuted,direct,g.cod26.1.0.b,1,927E4C6F@0,bool,type,map,
+SkipIntro,direct,s.1.0.cod26.txt,0,SkipIntro@1,bool,native,native,
+slideAndDtpHoldTimeGpad,copy only,g.cod26.1.0.b,1,1E790B0B@0,string,donor,october,#hash_28fa47df63bd1a11
+slideAndDtpHoldTimeKBM,copy only,g.cod26.1.0.b,1,70A09DA3@0,string,donor,october,#hash_377561b1bc453399
+SlideDiveBehaviorGamepad,copy only,g.cod26.1.0.b,1,E10F75D9@1,string,donor,map,#hash_5bd894a75fd0730
+SlideDiveInvertHoldKBM,direct,g.cod26.1.0.b,1,6AC04EA7@1,bool,registry_bool,map,#hash_1d76a00eb93773c7
+SlideDiveSharedInputKBM,direct,g.cod26.1.0.b,1,414E4285@1,bool,registry_bool,map,#hash_4703fc484edbf3b7
+SMAAFilmicAlphaStrength,direct,s.1.0.cod26.txt,0,SMAAFilmicAlphaStrength@0,f32,native,native,
+SndHitmarkerPreset,copy only,g.cod26.1.0.b,1,D37301D0@0,string,donor,map,#hash_7ad3585f8c29dbb5
+Sound_hcomp_Curve0,copy only,g.cod26.1.0.b,1,31C61B8C@0,i32,donor,map,#hash_1ae00d438e39a85
+Sound_hcomp_Curve1,copy only,g.cod26.1.0.b,1,32C61D1F@0,i32,donor,map,#hash_7be559c2fcfd755
+Sound_hcomp_Curve10,copy only,g.cod26.1.0.b,1,1CDFF0FD@0,i32,donor,map,#hash_31669659f7338b9b
+Sound_hcomp_Curve11,copy only,g.cod26.1.0.b,1,1BDFEF6A@0,i32,donor,map,#hash_4423f0960bcf5464
+Sound_hcomp_Curve12,copy only,g.cod26.1.0.b,1,1ADFEDD7@0,i32,donor,map,#hash_7fa30e2275d4bbb2
+Sound_hcomp_Curve13,copy only,g.cod26.1.0.b,1,19DFEC44@0,i32,donor,map,#hash_43bda9977cf15218
+Sound_hcomp_Curve14,copy only,g.cod26.1.0.b,1,18DFEAB1@0,i32,donor,map,#hash_307a80b96849f6d6
+Sound_hcomp_Curve15,copy only,g.cod26.1.0.b,1,17DFE91E@0,i32,donor,map,#hash_6cec42b27c7985a1
+Sound_hcomp_Curve2,copy only,g.cod26.1.0.b,1,33C61EB2@0,i32,donor,map,#hash_63ef207e0f0de1dc
+Sound_hcomp_Curve3,copy only,g.cod26.1.0.b,1,34C62045@0,i32,donor,map,#hash_63109febb6e366f3
+Sound_hcomp_Curve4,copy only,g.cod26.1.0.b,1,2DC61540@0,i32,donor,map,#hash_585bd5f60f073e45
+Sound_hcomp_Curve5,copy only,g.cod26.1.0.b,1,2EC616D3@0,i32,donor,map,#hash_3467e3930aa9fd27
+Sound_hcomp_Curve6,copy only,g.cod26.1.0.b,1,2FC61866@0,i32,donor,map,#hash_726ddbe4eee147c9
+Sound_hcomp_Curve7,copy only,g.cod26.1.0.b,1,30C619F9@0,i32,donor,map,#hash_3f45b1b3e1b639ec
+Sound_hcomp_Curve8,copy only,g.cod26.1.0.b,1,39C62824@0,i32,donor,map,#hash_784b30ee85068b10
+Sound_hcomp_Curve9,copy only,g.cod26.1.0.b,1,3AC629B7@0,i32,donor,map,#hash_11e623c1245ea30
+Sound_hcomp_enabled,direct,g.cod26.1.0.b,1,94973A7E@0,bool,registry_bool,map,#hash_88ec17c51bccd4c
+splashes_callout_body_shield_setting_wz,copy only,g.cod26.1.0.b,1,05F62D27@0,i32,donor,map,#hash_329c35b3cf8bedc1
+splashes_callout_contracts_setting_wz,copy only,g.cod26.1.0.b,1,676200AE@0,i32,donor,map,#hash_736396ccdc5ec51e
+splashes_callout_downs_setting_mp,copy only,g.cod26.1.0.b,1,A32BBA64@0,i32,donor,map,#hash_1bf20eee37c9af08
+splashes_callout_downs_setting_wz,copy only,g.cod26.1.0.b,1,951E2CD0@0,i32,donor,map,#hash_1ba710ee3789c6f4
+splashes_callout_eliminations_setting_wz,copy only,g.cod26.1.0.b,1,AEE0BA25@0,i32,donor,map,#hash_18d7acc9f81dd1e5
+splashes_callout_gulag_setting_wz,copy only,g.cod26.1.0.b,1,FC6B16B3@0,i32,donor,map,#hash_4a9ec958d5af1275
+splashes_callout_killstreak_use_setting_wz,copy only,g.cod26.1.0.b,1,67C1A225@0,i32,donor,map,#hash_266dc915939b7dd5
+splashes_callout_redeployment_setting_wz,copy only,g.cod26.1.0.b,1,B41025AD@0,i32,donor,map,#hash_623e02108be328dd
+splashes_callout_revives_setting_wz,copy only,g.cod26.1.0.b,1,FAA983D1@0,i32,donor,map,#hash_e6ec52e178df86f
+splashes_callout_special_pickups_setting_wz,copy only,g.cod26.1.0.b,1,BD75F75C@0,i32,donor,map,#hash_546c3e39aee53c48
+splashes_display_duration_setting,copy only,g.cod26.1.0.b,1,94200DDF@0,i32,donor,map,#hash_3e19921afce41094
+splashes_invert_feed_order_setting,direct,g.cod26.1.0.b,1,4935CCFC@0,bool,registry_bool,october,#hash_4dc9cabc1f913ce0
+splashes_update_circle_movement_setting,copy only,g.cod26.1.0.b,1,9F69147A@0,i32,donor,map,#hash_160da95d2444ab04
+splashes_update_contracts_setting_wz,copy only,g.cod26.1.0.b,1,41942AA7@0,i32,donor,map,#hash_5ec4adef4a4c963
+splashes_update_gulag_setting_wz,copy only,g.cod26.1.0.b,1,2AF2833E@0,i32,donor,map,#hash_5b945cb2198b6ae8
+splashes_update_killstreak_warnings_setting_wz,copy only,g.cod26.1.0.b,1,EEC8D140@0,i32,donor,map,#hash_480c76c3f21b03f6
+splashes_update_plunder_setting_wz,copy only,g.cod26.1.0.b,1,8F2560A0@0,i32,donor,map,#hash_3ab6d7bdce1338e2
+splashes_update_public_events_setting_wz,copy only,g.cod26.1.0.b,1,51F40F5B@0,i32,donor,map,#hash_f3d9811fd3f989f
+splashes_update_redeployment_setting_wz,copy only,g.cod26.1.0.b,1,D3935AB6@0,i32,donor,map,#hash_6f55dd06bfb917c2
+splashes_update_resurgence_setting_wz,copy only,g.cod26.1.0.b,1,7554043F@0,i32,donor,map,#hash_14000ea9efec7a31
+Sprint Assist Delay Gamepad,direct,g.cod26.1.0.l.txt,0,Sprint Assist Delay Gamepad@1,i32,native,native,
+Sprint Assist Delay KBM,direct,g.cod26.1.0.l.txt,0,Sprint Assist Delay KBM@1,i32,native,native,
+SprintAfterSlideGpad,direct,g.cod26.1.0.b,1,6B8A3BF8@1,bool,registry_bool,map,#hash_5aebc4ec443841fa
+SprintAfterSlideGpad,direct,g.cod26.pm.1.0.b,1,6B8A3BF8@0,bool,registry_bool,map,#hash_5aebc4ec443841fa
+SprintAfterSlideKBM,direct,g.cod26.1.0.b,1,A47456EA@0,bool,registry_bool,map,#hash_1fbd46752ed8f5
+SprintAfterSlideKBM,direct,g.cod26.pm.1.0.b,1,A47456EA@0,bool,registry_bool,map,#hash_1fbd46752ed8f5
+SprintRestoreGpad,direct,g.cod26.1.0.b,1,4C5722D3@1,bool,registry_bool,map,#hash_bd4edd0d11761a7
+SprintRestoreGpad,direct,g.cod26.pm.1.0.b,1,4C5722D3@0,bool,registry_bool,map,#hash_bd4edd0d11761a7
+SprintRestoreKBM,direct,g.cod26.1.0.b,1,1A90769B@1,bool,registry_bool,map,#hash_432f29014cf0d8ef
+SprintRestoreKBM,direct,g.cod26.pm.1.0.b,1,1A90769B@0,bool,registry_bool,map,#hash_432f29014cf0d8ef
+SquadVis,direct,g.cod26.1.0.b,1,11660F95@0,bool,registry_bool,map,#hash_58b815e44900198
+SquadVis_Ob,direct,g.cod26.1.0.b,1,405E89F3@0,bool,registry_bool,map,#hash_696488f764f0a9d4
+SquadVis_zm,direct,g.cod26.1.0.b,1,493E4473@0,bool,registry_bool,map,#hash_69ab5bf7652c6000
+SSRQuality,direct,s.1.0.cod26.txt,0,SSRQuality@0,enum,native,native,
+SSRQuality,direct,s.1.0.cod26.txt,0,SSRQuality@1,enum,native,native,
+STLodSkip,direct,s.1.0.cod26.txt,0,STLodSkip@0,i32,native,native,
+SubdivisionLevel,direct,s.1.0.cod26.txt,0,SubdivisionLevel@0,i32,native,native,
+Subtitles,direct,g.cod26.1.0.b,1,1DCEF1FE@0,bool,type,map,
+SubtitlesBgOpacity,direct,g.cod26.1.0.b,1,C69297E2@0,f32,peer,map,
+SubtitlesBR,direct,g.cod26.1.0.b,1,363DF212@0,bool,registry_bool,map,#hash_5c3b36b6f3fee4a7
+SubtitlesFontSize,copy only,g.cod26.1.0.b,1,505AA796@0,i32,donor,map,#hash_5040684eb5d80ab2
+SubtitlesMP,direct,g.cod26.1.0.b,1,3E26A55B@0,bool,type,map,
+SubtitlesOB,direct,g.cod26.1.0.b,1,2021F8F3@0,bool,registry_bool,map,#hash_5c451cb6f4070cfe
+SubtitlesSP,direct,g.cod26.1.0.b,1,3A179485@0,bool,type,map,
+SubtitlesZM,direct,g.cod26.1.0.b,1,2901B373@0,bool,registry_bool,map,#hash_5c203bb6f3e8256e
+SustainabilityMenuSceneResolution,direct,s.1.0.cod26.txt,0,SustainabilityMenuSceneResolution@0,enum,native,native,
+SustainabilityPauseRendering,direct,s.1.0.cod26.txt,0,SustainabilityPauseRendering@0,bool,native,native,
+SustainabilityPauseRendering,direct,s.1.0.cod26.txt,0,SustainabilityPauseRendering@1,i32,native,native,
+SustainabilityReduceQualityIdle,direct,s.1.0.cod26.txt,0,SustainabilityReduceQualityIdle@0,enum,native,native,
+SustainabilityReduceQualityIdle,direct,s.1.0.cod26.txt,0,SustainabilityReduceQualityIdle@1,enum,native,native,
+SwimDiveFromNonSprintGamepad,direct,g.cod26.1.0.b,1,5ED27625@1,bool,registry_bool,map,#hash_50d2f1ef05486152
+SwimDiveFromNonSprintKBM,direct,g.cod26.1.0.b,1,677CE9E2@1,bool,registry_bool,map,#hash_3e89cb0e3724237d
+TacticalADSGamepadSensitivityMultiplier,direct,g.cod26.1.0.b,1,B8AF9E7F@1,f32,peer,map,
+TacticalAdsMouseSensitivityMultiplier,direct,g.cod26.1.0.l.txt,0,TacticalAdsMouseSensitivityMultiplier@1,f32,native,native,
+TacticalADSResetBehaviorGpad,copy only,g.cod26.1.0.b,1,AD3D5351@1,string,donor,map,#hash_68dad854f574cd64
+TacticalADSResetBehaviorKBM,copy only,g.cod26.1.0.b,1,52D965B9@1,string,donor,map,#hash_5d591458abdbeafb
+TacticalSprintGpad,copy only,g.cod26.1.0.b,1,71618A92@1,string,donor,map,#hash_360b80da000500df
+TacticalSprintGpad,copy only,g.cod26.pm.1.0.b,1,71618A92@0,string,donor,map,#hash_360b80da000500df
+TacticalSprintKBM,copy only,g.cod26.1.0.b,1,FE942404@1,string,donor,map,#hash_66786af120d15857
+TacticalSprintKBM,copy only,g.cod26.pm.1.0.b,1,FE942404@0,string,donor,map,#hash_66786af120d15857
+TargetAssist,direct,g.cod26.1.0.b,1,21CD51FF@1,bool,registry_bool,map,#hash_74c3d0af33d21eca
+TargetHorizontalFoVSp,direct,g.cod26.1.0.l.b,1,8106F3B8@0,f32,peer,map,
+TargetHorizontalFoVSp,direct,g.cod26.pm.1.0.l.b,1,8106F3B8@0,f32,peer,map,
+TargetRefreshRate,direct,g.cod26.1.0.l.txt,0,TargetRefreshRate@0,enum,native,native,
+TargetRefreshRate,direct,g.cod26.1.0.l.txt,0,TargetRefreshRate@1,enum,native,native,
+TelemetryScale,copy only,g.cod26.1.0.b,1,974CFD02@0,string,donor,map,#hash_4c62add32bc45a55
+TelescopeVolume,direct,g.cod26.1.0.l.txt,0,TelescopeVolume@0,f32,native,native,
+TelescopeVolume,direct,s.1.0.cod26.txt,0,TelescopeVolume@0,f32,native,native,
+TerrainQuality,direct,s.1.0.cod26.txt,0,TerrainQuality@0,enum,native,native,
+Tessellation,direct,s.1.0.cod26.txt,0,Tessellation@0,enum,native,native,
+TextChat background opacity,direct,g.cod26.1.0.txt,0,TextChat background opacity@0,f32,native,native,
+TextChatAlertSound,direct,g.cod26.1.0.b,1,2B1C307D@0,bool,registry_bool,map,#hash_371f802e1ddd4b74
+TextChatFontSizeIndex,copy only,g.cod26.1.0.b,1,8338F2E0@0,i32,donor,map,#hash_37103668937363bb
+TextChatTimeDisplayed,direct,g.cod26.1.0.b,1,09D23908@0,i32,peer,map,
+TextureFilter,direct,s.1.0.cod26.txt,0,TextureFilter@0,enum,native,native,
+TextureQuality,direct,s.1.0.cod26.txt,0,TextureQuality@0,i32,native,native,
+ThirdPersonADS,direct,g.cod26.1.0.b,1,DF77480F@0,bool,registry_bool,map,#hash_64f5881e9741ac33
+ThirdPersonADSCorrectionKBM,direct,g.cod26.1.0.b,1,D97DBDC5@0,bool,registry_bool,map,#hash_19ee468bb207b8f3
+ThirdPersonFov,direct,g.cod26.1.0.l.txt,0,ThirdPersonFov@1,f32,native,native,
+ThirdPersonFov,direct,g.cod26.pm.1.0.l.txt,0,ThirdPersonFov@0,f32,native,native,
+ThirdPersonMouseSensitivityMultiplier,direct,g.cod26.1.0.b,1,E94D915E@1,f32,peer,map,
+ThirdPersonParachuteCamActivation,copy only,g.cod26.1.0.b,1,F2F42EAD@0,string,donor,map,#hash_3dc3fb186d9a4b10
+ThirdPersonStickSensitivityMultiplier,direct,g.cod26.1.0.b,1,BE15CF6B@1,f32,peer,map,
+ThxLssEnabled,direct,g.cod26.1.0.l.txt,0,ThxLssEnabled@0,bool,native,native,
+ToggleADSEnabledGamepad,direct,g.cod26.1.0.b,1,F78F4D4D@1,bool,registry_bool,map,#hash_2463b1f12b9f0b13
+ToggleADSEnabledKeyboard,direct,g.cod26.1.0.b,1,E041167F@1,bool,registry_bool,map,#hash_2b5f5bb2195bfead
+ToggleBackpackCursor,direct,g.cod26.1.0.b,1,C99D6CB9@1,bool,registry_bool,map,#hash_4430f22be32fec73
+ToggleEquipmentWheelEnabled,direct,g.cod26.1.0.b,1,6F397B7B@0,bool,registry_bool,map,#hash_437ddfcda6ea1c61
+ToggleGameStats,direct,g.cod26.1.0.b,1,A44E078A@1,bool,registry_bool,map,#hash_7be339b3b5e32274
+ToggleMapCursorEnable,direct,g.cod26.1.0.b,1,656B6FA4@1,bool,registry_bool,map,#hash_13cc74783f558c13
+togglePingToStreakCycleUp,direct,g.cod26.1.0.b,1,FE9C1329@1,bool,registry_bool,map,#hash_77b23b07994105ac
+ToggleRadialWidgetKBM,direct,g.cod26.1.0.b,1,3587AB22@1,bool,registry_bool,map,#hash_79e1e5c48876c612
+ToggleScoreboardCursor,direct,g.cod26.1.0.b,1,3382B229@1,bool,registry_bool,map,#hash_e68a85d6853801f
+ToggleScoreboardGpad,direct,g.cod26.1.0.b,1,359319A9@1,bool,registry_bool,map,#hash_3e5c50f57575f59f
+ToggleScoreboardKBM,direct,g.cod26.1.0.b,1,1F9AA861@1,bool,registry_bool,map,#hash_4bb74d44231b97cc
+ToggleScoreboardMap,direct,g.cod26.1.0.b,1,9E00A56B@1,bool,registry_bool,map,#hash_5a73a6442ab8b096
+ToggleTacticalADSConfig,copy only,g.cod26.1.0.b,1,D32022A0@1,string,donor,map,#hash_5129ea97e1ea1db5
+ToggleTacticalADSConfigKBM,copy only,g.cod26.1.0.b,1,A7138DEC@1,string,donor,map,#hash_316ee0c55b798c2e
+ToggleTooltipEnable,direct,g.cod26.1.0.b,1,CDB433EF@0,bool,registry_bool,map,#hash_3b471c8ae101eb61
+UseHoldKBMProfile,direct,g.cod26.1.0.b,1,E206FF1C@1,bool,registry_bool,map,#hash_38f87d213b49b06b
+UseOSCursors,direct,s.1.0.cod26.txt,0,UseOSCursors@1,bool,native,native,
+UserEcoLowBatteryModeUI,direct,s.1.0.cod26.txt,0,UserEcoLowBatteryModeUI@0,bool,native,native,
+UserEcoLowBatteryThresholdUI,direct,s.1.0.cod26.txt,0,UserEcoLowBatteryThresholdUI@0,i32,native,native,
+UserEcoLowBatteryThresholdUI,direct,s.1.0.cod26.txt,0,UserEcoLowBatteryThresholdUI@1,i32,native,native,
+VehicleADSLeanoutGamepad,direct,g.cod26.1.0.b,1,9D5B6514@1,bool,registry_bool,map,#hash_42d1de3bc8ff2ccd
+VehicleADSLeanoutKBM,direct,g.cod26.1.0.b,1,0E441313@1,bool,registry_bool,map,#hash_17bd84eccfe24f3a
+VehicleCameraAutoRecenterKeyboard,copy only,g.cod26.1.0.b,1,9BFCDDEA@1,string,donor,map,#hash_7f6078a0b6a033e0
+VehicleCameraAutoRecenterKeyboard,copy only,g.cod26.1.0.b,1,9BFCDDEA@2,string,donor,map,#hash_7f6078a0b6a033e0
+VehicleControlOptionIndexGamepad,direct,g.cod26.1.0.b,1,0464184A@1,bool,registry_bool,map,#hash_30f1beb01da695e5
+VehicleControlOptionIndexKBM,direct,g.cod26.1.0.b,1,47B472A5@1,bool,registry_bool,map,#hash_152e75341b0c162
+VehicleControlOptionIndexKillstreaksGamepad,direct,g.cod26.1.0.b,1,6967B7E9@0,bool,registry_bool,map,#hash_7c681ef55cc089b1
+VehicleControlOptionIndexKillstreaksKBM,direct,g.cod26.1.0.b,1,D1B655EE@0,bool,registry_bool,map,#hash_34989ae6b66559a6
+VehicleFreeLookActivationKBM,copy only,g.cod26.1.0.b,1,10BD1EB6@1,string,donor,map,#hash_25fd5994f09827f2
+VehicleHudPromptsVisibility,copy only,g.cod26.1.0.b,1,0DADAC9F@0,i32,donor,map,#hash_7055823bf5e6572d
+VehicleHudPromptsVisibility,copy only,g.cod26.pm.1.0.b,1,0DADAC9F@0,i32,donor,map,#hash_7055823bf5e6572d
+VehicleInitialFreeLookGamepad,direct,g.cod26.1.0.b,1,94BD2C93@1,bool,registry_bool,map,#hash_5101765c198c2bfd
+VehicleInitialFreeLookKBM,direct,g.cod26.1.0.b,1,5CEBA7DC@1,bool,registry_bool,map,#hash_64ed373ba40f48ca
+VehicleMouseSteerSensitivity,direct,s.1.0.cod26.txt,0,VehicleMouseSteerSensitivity@0,f32,native,native,
+ViewHorzSensitivity,direct,g.cod26.1.0.b,1,3FBBBA5C@1,f32,trial,map,
+ViewVertSensitivity,direct,g.cod26.1.0.b,1,FD578836@1,f32,trial,map,
+VoiceChatVolume,direct,g.cod26.1.0.l.txt,0,VoiceChatVolume@0,f32,native,native,
+VoiceInputVolume,direct,g.cod26.1.0.l.txt,0,VoiceInputVolume@0,f32,native,native,
+VoiceInputVolumeBoost,direct,g.cod26.1.0.l.txt,0,VoiceInputVolumeBoost@0,i32,native,native,
+VoiceOutputVolume,direct,g.cod26.1.0.l.txt,0,VoiceOutputVolume@0,f32,native,native,
+VoiceOutputVolumeBoost,direct,g.cod26.1.0.l.txt,0,VoiceOutputVolumeBoost@0,i32,native,native,
+VoicePushToTalk,direct,s.1.0.cod26.txt,0,VoicePushToTalk@0,bool,native,native,
+VoiceVolume,direct,g.cod26.1.0.l.txt,0,VoiceVolume@0,f32,native,native,
+VoiceVolume,direct,s.1.0.cod26.txt,0,VoiceVolume@0,f32,native,native,
+Volume,direct,g.cod26.1.0.l.txt,0,Volume@0,f32,native,native,
+Volume,direct,s.1.0.cod26.txt,0,Volume@0,f32,native,native,
+VolumetricQuality,direct,s.1.0.cod26.txt,0,VolumetricQuality@0,enum,native,native,
+VolumetricQuality,direct,s.1.0.cod26.txt,0,VolumetricQuality@1,enum,native,native,
+VRS,direct,s.1.0.cod26.txt,0,VRS@0,bool,native,native,
+VSync,direct,s.1.0.cod26.txt,0,VSync@0,enum,native,native,
+VSyncInMenu,direct,s.1.0.cod26.txt,0,VSyncInMenu@0,enum,native,native,
+WallJumpAssistGamepad,copy only,g.cod26.1.0.b,1,E02D92C1@0,string,donor,map,#hash_6b1b0085f9949f4c
+WallJumpAssistKBM,copy only,g.cod26.1.0.b,1,02CAF356@0,string,donor,map,#hash_2582939af386839b
+WallJumpBehaviorGpad,copy only,g.cod26.1.0.b,1,3AF8DDED@0,string,donor,map,#hash_59f7200532fe2aed
+WallJumpBehaviorKBM,copy only,g.cod26.1.0.b,1,48611C05@0,string,donor,map,#hash_3595e609e9294f5a
+WarTracksVolume,direct,g.cod26.1.0.l.txt,0,WarTracksVolume@0,f32,native,native,
+WarTracksVolume,direct,s.1.0.cod26.txt,0,WarTracksVolume@0,f32,native,native,
+WaterCausticsMode,direct,s.1.0.cod26.txt,0,WaterCausticsMode@0,enum,native,native,
+WaterWaveWetness,direct,s.1.0.cod26.txt,0,WaterWaveWetness@0,bool,native,native,
+WeaponCycleDelay,direct,s.1.0.cod26.txt,0,WeaponCycleDelay@0,i32,native,native,
+WeaponMotionBlur,direct,s.1.0.cod26.txt,0,WeaponMotionBlur@0,bool,native,native,
+WeatherGridVolumesQuality,direct,s.1.0.cod26.txt,0,WeatherGridVolumesQuality@0,enum,native,native,
+WindowsSonicEnable,direct,s.1.0.cod26.txt,0,WindowsSonicEnable@0,bool,native,native,
+WingsuitAutoDeployGpad,direct,g.cod26.1.0.b,1,E1322D65@0,bool,registry_bool,october,#hash_6feab04e6ef16472
+WingsuitAutoDeployKbm,direct,g.cod26.1.0.b,1,6B49E16D@0,bool,registry_bool,october,#hash_3940b2a00598efa4
+WorldStreamingQuality,direct,s.1.0.cod26.txt,0,WorldStreamingQuality@0,enum,native,native,
+XeSSQuality,direct,s.1.0.cod26.txt,0,XeSSQuality@0,enum,native,native,
+YawSpeed,direct,s.1.0.cod26.txt,0,YawSpeed@0,f32,native,native,
+zmDamageNumbersVisible,direct,g.cod26.1.0.b,1,95F16879@0,bool,registry_bool,october,#hash_4aa97dee81d82d88
+ZoomHybridCmdGamepad,copy only,g.cod26.1.0.b,1,307301CB@1,string,donor,map,#hash_d27bc9097361fd1
+ZoomHybridCmdKBM,copy only,g.cod26.1.0.b,1,726CE464@1,string,donor,map,#hash_2116199820eee9c6
+ZoomHybridCmdKBM,copy only,g.cod26.pm.1.0.b,1,726CE464@0,string,donor,map,#hash_2116199820eee9c6
