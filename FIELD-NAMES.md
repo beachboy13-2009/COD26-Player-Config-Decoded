@@ -1,6 +1,6 @@
 # Hash-matched field names
 
-777 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
+779 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
 
 | Field ID | Name | Stores and suffixes |
 |---|---|---|
@@ -64,6 +64,8 @@
 | `B8841649` | `AlwaysBlockClanInvites` | `g.cod26.1.0.b@0` |
 | `1D21AA4B` | `AmmoCounterOpacityPercent` | `g.cod26.1.0.b@0` |
 | `09677993` | `AppearOffline` | `g.cod26.1.0.b@0` |
+| `94E9FA29` | `appliedhudlayoutindex_wz` | `g.cod26.1.0.b@0` |
+| `ACD5F698` | `appliedhudthemeindex_wz` | `g.cod26.1.0.b@0` |
 | `BD36F045` | `ArachnophobiaMode` | `g.cod26.1.0.b@0` |
 | `30B3622F` | `ArmorPlateApplyGamepad` | `g.cod26.1.0.b@0` |
 | `A5232A50` | `ArmorPlateApplyKBM` | `g.cod26.1.0.b@1` |

@@ -2731,11 +2731,11 @@ ToggleTacticalADSConfigKBM@1;5663;43096 = ads_melee
 // 13B89782 [hash matched] f32
 FilmGrainAttenuation@0;54363;47620 = 0.33 // 0.000000 to 1.000000
 
-// 94E9FA29 [unresolved] i32
-94E9FA29@0;6165;11445 = 1
+// 94E9FA29 [hash matched] i32
+appliedhudlayoutindex_wz@0;6165;11445 = 1
 
-// ACD5F698 [unresolved] i32
-ACD5F698@0;6165;11445 = 1
+// ACD5F698 [hash matched] i32
+appliedhudthemeindex_wz@0;6165;11445 = 1
 
 // 5D793CB4 [hash matched] i32
 ThemeHueShift_wz@0;6165;11445 = 1

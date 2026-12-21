@@ -11836,8 +11836,8 @@
     "suffix": 0,
     "descriptor_a": 6165,
     "descriptor_b": 11445,
-    "name": "",
-    "name_status": "unresolved",
+    "name": "appliedhudlayoutindex_wz",
+    "name_status": "hash_matched",
     "earlier_binary_key_and_descriptors_match": true,
     "earlier_binary_type": "i32",
     "source_comment": "94E9FA29 [unverified]"
@@ -11849,8 +11849,8 @@
     "suffix": 0,
     "descriptor_a": 6165,
     "descriptor_b": 11445,
-    "name": "",
-    "name_status": "unresolved",
+    "name": "appliedhudthemeindex_wz",
+    "name_status": "hash_matched",
     "earlier_binary_key_and_descriptors_match": true,
     "earlier_binary_type": "i32",
     "source_comment": "ACD5F698 [unverified]"

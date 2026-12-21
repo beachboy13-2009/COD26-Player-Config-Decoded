@@ -1,6 +1,6 @@
 # Decoding progress · December 20–21, 2026
 
-The first field map identified 692 records. The current map identifies 834 of 953 records (87.5%), with 115 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
+The first field map identified 692 records. The current map identifies 836 of 953 records (87.7%), with 113 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
 
 ## What changed
 
@@ -28,6 +28,14 @@ Before the external-reference pass, the offline reader labeled 1,674 of 2,000 CO
 The BO7 Lua reference supplies four previously unresolved names directly; two more follow from the device-suffix family. Seven additional ID/name pairs occur only in the COD25 snapshots. See [external reference findings](UPSTREAM-REFERENCES.md) for the evidence, version caveats, and comparison against other projects.
 
 The legacy reader now labels 1,700 of 2,000 records, including 34 additional COD25-only names. The [source evidence index](upstream-field-evidence.csv) also links 133 previously mapped COD26 IDs to literal profile arguments in the BO7 Lua scripts.
+
+## Follow-up: dynamic mode names, menu cross-references and large dictionary scan
+
+Two more COD26 profile names match the HUD editor's mode-suffixed fields: `94E9FA29` = `appliedhudlayoutindex_wz` and `ACD5F698` = `appliedhudthemeindex_wz`. The [helper](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/hudeditorutils.dec.lua#L320-L348) appends the mode suffix at runtime. Both fields are also present in the COD25 legacy streams. Coverage is now 836/953 COD26 and 1,704/2,000 COD25.
+
+Two previously unresolved legacy CDB tokens now match the observed IDs: `gobblegum_vis` and `display_player_healthbars`. The [menu source index](menu-profile-evidence.csv) records 139 literal option-to-profile references covering 127 distinct menu keys and 117 known COD26 profile IDs. These are version-specific source associations, not additional COD26 field-name matches.
+
+The [offline candidate scanner](scan_reference_names.py) supports plain-text hash dictionaries and local Lua references. The full BO7/global hash index is a larger local research job; the [handoff](ASUS-RESEARCH-HANDOFF.md) describes the inputs and checks. Results from the large dictionaries have not yet been obtained.
 
 ## How to read the results
 

@@ -1,6 +1,6 @@
 # Open field IDs
 
-115 distinct unresolved IDs cover 119 profile records. Select a store and line to see the original comment, value and surrounding settings. Repeated IDs are grouped together.
+113 distinct unresolved IDs cover 117 profile records. Select a store and line to see the original comment, value and surrounding settings. Repeated IDs are grouped together.
 
 | ID | Payload type | Source lines |
 |---|---|---|
@@ -114,8 +114,6 @@
 | `1CBA869A` | f32 | [g.cod26.1.0.b L2627](player.26/ACCOUNT/g.cod26.1.0.b#L2627) |
 | `1F4BF5CC` | f32 | [g.cod26.1.0.b L2630](player.26/ACCOUNT/g.cod26.1.0.b#L2630) |
 | `3704E632` | string | [g.cod26.1.0.b L2696](player.26/ACCOUNT/g.cod26.1.0.b#L2696) |
-| `94E9FA29` | i32 | [g.cod26.1.0.b L2738](player.26/ACCOUNT/g.cod26.1.0.b#L2738) |
-| `ACD5F698` | i32 | [g.cod26.1.0.b L2741](player.26/ACCOUNT/g.cod26.1.0.b#L2741) |
 | `677427B4` | word32 | [g.cod26.1.0.l.b L8](player.26/ACCOUNT/g.cod26.1.0.l.b#L8) |
 | `9186A3D5` | bool | [g.cod26.pm.1.0.b L62](player.26/ACCOUNT/g.cod26.pm.1.0.b#L62) |
 | `8093720E` | bool | [g.cod26.pm.1.0.b L65](player.26/ACCOUNT/g.cod26.pm.1.0.b#L65) |

@@ -99,6 +99,8 @@ def verify():
         if row["evidence"].startswith("derived device suffix"):
             check(row["profile_name"] in {row["source_identifier"] + suffix
                   for suffix in ("Gpad", "KBM")}, f"Source device family mismatch: {key}")
+        elif row["evidence"].startswith("derived mode suffix"):
+            check(row["profile_name"] == row["source_identifier"] + "_wz", f"Source mode family mismatch: {key}")
         else:
             check(field_id(row["source_identifier"]) == key, f"Literal source hash mismatch: {key}")
     print(f"{len(evidence)} source evidence rows checked")
@@ -122,6 +124,23 @@ def verify():
             else:
                 check(len(selected) == (28 if category == "favorites" else 63), "COD26 catalog length")
                 check(all(r["token"] for r in selected), "Expected a COD26 name or suffix")
+    # Validate the literal source-reference directory against the public ID maps.
+    by_menu = {}
+    for row in catalog:
+        by_menu.setdefault(row["id_hex"], []).append(row)
+    with (ROOT / "menu-profile-evidence.csv").open(encoding="utf-8", newline="") as f:
+        associations = list(csv.DictReader(f))
+    for row in associations:
+        key = row["profile_id"]
+        check(field_id(row["source_identifier"]) == key, f"Menu/profile source hash mismatch: {key}")
+        entries = by_menu.get(row["menu_id"], [])
+        check(row["catalog_versions"] == ";".join(sorted({r["version"] for r in entries})),
+              f"Source catalog mismatch: {row['menu_id']}")
+        check(not row["menu_token"] or any(r["token"] == row["menu_token"] for r in entries),
+              f"Source menu token mismatch: {row['menu_id']}")
+        scope = "COD26" if key in named else "COD25 only" if key in names else "not mapped in supplied profiles"
+        check(row["profile_scope"] == scope, f"Source profile scope mismatch: {key}")
+    print(f"{len(associations)} menu-to-profile source association rows checked")
     print(f"{len(historical)} COD25 records and {len(catalog)} menu directory rows checked")
     print(f"37 archive members and {len(keys)} profile records checked")
     print(f"{totals['named']} named records ({len(named)} IDs), {totals['unresolved']} unresolved ({len(unresolved)} IDs)")

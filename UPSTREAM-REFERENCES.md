@@ -19,7 +19,7 @@ The [source evidence index](upstream-field-evidence.csv) contains references to 
 
 The source also explicitly references the previously mapped `hasEverSeen_CODAccountOTP` ([source](https://github.com/ate47/bo7-source/blob/41dc0230522e3a7c0fab3d9d8b68f923e4287907/src-2025-11-10/luafile/ui/utils/optionsdata.dec.lua#L8193-L8213)). This corroborates a settings/UI reference in that build; it provides no evidence of matchmaking or enforcement behavior.
 
-Three unresolved legacy menu IDs occur as option-table keys with explicit references to separately identified profile names (below). These are **menu-to-profile associations**, not recovered menu-token spellings; the menu directory continues to mark the tokens unresolved.
+Three legacy menu IDs initially unresolved occur as option-table keys with explicit references to separately identified profile names (below). In the follow-up pass, two of their exact menu tokens were recovered by snake-case normalization of the literal profile names and independent 63-bit seed hashing: `gobblegum_vis` and `display_player_healthbars`. The `soundImmerseEnable` association still has no matched menu token.
 
 | COD25 menu ID | Associated profile name | Source |
 |---|---|---|
@@ -45,4 +45,4 @@ The editor documents an older CSB layout distinct from the eleven-byte record he
 
 ## Remaining work
 
-115 COD26 IDs (119 records) remain without matched names. The strongest follow-up source is a version-matched settings/menu definition or more literal identifiers from the BO7 interface scripts. Use source links, full identifiers, and independently reproduced hashes; retain raw IDs when spelling is uncertain.
+After the [dynamic mode-name follow-up](REFERENCE-SCAN.md), 113 COD26 IDs (117 records) remain without matched names. The strongest follow-up source is a version-matched settings/menu definition or more literal identifiers from the BO7 interface scripts. Use source links, full identifiers, and independently reproduced hashes; retain raw IDs when spelling is uncertain.

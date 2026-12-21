@@ -162,7 +162,7 @@ COD25,presets,4,HUD A,10,483,010F572FEF60DA4D,menu,interact_prompt_vis_mp,name_m
 COD25,presets,4,HUD A,11,492,12C0822BE1982A1A,menu,killed_message_opacity_zm,name_match,0
 COD25,presets,4,HUD A,12,501,3F3A989C277FB981,menu,progression_splash_vis_zm,name_match,0
 COD25,presets,4,HUD A,13,510,3E142FE8EEEB1A18,menu,score_feed_opacity_ob,name_match,0
-COD25,presets,4,HUD A,14,519,611D1AB5ED909650,,,unresolved,0
+COD25,presets,4,HUD A,14,519,611D1AB5ED909650,menu,display_player_healthbars,name_match,0
 COD25,presets,4,HUD A,15,528,25BEA4E752AFC1CF,menu,pickup_prompt_vis_ob,name_match,0
 COD25,presets,4,HUD A,16,537,3E0E35E8EEE6B89C,menu,score_feed_opacity_mp,name_match,0
 COD25,presets,4,HUD A,17,546,3E412AE8EF11FF84,menu,score_feed_opacity_zm,name_match,0
@@ -198,7 +198,7 @@ COD25,presets,5,HUD B,7,808,0113F95F2949660B,menu,loadout_info_vis_ob,name_match
 COD25,presets,5,HUD B,8,817,24315BE532D78CCA,menu,scorestreak_vis_zm,name_match,0
 COD25,presets,5,HUD B,9,826,3F3BBF78E283C76C,menu,quest_vis_zm,name_match,0
 COD25,presets,5,HUD B,10,835,08EBE3F8438D1D9B,menu,timer_vis,name_match,0
-COD25,presets,5,HUD B,11,844,6009F0D7C7812032,,,unresolved,0
+COD25,presets,5,HUD B,11,844,6009F0D7C7812032,menu,gobblegum_vis,name_match,0
 COD25,presets,5,HUD B,12,853,3F0ED478E25CFD30,menu,quest_vis_ob,name_match,0
 COD25,presets,5,HUD B,13,862,0154125F297F747B,menu,loadout_info_vis_zm,name_match,0
 COD25,presets,5,HUD B,14,871,240C5EE532B875A6,menu,scorestreak_vis_mp,name_match,0

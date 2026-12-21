@@ -32,4 +32,6 @@ The menu starting value was derived from a known name and checked across other t
 
 The `shader_quality`, `texture_res` and `reflection_probes_quality` names all match IDs in the quality block. Their COD26 code bytes are 3, 1 and 2 respectively. A name match does not prove what a particular code means in the UI.
 
+The December 21 follow-up recovered two additional COD25 menu tokens, `gobblegum_vis` and `display_player_healthbars`, using the same menu seed. Both have explicit profile associations in the earlier BO7 Lua reference. The [menu-to-profile evidence index](menu-profile-evidence.csv) records source references separately from hash-derived names. It does not interpret stored preset codes as UI option indices.
+
 The public COD26 archive contains text views. Newly listed numeric IDs are limited to name or suffix matches. Anyone can recompute the IDs from these labels. The separate comparison to the original COD26 binary files requires those files. The COD25 binaries are included in the public archive and can be checked directly.
