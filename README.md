@@ -4,7 +4,13 @@ A community-maintained, read-only reference for the Call of Duty COD26 player co
 
 **Download the full original sanitized research archive:** [player.26.zip](player.26.zip). Its checksum is in [SHA256SUMS](SHA256SUMS). The original 37-file archive is included byte for byte, and its complete directory tree is expanded here for browsing.
 
-## Browse the decoded settings
+## Latest decoding results
+
+[Read the updated profiles](decoded/) · [See the new matches and evidence](PROGRESS.md) · [Browse the unresolved IDs](UNRESOLVED.md)
+
+The December 20 pass adds **100 distinct names** across 103 records. The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
+
+## Browse the original snapshot
 - [Main profile (g.cod26.1.0.b)](player.26/ACCOUNT/g.cod26.1.0.b)
 - [PM profile (g.cod26.pm.1.0.b)](player.26/ACCOUNT/g.cod26.pm.1.0.b)
 - [Local main profile](player.26/ACCOUNT/g.cod26.1.0.l.b) and [local PM profile](player.26/ACCOUNT/g.cod26.pm.1.0.l.b)
@@ -19,11 +25,11 @@ The COD26 profile files retain their original names but are human-readable resea
 
 | Store | Records | Hash-matched names | Unresolved names |
 |---|---:|---:|---:|
-| Main profile | 916 | 662 | 254 |
-| PM profile | 34 | 28 | 6 |
+| Main profile | 916 | 762 | 154 |
+| PM profile | 34 | 31 | 3 |
 | Local main profile | 2 | 1 | 1 |
 | Local PM profile | 1 | 1 | 0 |
-| **Total** | **953** | **692** | **261** |
+| **Total** | **953** | **795** | **158** |
 
 The field map is one row per record, including repeated IDs with different suffixes or stores. All 953 record IDs, suffixes and descriptor pairs were cross-checked against an earlier supplied binary snapshot. A name is marked hash-matched only when its lowercase FNV-1a-32 hash matches the observed record ID. This supports the spelling, but it does not establish a setting's runtime behavior. Unmatched candidate names remain explicitly unresolved.
 

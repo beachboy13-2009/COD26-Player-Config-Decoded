@@ -1,0 +1,105 @@
+// COD26 read-only profile view. Each record retains its ID, suffix, descriptors and snapshot value.
+// A hash match checks the name only. Original capitalization is unknown.
+
+// 11F4AE08 [hash matched] string
+ActiveRollBehaviorGpad@0;37467;43096 = double_tap
+
+// 811E5D7A [hash matched] string
+ActiveRollBehaviorKBM@0;37467;43096 = double_tap
+
+// 45DCBC72 [hash matched] string
+AutoMantleAirborneGamepad@0;44770;43096 = manual
+
+// FBBE29E6 [hash matched] string
+AutoMantleAirborneKeyboard@0;44770;43096 = auto
+
+// 09853B86 [hash matched] f32
+CamMovementMotionSickness@0;63540;21371 = 0.5
+
+// 86BD8FF8 [hash matched] f32
+CamMovementThirdPersonMotionSickness@0;63540;21371 = 0.5
+
+// 94A393E2 [hash matched] string
+DedicatedMeleeSlotBehaviorGpad@0;23085;9045 = hold_melee
+
+// 94A393E2 [hash matched] string
+DedicatedMeleeSlotBehaviorGpad@1;11740;9045 = hold_melee
+
+// 94A393E2 [hash matched] string
+DedicatedMeleeSlotBehaviorGpad@2;48062;9045 = hold_melee
+
+// 94A393E2 [hash matched] string
+DedicatedMeleeSlotBehaviorGpad@3;35771;9045 = hold_melee
+
+// 60F29094 [hash matched] string
+DedicatedMeleeSlotBehaviorKBM@0;23085;9045 = carousel
+
+// 60F29094 [hash matched] string
+DedicatedMeleeSlotBehaviorKBM@1;11740;9045 = carousel
+
+// 60F29094 [hash matched] string
+DedicatedMeleeSlotBehaviorKBM@2;48062;9045 = carousel
+
+// 60F29094 [hash matched] string
+DedicatedMeleeSlotBehaviorKBM@3;35771;9045 = carousel
+
+// D4B1F92C [hash matched] bool
+HitMarkersVisualsEnabledSP@0;57752;20945 = true
+
+// 09E8298B [hash matched] bool
+IsAlternateDetonateGpad@1;57752;20945 = true
+
+// 97021523 [hash matched] bool
+IsAlternateDetonateKBM@1;57752;20945 = true
+
+// CCEFA249 [hash matched] string
+MinimapStyle@0;22331;11445 = style
+
+// 9186A3D5 [unresolved] bool
+9186A3D5@0;57752;48403 = false
+
+// 8093720E [unresolved] bool
+8093720E@0;57752;48403 = false
+
+// 60B73FCE [unresolved] bool
+60B73FCE@0;57752;48403 = false
+
+// 6B8A3BF8 [hash matched] bool
+SprintAfterSlideGpad@0;57752;48403 = true
+
+// A47456EA [hash matched] bool
+SprintAfterSlideKBM@0;57752;48403 = true
+
+// FDEB806F [hash matched] bool
+SprintCancelsReloadGpad@0;57752;48403 = false
+
+// FDEB806F [hash matched] string
+SprintCancelsReloadGpad@1;18023;43096 = off
+
+// F01DD007 [hash matched] bool
+SprintCancelsReloadKBM@0;57752;48403 = false
+
+// F01DD007 [hash matched] string
+SprintCancelsReloadKBM@1;18023;43096 = off
+
+// 4C5722D3 [hash matched] bool
+SprintRestoreGpad@0;57752;48403 = false
+
+// 1A90769B [hash matched] bool
+SprintRestoreKBM@0;57752;48403 = false
+
+// 71618A92 [hash matched] string
+TacticalSprintGpad@0;50564;43096 = single_tap_sprint
+
+// FE942404 [hash matched] string
+TacticalSprintKBM@0;50564;43096 = single_tap_sprint
+
+// 0DADAC9F [hash matched] i32
+VehicleHudPromptsVisibility@0;6165;11445 = 1
+
+// 726CE464 [hash matched] string
+ZoomHybridCmdKBM@0;20583;11445 = melee
+
+// AAE113FD [hash matched] string
+DirectionalCompassType@0;50384;11445 = horizontal
+

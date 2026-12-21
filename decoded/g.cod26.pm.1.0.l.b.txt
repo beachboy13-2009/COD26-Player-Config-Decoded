@@ -1,0 +1,6 @@
+// COD26 read-only profile view. Each record retains its ID, suffix, descriptors and snapshot value.
+// A hash match checks the name only. Original capitalization is unknown.
+
+// 8106F3B8 [hash matched] f32
+TargetHorizontalFoVSp@0;24892;5108 = 80 // 60.000000 to 120.000000
+
