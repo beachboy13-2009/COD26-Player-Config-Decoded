@@ -1,6 +1,6 @@
 # Hash-matched field names
 
-771 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
+777 distinct ID/name pairs across the four COD26 profile stores. Repeated records appear separately in the [complete field map](field-map.csv).
 
 | Field ID | Name | Stores and suffixes |
 |---|---|---|
@@ -81,6 +81,11 @@
 | `9B151877` | `AutoDoorPeekGpad` | `g.cod26.1.0.b@1` |
 | `0F5BE31F` | `AutoDoorPeekKBM` | `g.cod26.1.0.b@1` |
 | `C0212788` | `AutoDoorPeekTouch` | `g.cod26.1.0.b@0` |
+| `EDE6DC3C` | `AutoFireAtEnemyVehicles` | `g.cod26.1.0.b@0` |
+| `341407A6` | `AutoFireAtEnemyVehiclesGpad` | `g.cod26.1.0.b@0` |
+| `54F4A708` | `AutoFireAtEnemyVehiclesKBM` | `g.cod26.1.0.b@0` |
+| `879B3623` | `AutoFireAtNeutralVehicles` | `g.cod26.1.0.b@0` |
+| `5FC3EC4F` | `AutoFireAtObjectsBehavior` | `g.cod26.1.0.b@0` |
 | `446A3182` | `AutoFireCrosshair` | `g.cod26.1.0.b@0` |
 | `EE379CD8` | `AutoFireEnableSniperGpad` | `g.cod26.1.0.b@0` |
 | `39A97E4A` | `AutoFireEnableSniperKBM` | `g.cod26.1.0.b@0` |
@@ -439,6 +444,7 @@
 | `C61F8EDC` | `HudLayoutIndex` | `g.cod26.1.0.b@0` |
 | `35223E04` | `HUDMotion` | `g.cod26.1.0.b@0` |
 | `7FD0F016` | `HudVisibility` | `g.cod26.1.0.b@0` |
+| `BFEFC2AC` | `importSettingsNotifRevision` | `g.cod26.1.0.b@0` |
 | `E0AFDD69` | `InGameInputMethod` | `g.cod26.1.0.b@0` |
 | `42FA6D86` | `InGameTextChatEnabled` | `g.cod26.1.0.b@0` |
 | `68D17E4E` | `InitialGameMode` | `g.cod26.1.0.b@0` |

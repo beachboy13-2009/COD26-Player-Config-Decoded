@@ -1,6 +1,6 @@
 # Open field IDs
 
-121 distinct unresolved IDs cover 125 profile records. Select a store and line to see the original comment, value and surrounding settings. Repeated IDs are grouped together.
+115 distinct unresolved IDs cover 119 profile records. Select a store and line to see the original comment, value and surrounding settings. Repeated IDs are grouped together.
 
 | ID | Payload type | Source lines |
 |---|---|---|
@@ -11,11 +11,6 @@
 | `60CAE15E` | bool | [g.cod26.1.0.b L221](player.26/ACCOUNT/g.cod26.1.0.b#L221) |
 | `D5E7CBAD` | bool | [g.cod26.1.0.b L224](player.26/ACCOUNT/g.cod26.1.0.b#L224) |
 | `31AE0BC5` | bool | [g.cod26.1.0.b L227](player.26/ACCOUNT/g.cod26.1.0.b#L227) |
-| `EDE6DC3C` | bool | [g.cod26.1.0.b L230](player.26/ACCOUNT/g.cod26.1.0.b#L230) |
-| `341407A6` | bool | [g.cod26.1.0.b L233](player.26/ACCOUNT/g.cod26.1.0.b#L233) |
-| `54F4A708` | bool | [g.cod26.1.0.b L236](player.26/ACCOUNT/g.cod26.1.0.b#L236) |
-| `879B3623` | bool | [g.cod26.1.0.b L239](player.26/ACCOUNT/g.cod26.1.0.b#L239) |
-| `5FC3EC4F` | string | [g.cod26.1.0.b L242](player.26/ACCOUNT/g.cod26.1.0.b#L242) |
 | `0902D982` | string | [g.cod26.1.0.b L278](player.26/ACCOUNT/g.cod26.1.0.b#L278) |
 | `B02762B4` | string | [g.cod26.1.0.b L281](player.26/ACCOUNT/g.cod26.1.0.b#L281) |
 | `0B98CD7D` | bool | [g.cod26.1.0.b L314](player.26/ACCOUNT/g.cod26.1.0.b#L314) |
@@ -45,7 +40,6 @@
 | `9222ED32` | bool | [g.cod26.1.0.b L1013](player.26/ACCOUNT/g.cod26.1.0.b#L1013) |
 | `6814F3DD` | bool | [g.cod26.1.0.b L1028](player.26/ACCOUNT/g.cod26.1.0.b#L1028) |
 | `BDBDE0DC` | bool | [g.cod26.1.0.b L1046](player.26/ACCOUNT/g.cod26.1.0.b#L1046) |
-| `BFEFC2AC` | i32 | [g.cod26.1.0.b L1145](player.26/ACCOUNT/g.cod26.1.0.b#L1145) |
 | `54940863` | i32 | [g.cod26.1.0.b L1157](player.26/ACCOUNT/g.cod26.1.0.b#L1157) |
 | `CB3E0F10` | string | [g.cod26.1.0.b L1214](player.26/ACCOUNT/g.cod26.1.0.b#L1214) |
 | `6E8EDBB3` | bool | [g.cod26.1.0.b L1217](player.26/ACCOUNT/g.cod26.1.0.b#L1217) |

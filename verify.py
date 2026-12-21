@@ -81,6 +81,27 @@ def verify():
             key = row["id_hex"]
             check(field_id(row["name"]) == key and int(row["record_count"]) == counts[key],
                   f"COD25 name or count mismatch: {key}")
+    # Check the new source-evidence index without needing access to upstream source files.
+    with (ROOT / "upstream-field-evidence.csv").open(encoding="utf-8", newline="") as f:
+        evidence = list(csv.DictReader(f))
+    seen = set()
+    for row in evidence:
+        key = row["id_hex"]
+        check(key not in seen and names.get(key) == row["profile_name"]
+              and field_id(row["profile_name"]) == key, f"Source evidence mismatch: {key}")
+        seen.add(key)
+        if row["scope"] == "COD26":
+            check(key in named, f"COD26 source entry absent: {key}")
+        elif row["scope"] == "COD25 only":
+            check(key not in named and counts[key] > 0, f"Legacy source entry absent: {key}")
+        else:
+            check(False, f"Unrecognized source scope: {key}")
+        if row["evidence"].startswith("derived device suffix"):
+            check(row["profile_name"] in {row["source_identifier"] + suffix
+                  for suffix in ("Gpad", "KBM")}, f"Source device family mismatch: {key}")
+        else:
+            check(field_id(row["source_identifier"]) == key, f"Literal source hash mismatch: {key}")
+    print(f"{len(evidence)} source evidence rows checked")
     with (ROOT / "menu-ids.csv").open(encoding="utf-8", newline="") as f:
         catalog = list(csv.DictReader(f))
     for version in ("COD25", "COD26"):

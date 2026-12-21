@@ -1,6 +1,6 @@
-# Decoding progress · December 20, 2026
+# Decoding progress · December 20–21, 2026
 
-The first field map identified 692 records. The current map identifies 828 of 953 records (86.9%), with 121 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
+The first field map identified 692 records. The current map identifies 834 of 953 records (87.5%), with 115 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
 
 ## What changed
 
@@ -21,7 +21,13 @@ The first update added 100 distinct names across 103 records. This pass adds ano
 
 ## Legacy profiles
 
-The offline reader labels 1,674 of 2,000 COD25 records across all eight archived binary profiles, counting both saved slots. This includes 27 [additional names](cod25-additional-names.csv) with IDs absent from the COD26 profile set. The legacy records are separate from the COD26 coverage figure.
+Before the external-reference pass, the offline reader labeled 1,674 of 2,000 COD25 records across all eight archived binary profiles, counting both saved slots. This includes 27 [additional names](cod25-additional-names.csv) with IDs absent from the COD26 profile set. The legacy records are separate from the COD26 coverage figure.
+
+## Third pass: external references (December 21)
+
+The BO7 Lua reference supplies four previously unresolved names directly; two more follow from the device-suffix family. Seven additional ID/name pairs occur only in the COD25 snapshots. See [external reference findings](UPSTREAM-REFERENCES.md) for the evidence, version caveats, and comparison against other projects.
+
+The legacy reader now labels 1,700 of 2,000 records, including 34 additional COD25-only names. The [source evidence index](upstream-field-evidence.csv) also links 133 previously mapped COD26 IDs to literal profile arguments in the BO7 Lua scripts.
 
 ## How to read the results
 

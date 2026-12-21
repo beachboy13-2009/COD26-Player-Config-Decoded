@@ -223,20 +223,20 @@ D5E7CBAD@0;57752;20945 = true
 // 31AE0BC5 [unresolved] bool
 31AE0BC5@0;57752;20945 = true
 
-// EDE6DC3C [unresolved] bool
-EDE6DC3C@0;57752;48403 = false
+// EDE6DC3C [hash matched] bool
+AutoFireAtEnemyVehicles@0;57752;48403 = false
 
-// 341407A6 [unresolved] bool
-341407A6@0;57752;20945 = true
+// 341407A6 [hash matched] bool
+AutoFireAtEnemyVehiclesGpad@0;57752;20945 = true
 
-// 54F4A708 [unresolved] bool
-54F4A708@0;57752;20945 = true
+// 54F4A708 [hash matched] bool
+AutoFireAtEnemyVehiclesKBM@0;57752;20945 = true
 
-// 879B3623 [unresolved] bool
-879B3623@0;57752;48403 = false
+// 879B3623 [hash matched] bool
+AutoFireAtNeutralVehicles@0;57752;48403 = false
 
-// 5FC3EC4F [unresolved] string
-5FC3EC4F@0;30198;11445 = on
+// 5FC3EC4F [hash matched] string
+AutoFireAtObjectsBehavior@0;30198;11445 = on
 
 // 446A3182 [hash matched] bool
 AutoFireCrosshair@0;57752;48403 = false
@@ -1138,8 +1138,8 @@ HudLayoutIndex@0;6165;7764 = 0
 // 7FD0F016 [hash matched] bool
 HudVisibility@0;57752;20945 = true
 
-// BFEFC2AC [unresolved] i32
-BFEFC2AC@0;6165;7764 = 1
+// BFEFC2AC [hash matched] i32
+importSettingsNotifRevision@0;6165;7764 = 1
 
 // E0AFDD69 [hash matched] string
 InGameInputMethod@0;42183;20945 = keyboard_mouse

@@ -1,6 +1,10 @@
 id_hex,name,record_count
+9ED07201,appliedhudlayoutindex_mp,2
+AB0DA06C,appliedhudthemeindex_mp,2
 7E183B4C,CombatRadialVis,2
+96DC2294,displayPlayerHealthbars,2
 9BC944D3,DisplayTelemetryFOV,2
+ADF6BA57,gobblegumVis,2
 2F0B3C45,HasEverSeenSettings,2
 D9AA148E,HidePartyCode,2
 977A719C,HUDScale_mp,2
@@ -26,3 +30,6 @@ A56519F4,TimerVis,2
 A114EC8F,VehicleControlOptionIndex,2
 4566325E,VehicleControlOptionIndexKillstreaks,2
 8C059403,WeaponMotionBlurEnabled,2
+49291C49,ztronEnablePersistentRoundIndicator,2
+4B01A5E9,ztronEnableRemainingEnemy,2
+50B65B9D,ztronEnableScalePlayerHUD,2

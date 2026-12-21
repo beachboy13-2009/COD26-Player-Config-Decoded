@@ -73,11 +73,11 @@ g.cod26.1.0.b,218,C0212788,0,57752,48403,AutoDoorPeekTouch,hash_matched,True,boo
 g.cod26.1.0.b,221,60CAE15E,0,57752,48403,,unresolved,True,bool,60CAE15E [unverified]
 g.cod26.1.0.b,224,D5E7CBAD,0,57752,20945,,unresolved,True,bool,"gpad half of stem 6F5AE62F, sibling 31AE0BC5, true [unverified]"
 g.cod26.1.0.b,227,31AE0BC5,0,57752,20945,,unresolved,True,bool,"kbm half of stem 6F5AE62F, sibling D5E7CBAD, true [unverified]"
-g.cod26.1.0.b,230,EDE6DC3C,0,57752,48403,,unresolved,True,bool,"base of stem EDE6DC3C, siblings 341407A6 gpad, 54F4A708 kbm, false [unverified]"
-g.cod26.1.0.b,233,341407A6,0,57752,20945,,unresolved,True,bool,"gpad of stem EDE6DC3C, siblings 54F4A708 kbm, EDE6DC3C base, true [unverified]"
-g.cod26.1.0.b,236,54F4A708,0,57752,20945,,unresolved,True,bool,"kbm of stem EDE6DC3C, siblings 341407A6 gpad, EDE6DC3C base, true [unverified]"
-g.cod26.1.0.b,239,879B3623,0,57752,48403,,unresolved,True,bool,879B3623 [unverified]
-g.cod26.1.0.b,242,5FC3EC4F,0,30198,11445,,unresolved,True,string,5FC3EC4F [unverified]
+g.cod26.1.0.b,230,EDE6DC3C,0,57752,48403,AutoFireAtEnemyVehicles,hash_matched,True,bool,"base of stem EDE6DC3C, siblings 341407A6 gpad, 54F4A708 kbm, false [unverified]"
+g.cod26.1.0.b,233,341407A6,0,57752,20945,AutoFireAtEnemyVehiclesGpad,hash_matched,True,bool,"gpad of stem EDE6DC3C, siblings 54F4A708 kbm, EDE6DC3C base, true [unverified]"
+g.cod26.1.0.b,236,54F4A708,0,57752,20945,AutoFireAtEnemyVehiclesKBM,hash_matched,True,bool,"kbm of stem EDE6DC3C, siblings 341407A6 gpad, EDE6DC3C base, true [unverified]"
+g.cod26.1.0.b,239,879B3623,0,57752,48403,AutoFireAtNeutralVehicles,hash_matched,True,bool,879B3623 [unverified]
+g.cod26.1.0.b,242,5FC3EC4F,0,30198,11445,AutoFireAtObjectsBehavior,hash_matched,True,string,5FC3EC4F [unverified]
 g.cod26.1.0.b,245,446A3182,0,57752,48403,AutoFireCrosshair,hash_matched,True,bool,AutoFireCrosshair [verified]
 g.cod26.1.0.b,248,EE379CD8,0,57752,20945,AutoFireEnableSniperGpad,hash_matched,True,bool,"gpad half of stem 246D53AA, sibling 39A97E4A, true [unverified] inferred proposed AutoFireEnableSniperGpad"
 g.cod26.1.0.b,251,39A97E4A,0,57752,20945,AutoFireEnableSniperKBM,hash_matched,True,bool,"kbm half of stem 246D53AA, sibling EE379CD8, true [unverified] inferred proposed AutoFireEnableSniperKBM"
@@ -378,7 +378,7 @@ g.cod26.1.0.b,1133,12916EC0,1,17649,20945,HorizontalCompassEnabled,hash_matched,
 g.cod26.1.0.b,1136,9A9CA046,0,57752,20945,HUDInfoVisibility,hash_matched,True,bool,HUDInfoVisibility [verified]
 g.cod26.1.0.b,1139,C61F8EDC,0,6165,7764,HudLayoutIndex,hash_matched,True,i32,HudLayoutIndex [verified]
 g.cod26.1.0.b,1142,7FD0F016,0,57752,20945,HudVisibility,hash_matched,True,bool,HudVisibility [verified]
-g.cod26.1.0.b,1145,BFEFC2AC,0,6165,7764,,unresolved,True,i32,BFEFC2AC [unverified]
+g.cod26.1.0.b,1145,BFEFC2AC,0,6165,7764,importSettingsNotifRevision,hash_matched,True,i32,BFEFC2AC [unverified]
 g.cod26.1.0.b,1148,E0AFDD69,0,42183,20945,InGameInputMethod,hash_matched,True,string,E0AFDD69 [unverified]
 g.cod26.1.0.b,1151,42FA6D86,0,57752,20945,InGameTextChatEnabled,hash_matched,True,bool,InGameTextChatEnabled [verified]
 g.cod26.1.0.b,1154,93E6170D,0,6165,7764,InputRelatedPrompts,hash_matched,True,i32,InputRelatedPrompts [verified]
