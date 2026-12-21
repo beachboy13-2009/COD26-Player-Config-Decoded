@@ -6,7 +6,7 @@ A community-maintained, read-only reference for the Call of Duty COD26 player co
 
 ## Latest decoding results
 
-[Read the updated profiles](decoded/) · [See the new matches and evidence](PROGRESS.md) · [Browse the unresolved IDs](UNRESOLVED.md)
+[Read the updated profiles](decoded/) · [See the new matches and evidence](PROGRESS.md) · [Browse the unresolved IDs](UNRESOLVED.md) · [Offline editor progress](REENCODING.md)
 
 The updated directory covers **875 of 953 COD26 records (91.82%)**. It adds 36 hash-matched names across 39 records since `9751cbb`. The menu directory now contains full tokens for all 250 populated entries across both titles. See [external reference findings](UPSTREAM-REFERENCES.md) and the [source evidence index](upstream-field-evidence.csv). The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
 

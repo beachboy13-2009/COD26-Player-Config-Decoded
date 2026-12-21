@@ -2,6 +2,10 @@
 
 The first field map identified 692 records. The current map identifies 875 of 953 records (91.82%), with 77 distinct IDs still open. Each update below was checked against the 32-bit field ID and the record's position, suffix and two descriptors in the supplied binary reference. The [updated text views](decoded/) keep the original values and show the matched name beside its ID.
 
+## December 21 · Offline editor research
+
+[Selective recovery and verification](REENCODING.md) covers the first 166 editable records on copies. The published reader and the 875 mapped records here remain unchanged.
+
 ## December 21 · Profile families and full menu names
 
 Compared with `9751cbb`, the main profile gains **36 spellings across 39 records**. The 77 remaining IDs cover 78 records because `60B73FCE` occurs in both main and PM.
