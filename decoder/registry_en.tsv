@@ -1,0 +1,735 @@
+reference	english
+&##options/minimal	Minimal
+&#codcaster/3rd_person_camera_follow_mode	3rd Person Camera Mode
+&#codcaster/3rdpersoncam	3rd Person Camera
+&#codcaster/aerial_cam	Aerial Camera
+&#codcaster/aerial_camera_default	Aerial Camera Mode
+&#codcaster/aerial_camera_movement_smoothing	Movement Smoothing
+&#codcaster/aerial_camera_movement_speed	Movement Speed
+&#codcaster/aerial_camera_rotation_speed	Rotation Speed
+&#codcaster/aerial_camera_transition_time	In/Out Transition Time
+&#codcaster/aerial_camera_vertical_movement_smoothing	Ascend/Descend Smoothing
+&#codcaster/aerial_camera_vertical_movement_speed	Ascend/Descend Speed
+&#codcaster/announcements	Announcements
+&#codcaster/default_camera	1st Person Camera
+&#codcaster/field_upgrade	Field Upgrade Notifications
+&#codcaster/fixed	Fixed
+&#codcaster/follow	Follow
+&#codcaster/free	Free
+&#codcaster/free_camera_clipping_enabled	Camera Collisions
+&#codcaster/free_camera_exit_behavior	Exit Behavior
+&#codcaster/free_camera_exit_behavior_last_spectated_player	Last Spectated Player
+&#codcaster/free_camera_exit_behavior_nearest_player	Nearest Player
+&#codcaster/free_camera_field_of_view	Default Field of View
+&#codcaster/free_camera_high_factor	High Speed Modifier
+&#codcaster/free_camera_input_type	Speed Modifier Mode
+&#codcaster/free_camera_movement_free	Free
+&#codcaster/free_camera_movement_horizontal	Horizontal
+&#codcaster/free_camera_movement_mode	Free Camera Mode
+&#codcaster/free_camera_slow_factor	Low Speed Modifier
+&#codcaster/free_camera_smoothing	Movement Smoothing
+&#codcaster/free_camera_speed	Movement Speed
+&#codcaster/free_camera_vertical_speed	Ascend/Descend Speed
+&#codcaster/freecam	Free Camera
+&#codcaster/freecam_rotation_smoothing	Rotation Smoothing
+&#codcaster/killfeed	Killfeed
+&#codcaster/killstreaks_notifications	Scorestreak Notifications
+&#codcaster/minimap	Minimap
+&#codcaster/orbital	Orbital
+&#codcaster/orbital_camera_rotation_smoothing	Orbital Mode Rotation Smoothing
+&#codcaster/player_card	Player Card
+&#codcaster/player_list	Team List Type
+&#codcaster/player_numbers	Player Numbers
+&#codcaster/player_numbers_type	Player Number Type
+&#codcaster/player_numbers_type_default	Default Player Numbers
+&#codcaster/player_numbers_type_jersey	Jersey Player Numbers
+&#codcaster/playerlist_toggle	Player List
+&#codcaster/playernameplates	Nameplates
+&#codcaster/portraitlist_toggle	Portrait List
+&#codcaster/pucks	Camera Pucks
+&#codcaster/score_header	Score Header
+&#codcaster/series_score	Series Score
+&#codcaster/series_score_bestof_limit	Max Score
+&#codcaster/sponsors	Sponsors
+&#codcaster/starting_camera	Starting Camera
+&#codcaster/status_effect_indicators	Status Effect Indicators
+&#codcaster/swap_teams_default	Default
+&#codcaster/team1_series_score_override	Team 1 Override
+&#codcaster/team2_series_score_override	Team 2 Override
+&#codcaster/team_identity	Team Identity
+&#codcaster/team_identity_custom	Custom
+&#codcaster/team_list	Team List
+&#codcaster/waypoint_markers	Waypoints
+&#codcaster/xray	X-Ray
+&#codcaster/xray_enemy	Enemies only
+&#codcaster/xray_friendly	Allies only
+&#codcaster/xray_loadout_elements	Loadout Elements
+&#codcaster/xray_objectives	Objectives
+&#game/always_enabled	Always Enabled
+&#game/hold	Hold
+&#game/press	Press
+&#game/toggle	Toggle
+&#hash_107525e202654ef2	High Contrast Mode
+&#hash_11d2c211f1f84a6d	Tactical Sprint Assist
+&#hash_1214a9f7080dd890	Multiplayer HUD Widget Scale
+&#hash_121ba3f70813ed0c	Co-op Campaign HUD Widget Scale
+&#hash_125cc45bb39c95d6	Weapon Builds
+&#hash_1262c6f708502b28	Zombies HUD Widget Scale
+&#hash_12c250a4ae70e308	Crosshair Lines
+&#hash_13a5bbabfcf62767	Auto Door Peek
+&#hash_13d039dbecb75d7d	500Hz
+&#hash_14748fc03d538a4e	Enable Jump Scares
+&#hash_15491e24e8ca8bf0	Whispers Text Chat
+&#hash_1566a8048ac3518	Detail Quality
+&#hash_16a146ff03eee4b0	Player HUD Scale
+&#hash_16daa503ec03a019	Center once
+&#hash_1813f1aa9137f0fc	Enhanced Headphone Mode
+&#hash_196cfa848e471a9	Ping Duration
+&#hash_199705e363f7d00c	Scorestreak Vehicle Control Mode
+&#hash_1b4b700ab4bc622c	Special & Elites Only
+&#hash_1c7b30237120d7c4	Player & Streak Toasts
+&#hash_1ce76a8988185176	Infinite
+&#hash_1d0e869550359f75	Short Delay
+&#hash_1d18f53ae6fac391	Long
+&#hash_1d56a1754adcb833	Pickups Dialogue
+&#hash_1f52a8d4f82b472c	Basic Control Hint
+&#hash_1fbba81fefc69846	Extended
+&#hash_1fdf4f6f52df9270	Pick-up Prompt
+&#hash_2155b2e09389cdd	Prioritize Body Shield
+&#hash_21c45b0067579c6d	Enable Pack-a-Punch Camo
+&#hash_21d6e76108ce30ca	Redeployment
+&#hash_22cd61c33bc036b0	Sprint Restore
+&#hash_22dc59c1d75174c6	My Chat Channels
+&#hash_22ffdce09d61a5ad	Combat Roll Vignetting
+&#hash_248a60500d6b0cf	Off
+&#hash_24f3b87d723c145d	Sprint Assist Backward
+&#hash_2734aafd718ea16f	Combat Roll Assist
+&#hash_279cb96c02c2703	Controller Vibration [Dead Ops Arcade]
+&#hash_27d5fd1136ab9ba4	Wingsuit Activation
+&#hash_29f51a03912067d2	Center
+&#hash_2aff016da1a75905	Motion Sensor Function Custom Sensitivity Per Zoom
+&#hash_2be8e4288f39c8ab	Contracts
+&#hash_2f6a9d8c874266f1	Text Bubble Display
+&#hash_2fad00687c52acca	Player Indicator Hint
+&#hash_3016e6c20046de2	Motion Sensor function ADS Sens. Multiplier (Low Zoom)
+&#hash_304e93e1e678c161	My Chat Channels Text Chat
+&#hash_30b1842592df561a	Vignetting Opacity
+&#hash_30fe967c603423e2	Crouch Assist Tactical Sprint
+&#hash_3184b21fb3375a8a	Game Channel Text Chat
+&#hash_324d77d8375db3c	Circle Movement
+&#hash_33301321417fa1b3	Zombies Remaining Indicator
+&#hash_33b05d53fd1cf30a	Pick-up Feed
+&#hash_344e7ea515df848f	Cycle Streak Up
+&#hash_344e7fa515df8642	Ping
+&#hash_34c96f313ee834f1	Tactical Sprint Only
+&#hash_382976ff3e16d7b6	Slide/Dive Activation Delay
+&#hash_3a374726f2613f27	Change Dpad Up Behavior
+&#hash_3aacd35d14e78ab2	Border Opacity
+&#hash_3b22b6572a12bb5	SMS
+&#hash_3bc9237c0a57a154	Darken Background
+&#hash_3bd43401a751defd	My Chat Channels Invites
+&#hash_3caf930cefeec9d	Anchors Opacity
+&#hash_3dc5064710ea6e75	Very Thin
+&#hash_3df62b2414f86e58	Display Duration
+&#hash_3e23c463a378a760	Gulag
+&#hash_41341ff76a75d191	Motion Sensor function ADS Sens. Multiplier (8x Zoom)
+&#hash_4155ef738dbac792	Mantle Assist
+&#hash_41561bf76a92b12b	Motion Sensor Function ADS Sens. Multiplier (2x-3x Zoom)
+&#hash_415d27f76a98e43d	Motion Sensor Function ADS Sens. Multiplier (4x-5x Zoom)
+&#hash_416423f76a9efc1f	Motion Sensor function ADS Sens. Multiplier (6x-7x Zoom)
+&#hash_41feb40ca5265c13	Co-Op & Endgame
+&#hash_42b0d39bce4b67a6	Gameplay Hints
+&#hash_44ab81af3a697172	Display Near Health
+&#hash_44cc21d1e287cd58	Sideways
+&#hash_45389039dc78cad7	Combat Roll Camera
+&#hash_453f28e3cbd251ef	Floating Damage Numbers
+&#hash_473b90555c2cfadb	Text Chat Alert Sound
+&#hash_480adec0bbabaf1e	Finishing Move Only
+&#hash_4944581393707330	Tutorials
+&#hash_49565421a4d23069	Body Shield
+&#hash_4999f16b1669c792	Minimap Shape (Multiplayer/Zombie)
+&#hash_49b29a66e273aa8	Display Near CrossHair
+&#hash_49d399ea67c7f26b	Auto Center
+&#hash_4a3efccdbf3db9d	Minimap
+&#hash_4ab678ffb338bd3e	Mantle Assist Angle
+&#hash_4ab7e050a02cafc8	Horizontal Line Thickness
+&#hash_4b06f47ecea8d2eb	Right
+&#hash_4b5ce2b7db32c365	Zombie Healthbar
+&#hash_4bf24758f4cbda0b	Crosshair Lines Spread
+&#hash_4db1c6c1eb5ffed1	Dedicated Keybinds
+&#hash_4f60363eb3a4186	Enable Weapon Indicator
+&#hash_4f68b96df529583b	Slide/Combat Roll Behavior
+&#hash_5014f219a24a6e44	Mute Licensed Music
+&#hash_50acd0f8d21eb9d5	All
+&#hash_50ba9c3e99c26bcd	Motion Sensor Function Ratcheting
+&#hash_5189c3e42bb42a81	Universal
+&#hash_51b92ee7eee8787e	Normal Only
+&#hash_52a0e118614696d8	Motion Sensor Function Only
+&#hash_52aae1e72fbec51c	ADS + Melee to Body Shield
+&#hash_533e99f7b94054ec	Wall Jump Assist
+&#hash_5350ade8908853ed	250Hz
+&#hash_54d79508c6f7a003	Auto Zoom & Center
+&#hash_55a69ddb62b99431	Hitch Severity
+&#hash_58e0404ba9bfe20e	Objectives Only
+&#hash_5a358d0700d18ea3	Wall Jump Activation
+&#hash_5a62526c17e9959f	Sprint Assist Sideways
+&#hash_5a77832c08de610c	Weapon Inspect Attachment Info
+&#hash_5ade5bdcf5417873	On when not charging (Default)
+&#hash_5af80927590c1e99	Zoom & Center once
+&#hash_5ba8e2bbbcc64d5b	Backwards
+&#hash_5bcde1183bf84d53	Tap to Roll
+&#hash_5bda57184d44c804	Vignetting
+&#hash_5be641366b76341f	2k Hz
+&#hash_5c0bdfb37243695a	Horizontal
+&#hash_5c2846c531c58e5a	Interact Prompt
+&#hash_5fc4a4c93718194c	Dark Blue
+&#hash_6030c86b387a2fd0	Fade after 5 seconds
+&#hash_6041e2dcaed8638e	Mission Tracker
+&#hash_6042a8c1be62ee1f	Very Thick
+&#hash_6084b4faf7ada260	Default
+&#hash_623210af56343138	Medium
+&#hash_6236d8cebdf2d04e	Killstreak Warnings
+&#hash_6323c846b00b5a72	Player Completion
+&#hash_638c68cd99b23c60	Zombie Damage Numbers
+&#hash_63cc018054672082	Mantle Cancels Reload
+&#hash_63e1817fdcbfe995	Combat Level
+&#hash_647f75d3c769f1ec	Dedicated Melee Weapon Activation
+&#hash_64874b2974882944	Body Shield Only
+&#hash_654b2fb8ea5ceb04	Compass Type (Multiplayer/Zombie)
+&#hash_65a1df851c3622ce	Body Shield/Finishing Move Behavior
+&#hash_66815e4855434bf2	Asymmetrical Hearing Compensation
+&#hash_6697ab46cccba739	Resurgence
+&#hash_67056d48b9d378db	Players Only
+&#hash_670fd35b9ee2eaf5	Corner Slice
+&#hash_67d99759373bd108	Persistent Round Indicator
+&#hash_68aefdc9a06b3f71	Sideways Only
+&#hash_68cdc24550d4ede3	Sprint Assist Delay
+&#hash_690ddcd7d4685ad2	Killfeed Duration
+&#hash_6a515e2e4c9ccf5f	Prioritize Finishing Move
+&#hash_6a64e6fef592e34	All at Once
+&#hash_6ad57046eeb38983	Dot Size
+&#hash_6b1b0bc899dd2cb2	Alternative Field Upgrade Mapping for Controller
+&#hash_6bed1116e62919f1	Crouch Assist
+&#hash_6c6adf30cdf2b64d	Appear as Anonymous to Others
+&#hash_6c8ababa23605707	Low Mantle Assist
+&#hash_6d8fdf36bc07033	Timer
+&#hash_6e3f571be167cad	4k Hz
+&#hash_701167ad4a9a98ad	Difficulty Escalation Hint
+&#hash_70e3cfabe9af4544	Off
+&#hash_71dff92a7298d349	8k Hz
+&#hash_721ad1b8679261d5	Motion Sensor Function Steadying Initial Scale
+&#hash_7268fbd8d5368ae0	Frame Visibility
+&#hash_72b94749840baa19	Crab Tutorial
+&#hash_7481f7801bc845ce	Ray Tracing Reflections
+&#hash_7543f4a93f09c73b	Display Others as Anonymous Locally
+&#hash_75a3d161adba96e0	Perks
+&#hash_7701016028ff4f4b	Authenticator App
+&#hash_77d0481efa053b1	Look Inversion (Wingsuit)
+&#hash_77e287dd71e0ab2b	6k Hz
+&#hash_77f44cbc3349cadc	Friend Requests
+&#hash_781bbc8d193afdbd	Forward Only
+&#hash_78dc8e948393086c	Party Invites
+&#hash_796a1b45fac12eca	Personalized
+&#hash_7a352273b77baa4e	Gravity Vector
+&#hash_7a4081333870b9aa	Default
+&#hash_7a799a483dca6253	Emotes & Sprays Wheel Position
+&#hash_7acef7760de00b3e	Motion Sensor function ADS Sens. Multiplier (High Zoom)
+&#hash_7b922367c11a65d0	3rd Person
+&#hash_7c3d208b0696f214	Gray
+&#hash_7cc7b70deac31b02	Game Latency
+&#hash_7cd43f33d5425cb	Motion Sensor function ADS Sensitivity Transition Timing
+&#hash_7cd53f3f15b22372	Always Off
+&#hash_7da6b4dab2bde0dc	Vehicle Specific Delay
+&#hash_7e01cc8fd8164e4d	Killstreak Usage
+&#hash_7e946a75a8f84f07	Public Events
+&#hash_7ec323ea643bef1d	Display Myself as Anonymous on Locally
+&#hash_7f33fc0d6ee25c09	1st Person
+&#hash_7f719093220d256b	Anchors Color
+&#hash_7f78d6cef90b2604	Vignetting Color
+&#hash_9256445b876eafc	Skip Killcam
+&#hash_9ae9ab97756e63	Sprint Assist
+&#hash_9c4fcbb9bd3e10	Minimal
+&#hash_9d02cc012240d22	10k Hz
+&#hash_a2d5d8b4df08fea	Plunder
+&#hash_ac28144449f66e4	Weapon Mount Return
+&#hash_b13c6fb774c5a31	Custom Ping Duration
+&#hash_c53c30962b174ab	Weapon Mount Movement
+&#hash_cc9985a12355488	3rd Person (Infill Only)
+&#hash_d6b0a7cee051e80	Special Pickups
+&#hash_e60130a618d0a52	1k Hz
+&#hash_f85fa22a11b8124	On
+&#hash_f92d05f77ff597b	Ascend/Descend Smoothing
+&#hud_editor/color	Color
+&#lua_menu/affected	Affected
+&#lua_menu/afterzoom	After Zoom
+&#lua_menu/camera_recenter_long_delay	Long Delay
+&#lua_menu/camera_recenter_short_delay	Short Delay
+&#lua_menu/color_black	Black
+&#lua_menu/contested	Contested
+&#lua_menu/cutscene	Cutscenes Only
+&#lua_menu/default	Default
+&#lua_menu/disabled	Off
+&#lua_menu/double_tap	Double Tap
+&#lua_menu/enabled	On
+&#lua_menu/enemy	Enemy
+&#lua_menu/full_haptics	Full
+&#lua_menu/gradual	Gradual
+&#lua_menu/gravity	Gravity
+&#lua_menu/high	High
+&#lua_menu/independent	Independent
+&#lua_menu/input_method	Aiming Input Device
+&#lua_menu/instant	Instant
+&#lua_menu/leaderboard_warzone	Warzone
+&#lua_menu/loose	Loose
+&#lua_menu/low	Low
+&#lua_menu/medium	Medium
+&#lua_menu/narrow	Narrow
+&#lua_menu/off	Off
+&#lua_menu/on	On
+&#lua_menu/paired	Paired
+&#lua_menu/party	Party
+&#lua_menu/reset	Reset
+&#lua_menu/static	Static
+&#lua_menu/subtitles_mp	Multiplayer
+&#lua_menu/team	Team
+&#lua_menu/textsize_bigger	Larger
+&#lua_menu/tight	Tight
+&#lua_menu/trigger_pull	Weapon Fire Threshold
+&#lua_menu/use_voice_communications	Voice Chat
+&#lua_menu/wide	Wide
+&#lua_menu/you	You
+&#lua_menu_mobile/auto	Auto
+&#lua_menu_mp/hide	Hide
+&#lua_menu_mp/show	Show
+&#lua_menu_t10/zm	Zombies
+&#menu/ads_auto_aim	ADS Aim Assist
+&#menu/ads_low_zoom_stick_sensitivity_multiplier	ADS Sens. Multiplier (Low Zoom)
+&#menu/compact	Compact
+&#menu/custom	Custom
+&#menu/danger_ping_double_tap	Danger Ping Behavior
+&#menu/debug_keyboard	Debug Keyboard
+&#menu/default	Default
+&#menu/disable	Disable
+&#menu/display_anonymous_gamertag_to_others	Streamer Mode Plus
+&#menu/enable	Enable
+&#menu/go_to	Go To
+&#menu/haptics_level_gpad	Trigger Effect
+&#menu/high	High
+&#menu/legacy	Legacy
+&#menu/low	Low
+&#menu/medium	Medium
+&#menu/none	None
+&#menu/off	Off
+&#menu/on	On
+&#menu/relative	Relative
+&#menu/scoreboard_gpad_setting	Scoreboard/Map/Stats Behavior
+&#menu/scoreboard_setting	Scoreboard Behavior
+&#menu/standard	Standard
+&#menu/target_assist	Target Aim Assist
+&#menu/use_reload	Interact/Reload
+&#menu/very_high	Very High
+&#menu/very_low	Very Low
+&#menu/walk_move_scale	Walk Speed
+&#options/abbreviated	Abbreviated
+&#options/active_roll_auto_mountaineer	Combat Roll Assist
+&#options/ads	ADS
+&#options/ads_and_offhand	ADS/Equipment
+&#options/ads_mouse_sensitivity	ADS Sensitivity Type
+&#options/ads_only	ADS Only
+&#options/ads_plus_altfire	ADS + Alt Fire
+&#options/ads_plus_armor	ADS + Armor
+&#options/ads_plus_dpad_down	ADS + DOWN BUTTON
+&#options/ads_plus_interact	ADS + Interact
+&#options/ads_plus_melee	ADS + Melee
+&#options/ads_plus_sprint	ADS + Sprint
+&#options/ads_sensitivity_multiplier	ADS Sensitivity Multiplier
+&#options/ads_sensitivity_multiplier_2x	ADS Sens. Multiplier (2x-3x Zoom)
+&#options/ads_sensitivity_multiplier_4x	ADS Sens. Multiplier (4x-5x Zoom)
+&#options/ads_sensitivity_multiplier_6x	ADS Sens. Multiplier (6x-7x Zoom)
+&#options/ads_sensitivity_multiplier_8x	ADS Sens. Multiplier (8x-9x Zoom)
+&#options/ads_sensitivity_multiplier_highzoom	ADS Sens. Multiplier (High Zoom)
+&#options/ads_sensitivity_multiplier_hold_breath	ADS Sens. Multiplier (Focus)
+&#options/ads_sensitivity_multiplier_lowzoom	ADS Sens. Multiplier (Low Zoom)
+&#options/ads_sensitivity_multiplier_timing	ADS Sensitivity Transition Timing
+&#options/aim_down_sight	Aim Down Sight Behavior
+&#options/aim_response_curve_slope_scale	Aim Response Curve Slope Scale
+&#options/aim_response_curve_type	Aim Response Curve Type
+&#options/akimbo_behavior	Akimbo Behavior
+&#options/all	All
+&#options/always	Always
+&#options/always_on	Always On
+&#options/ammo_counter_opacity	Weapon Information
+&#options/apply_all	Apply All
+&#options/apply_one	Apply One
+&#options/arachnophobia_mode	Arachnophobia Mode
+&#options/armor_plate_behavior	Armor Plate Behavior
+&#options/auto_forward	Auto Move Forward
+&#options/auto_mount_hold	Weapon Mount (Hold)
+&#options/auto_mount_toggle	Weapon Mount (Toggle)
+&#options/automatic	Automatic
+&#options/automatic_airborne_mantle	Automatic Airborne Mantle
+&#options/automatic_weapon_switch	Depleted Ammo Weapon Switch
+&#options/backpack_cursor	Inventory Mouse Cursor
+&#options/behind_vehicle	Behind Vehicle
+&#options/both	Both
+&#options/bullet_impacts	Bullet Impacts
+&#options/cam_movement_motion_sickness	1st Person Camera Movement
+&#options/cam_movement_third_person_motion_sickness	3rd Person Camera Movement
+&#options/center_dot	Center Dot
+&#options/center_dot_scale	Center Dot Scale
+&#options/center_dot_scale_sat	Crosshair Dot Scale
+&#options/centered	Centered
+&#options/cer_hit_marker_presets	Hitmarker Preset
+&#options/change_camera_side_shared_input	Change Camera Side Activation
+&#options/change_zoom_toggle_hybrid_behavior	Change Zoom Activation
+&#options/changezoom_keybind	Change Zoom
+&#options/cinematic_volume	Cinematic Music Volume
+&#options/classic	Classic
+&#options/close_backpack_on_sprint	Close Inventory on Sprint
+&#options/color_customization	Color Customization
+&#options/color_customization_custom_color_mode	HUD Color Palette
+&#options/color_customization_filter_intensity_ui	Interface Color Intensity
+&#options/color_customization_filter_intensity_world	World Color Intensity
+&#options/color_customization_filter_mode	Color Filter
+&#options/color_customization_filter_targets	Color Filter Target
+&#options/color_customization_squad_expander	Squad Member Colors
+&#options/color_customization_squad_member_1	Squad Member 1
+&#options/color_customization_squad_member_2	Squad Member 2
+&#options/color_customization_squad_member_3	Squad Member 3
+&#options/color_customization_squad_member_4	Squad Member 4
+&#options/color_customization_squad_member_5	Squad Member 5
+&#options/color_customization_squad_member_6	Squad Member 6
+&#options/compass	Compass
+&#options/crosshair_color	Crosshair Color
+&#options/crosshair_dot	Crosshair Dot
+&#options/crosshair_opacity	Crosshair Opacity
+&#options/crosshair_spread	Crosshair Spread
+&#options/crosshairs	Crosshair
+&#options/crossplay_communication	Crossplay Communication
+&#options/crouch	Crouch Behavior
+&#options/custom_zoom_sensitivity	Custom Sensitivity Per Zoom
+&#options/damage_based_hit_markers	Damage-Based Hit Markers
+&#options/dedicated_keybind	Dedicated Keybind
+&#options/default	Default
+&#options/default_100	Default (100%)
+&#options/deferred_physics_quality	Deferred Physics Quality
+&#options/dense	Dense
+&#options/detonate_behavior	C4 Detonation Activation
+&#options/deuteranopia	Deuteranopia
+&#options/dismemberment	Dismemberment & Gore Effects
+&#options/display_mode	Display Mode
+&#options/display_player_healthbars	Display Player Healthbars
+&#options/display_real_id	Display Friend Real Names
+&#options/dive_only	Dive Only
+&#options/double_tap	Double Tap
+&#options/double_tap_ads	Double Tap ADS
+&#options/double_tap_ping_delay	Double Tap Danger Ping Delay
+&#options/dynamic	Dynamic
+&#options/effects_volume	Effects Volume
+&#options/equipment_behavior	Equipment Behavior
+&#options/equipment_panel_opacity	Equipment Information
+&#options/equipment_wheel_name	Equipment Wheel Behavior
+&#options/extended	Extended
+&#options/fade_after_seconds	Fade after 10 seconds
+&#options/filter_1	Filter 1
+&#options/filter_2	Filter 2
+&#options/filter_3	Filter 3
+&#options/first_person	1st Person ADS
+&#options/first_person_parachute	1st Person
+&#options/flyveh_mouse_sensitivity_multiplier	Air Vehicles Sensitivity Multiplier
+&#options/focus_behavior	Focus Behavior
+&#options/free_fall	Free Fall
+&#options/free_look	Free Look
+&#options/ftuetips	Gameplay Tips
+&#options/full_name	Full Name
+&#options/game_stats	In-Game Statistics Behavior
+&#options/gamepad_reload_behaviors	Interact/Reload Behavior
+&#options/gamepad_reload_behaviors_contextual_reload	Prioritize Reload
+&#options/gamepad_reload_behaviors_contextual_tap	Prioritize Interact
+&#options/gamepad_reload_behaviors_tap_reload	Tap to Reload
+&#options/gamepad_reload_behaviors_tap_use	Tap to Interact
+&#options/gamma	Gamma/Brightness
+&#options/gasbrake_control	Driver Control
+&#options/gobblegums	Gobblegums
+&#options/ground_mantle_behavior	Grounded Mantle
+&#options/groundveh_sensitivity_multiplier	Ground Vehicles Sensitivity Multiplier
+&#options/gyro_fov_sensitivity_scaling	FOV Sensitivity Scaling
+&#options/headset	Headset
+&#options/health_widget_visibility	Health
+&#options/hear_victim	Last Words Voice Chat
+&#options/hide	Hide
+&#options/hide_party_code	Hide Party Code
+&#options/hide_weapon_ui	Hide Weapon UI
+&#options/high_contrast_mode_allies	Allies
+&#options/high_contrast_mode_contested	Uncertain
+&#options/high_contrast_mode_enemies	Enemies
+&#options/high_contrast_mode_neutrals	Civilians
+&#options/high_contrast_outline_both	Full Color
+&#options/high_contrast_outline_only	Outline
+&#options/high_contrast_type	High Contrast Type
+&#options/hipfire_only	Hipfire Only
+&#options/hit_markers_visuals	Hit Marker Visuals
+&#options/hold	Hold
+&#options/icon_only	Icon Only
+&#options/immerse_personalization	Immerse Spatial Audio Profile
+&#options/ingame_hardware_alert_icons_title	Hardware In-Game Alert Icons
+&#options/ingame_network_alert_icons_title	Network In-Game Alert Icons
+&#options/ingame_textchat	In-Game Text Chat
+&#options/interface_cc	Interface
+&#options/invert_vertical_look_flying	Look Inversion (Air Vehicles)
+&#options/invert_vertical_look_ground	Look Inversion (Ground Vehicles)
+&#options/invert_vertical_look_on_foot	Look Inversion (On Foot)
+&#options/invert_vertical_look_third_person	Look Inversion (3rd Person)
+&#options/inverted	Inverted
+&#options/inverted_flash	Inverted Flashbang
+&#options/joystick_inventory_navigation	Inventory Control
+&#options/kbm	Keyboard & Mouse
+&#options/killed_message_opacity	Elimination ID
+&#options/least_50	Least (50%)
+&#options/ledge_hang_mantle_behavior	Ledge Climb Behavior
+&#options/ledge_hang_mantle_behavior_mantle_only	Mantle Only
+&#options/ledge_hang_mantle_behavior_movement	Movement Based
+&#options/less_75	Less (75%)
+&#options/linear	Linear
+&#options/loadout_info	Loadout Information
+&#options/long	Long
+&#options/longest	Longest
+&#options/look_keybinds_sensitivity_horizontal	Look Keys Sensitivity Horizontal
+&#options/look_keybinds_sensitivity_vertical	Look Keys Sensitivity Vertical
+&#options/manual	Manual
+&#options/manual_fire_behavior	Manual Fire Behavior
+&#options/map_assist_option	Map Assist
+&#options/map_cursor	Map Cursor
+&#options/master_volume	Master Game Volume
+&#options/medal_notification_vis	Medals
+&#options/medium	Medium
+&#options/melee_finishingmove_keybind	Melee
+&#options/meleezoom	Melee/Finishing Move/Body Shield
+&#options/menu_cursor_sensitivity_multiplier	Menu Mouse Sensitivity
+&#options/menu_prompts	Menu Prompts
+&#options/microphone_volume	Microphone Level
+&#options/minimal	Minimal
+&#options/minimap_circle	Round
+&#options/minimap_icon_scale	Icon Scale
+&#options/minimap_information	Information
+&#options/minimap_opacity	Minimap
+&#options/minimap_rotation	Minimap Rotation
+&#options/minimap_scale	Scale
+&#options/minimap_square	Square
+&#options/minimap_style_br	Minimap Shape (Warzone)
+&#options/mix_preset	Audio Mix
+&#options/mode_fullscreen	Fullscreen Exclusive
+&#options/mode_fullscreen_borderless	Fullscreen Borderless
+&#options/mode_fullscreen_extended_window	Fullscreen Extended Window
+&#options/mode_windowed	Windowed
+&#options/moderate	Moderate
+&#options/mono_amount	Mono Amount
+&#options/mono_audio	Mono Audio
+&#options/motion_reduction_border	Border
+&#options/motion_reduction_border_color	Border Color
+&#options/motion_reduction_control	Advanced Motion Sickness Control
+&#options/motion_reduction_dot_grid	Dot Grid
+&#options/motion_reduction_horizontal_line	Horizontal Line
+&#options/mount_config	Weapon Mount Activation
+&#options/mouse	Mouse
+&#options/mouse_filtering	Mouse Filtering
+&#options/mouse_horz_sensitivity	Mouse Sensitivity
+&#options/mouse_monitor_distance_coef	Monitor Distance Coefficient
+&#options/mouse_smoothing	Mouse Smoothing
+&#options/mouse_vert_sensitivity_caps	Vertical Sensitivity Multiplier
+&#options/mouse_wheel_delay	Mouse Wheel Delay
+&#options/mouseacceleration	Mouse Acceleration
+&#options/music_volume	Gameplay Music Volume
+&#options/mute_audio_while_out_of_focus	Mute Game When Minimized
+&#options/nameplate_display	Player Names
+&#options/neutral	Neutral
+&#options/never_disappear	Never Disappear
+&#options/none	None
+&#options/notification_feed_opacity	Medals & Notifications
+&#options/ob_damage_numbers_visible	Enemy Damage Numbers
+&#options/ob_healthbar_visible	Enemy Healthbar
+&#options/obit_feed_opacity	Elimination Feed
+&#options/on_respawn	On Respawn
+&#options/one_by_one	One by One
+&#options/operating_system	Operating System
+&#options/optimized	Optimized
+&#options/parachute_automatic_behavior	Parachute Automatic Behavior
+&#options/partial	Partial
+&#options/particle_quality	Particle Resolution
+&#options/ping_wheel_delay	Ping Wheel Delay
+&#options/player_hud_prompts	Player HUD Prompts
+&#options/press	Press
+&#options/profanity_filter	Profanity Filter
+&#options/progression_splash_vis	Progression Notification
+&#options/prone	Prone Behavior
+&#options/protanopia	Protanopia
+&#options/proximity_chat	Proximity Chat
+&#options/quality_high	High
+&#options/quality_low	Low
+&#options/quality_normal	Normal
+&#options/quality_ultra	Ultra
+&#options/quality_very_low	Very Low
+&#options/quit_screen_on_damage	Buy Station Closes When Damaged
+&#options/radar	Radar
+&#options/radial_wheel_behavior	Wheels Behavior
+&#options/reflection_probes_quality	Static Reflection Quality
+&#options/release_ads	Once
+&#options/rounds_vis	Round Numbers
+&#options/score_feed_opacity	Score Feed
+&#options/score_vis	Score Widget
+&#options/scoreboard_cursor	Scoreboard Mouse Cursor
+&#options/scoreboard_map	Map Behavior
+&#options/scorestreak	Scorestreak Widget
+&#options/screen_space_shadows	Screen Space Shadows
+&#options/shader_quality	Shader Quality
+&#options/shadow_quality	Shadow Quality
+&#options/shared	Shared
+&#options/short	Short
+&#options/show	Show
+&#options/single_tap	Single Tap
+&#options/single_tap_run	Single Tap Run
+&#options/single_tap_sprint	Single Tap Sprint
+&#options/slide_cancel_sprint	Slide Maintains Sprint
+&#options/slide_dive_behavior	Slide/Dive Behavior
+&#options/slide_dive_shared_input	Slide/Dive Activation
+&#options/slide_only	Slide Only
+&#options/sound_shellshock	Reduce Tinnitus Sound
+&#options/sparse	Sparse
+&#options/speakers	Speakers
+&#options/splashes_callout_category_contracts	Contracts
+&#options/splashes_callout_category_downs	Downs
+&#options/splashes_callout_category_eliminations	Eliminations
+&#options/splashes_callout_category_gulag	Gulag
+&#options/splashes_callout_category_redeployment	Redeployment
+&#options/splashes_callout_category_revives	Revive
+&#options/splashes_invert_feed_order	Invert Feed Order
+&#options/sprint_cancels_reload	Sprint Cancels Reload
+&#options/sprint_hold_breath	Sprint/Tactical Sprint/Focus
+&#options/sprint_hold_to_dive	Hybrid
+&#options/sprint_supersprint	Sprint/Tactical Sprint Behavior
+&#options/sprint_tacticalsprint_steadyaim_keybind	Sprint/Tactical Sprint/Focus
+&#options/sprinting_door_bash	Sprinting Door Bash
+&#options/squad_vis	Squad Widget
+&#options/ssao	Occlusion and Screen Space Lighting
+&#options/ssr	Screen Space Reflections
+&#options/stamina_bar_br	Tac Sprint Stamina Bar
+&#options/standard	Standard
+&#options/steam_show_platform_first_party_name	Show Steam Alias
+&#options/streaming_quality	Local Texture Streaming Quality
+&#options/subtitles_backing_opacity	Subtitles Background Opacity
+&#options/subtitles_size	Subtitles Size
+&#options/swim_dive_behavior	Plunging Underwater
+&#options/swim_dive_behavior_plunge	Free
+&#options/swim_dive_behavior_sprint	Trigger
+&#options/system_key_minimize	System Key Behavior
+&#options/tablet_sensitivity_multiplier	Tablet Sensitivity Multiplier
+&#options/tac_sprint_behavior	Tactical Sprint Activation
+&#options/tactical_ads_activation	Tactical Stance Activation
+&#options/tactical_ads_behavior	Tactical Stance Behavior
+&#options/tactical_ads_key	Tactical Stance
+&#options/tactical_ads_sensitivity_multiplier	Tactical Stance Sensitivity Multiplier
+&#options/tap_to_dive	Tap to Dive
+&#options/tap_to_slide	Tap to Slide
+&#options/telemetry_battery	Battery Level
+&#options/telemetry_cpu_time_option	Processor (CPU) Time
+&#options/telemetry_fps_counter	FPS Counter
+&#options/telemetry_gpu_clock_option	Graphic Card (GPU) Clock
+&#options/telemetry_gpu_temperature_option	Graphic Card (GPU) Temperature
+&#options/telemetry_gpu_time_option	Graphic Card (GPU) Time
+&#options/telemetry_packet_loss	Packet Loss
+&#options/telemetry_scale	Telemetry Label Size
+&#options/telemetry_server_latency	Server Latency
+&#options/telemetry_system_clock_option	Clock
+&#options/telemetry_vram_counter	VRAM Usage
+&#options/terrain_quality	Terrain Quality
+&#options/tex_filter_aniso	Texture Filter Anisotropic
+&#options/tex_res	Texture Resolution
+&#options/text_message_time_displayed	Text Chat Message Duration
+&#options/textchat_backing_opacity	Text Chat Background Opacity
+&#options/textchat_textsize	Text Chat Text Size
+&#options/textchatenabled	Text Chat
+&#options/textsize	Menu Text Size
+&#options/textsize_bigger	Larger
+&#options/textsize_biggest	Largest
+&#options/texture_downloading	On-Demand Texture Streaming
+&#options/texture_downloadlimit	Daily Download Limit (GB)
+&#options/texture_downloadlimit_enabled	Download Limits
+&#options/thin	Thin
+&#options/third_person	3rd Person ADS
+&#options/third_person_ads	3rd Person ADS Transition
+&#options/third_person_ads_correction	3rd Person ADS Correction Type
+&#options/third_person_ads_correction_none	None
+&#options/third_person_ads_correction_precision	Precision
+&#options/third_person_parachute	3rd Person
+&#options/third_person_parachute_camera	Parachute Camera Perspective
+&#options/third_person_sensitivity_multiplier	3rd Person Sensitivity Multiplier
+&#options/toggle	On Toggle
+&#options/tooltips	Tooltips
+&#options/tritanopia	Tritanopia
+&#options/use_hold_kbm_profile_option	Interact Behavior
+&#options/vehicle_ads_leanout	Lean-Out Activation
+&#options/vehicle_camera_auto_center	Vehicle Camera Recenter
+&#options/vehicle_driver_control_component	Vehicle Control Mode
+&#options/vehicle_fov_scale	Vehicle Field of View
+&#options/vehicle_free_look	Free Look Activation
+&#options/vehicle_hud_prompts	Vehicle HUD Prompts
+&#options/vehicle_initial_camera_setting	Camera Initial Position
+&#options/very_long	Very Long
+&#options/video_mode	Render Resolution ( &&1 x &&2 )
+&#options/viewbased_control	Aim-Based Control
+&#options/voice_chat_output_device	Voice Chat Output Device
+&#options/voice_chat_volume	Voice Chat Volume
+&#options/voice_volume	Dialogue Volume
+&#options/volumetric_quality	Volumetric Quality
+&#options/walk_behavior	Walk Behavior
+&#options/walk_speed_fast	Fast
+&#options/walk_speed_moderate	Moderate
+&#options/walk_speed_slow	Slow
+&#options/water_caustics	Water Caustics
+&#options/water_quality	Water Quality
+&#options/wave_wetness	Wave wetness
+&#options/weapon_fov_scale	Weapon Field of View
+&#options/weapon_mounting_movement_exit	Weapon Mount Exit
+&#options/weather_grid_volumes_quality	Weather Grid Volumes Quality
+&#options/windowskey_game	Game
+&#options/world	World
+&#platform/ads_gyro_sensitivity_multiplier	Motion Sensor Function ADS Sensitivity Multiplier
+&#platform/ads_stick_swap	ADS Stick Swap
+&#platform/bumper_ping	Bumper Ping
+&#platform/button_layout	Button Layout Preset
+&#platform/dpad	Directional Buttons
+&#platform/edit_button_layout	Button Layout
+&#platform/flick_stick_activates_gyro	Flick Stick Activates Motion Sensor Function
+&#platform/gamepad_vibration	Controller Vibration
+&#platform/gamepad_vibration_intensity	Controller Vibration Intensity
+&#platform/gyro_behavior	Motion Sensor Function Behavior
+&#platform/gyro_flick_stick_activation	Flick Stick Activation
+&#platform/gyro_flick_stick_smoothing_threshold	Flick Stick Turn Smoothing Threshold
+&#platform/gyro_flick_stick_threshold	Flick Stick Threshold
+&#platform/gyro_flick_stick_time	Flick Duration
+&#platform/gyro_input_steadying_threshold	Motion Sensor Function Steadying Threshold
+&#platform/gyro_invert_horizontal	Motion Sensor Function Horizontal Inversion
+&#platform/gyro_invert_vertical	Motion Sensor Function Vertical Inversion
+&#platform/gyro_sensitivity_horizontal	Motion Sensor Function Horizontal Sensitivity
+&#platform/gyro_sensitivity_vertical	Motion Sensor Function Vertical Sensitivity
+&#platform/gyro_uses_ads_stick_sensitivity	Motion Sensor Function Uses Stick ADS Sensitivity
+&#platform/look_horz_sensitivity	Horizontal Stick Sensitivity
+&#platform/look_vert_sensitivity	Vertical Stick Sensitivity
+&#platform/stick	Stick
+&#platform/thumbstick_layout	Stick Layout Preset
+&#platform/touchpad	Touch Pad
+&#platform_ui/ads_fov	ADS Field of View
+&#platform_ui/controller_left_trigger_deadzone	Left Trigger
+&#platform_ui/controller_right_trigger_deadzone	Right Trigger
+&#platform_ui/depth_of_field	Depth of Field
+&#platform_ui/fov_caps	Field of View (FOV)
+&#platform_ui/gamepad	Controller
+&#platform_ui/left_stick_max_deadzone	Left Stick Max
+&#platform_ui/left_stick_min_deadzone	Left Stick Min
+&#platform_ui/motion_blur	World Motion Blur
+&#platform_ui/right_stick_max_deadzone	Right Stick Max
+&#platform_ui/right_stick_min_deadzone	Right Stick Min
+&#platform_ui/third_person_fov	3rd Person Field of View
+&#platform_ui/weapon_motion_blur	Weapon Motion Blur
+&#tuning_sliders/thick	Thick
+&#tuning_sliders/thin	Thin

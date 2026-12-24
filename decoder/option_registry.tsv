@@ -1,0 +1,637 @@
+source	token	profile	id	widget	ui_key	labels	step	fd2c	4912	ac7d	14ed
+registry_oct	000DD6B46FDC33B2	soundImmersePersonalization	0FAE2B3A	Dropdown	&#options/immerse_personalization	&#hash_5189c3e42bb42a81|&#hash_796a1b45fac12eca					
+registry_oct	001FBD46752ED8F5	sprintAfterSlideKBM	A47456EA	ToggleButton	&#options/slide_cancel_sprint	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0054F59FDE1190CB	sprintCancelsReloadKBM	F01DD007	ToggleButton	&#options/sprint_cancels_reload	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0073F6DC969B40B3	ZtronEnableRumble_Handheld	6C07E6F3	ToggleButton	&#hash_279cb96c02c2703	&#menu/disable|&#menu/enable					
+registry_oct	00CE3A2FEF291211	interactpromptvis_zm	833989BF	ToggleButton	&#hash_5c2846c531c58e5a	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	010F572FEF60DA4D	interactpromptvis	62D9B809	ToggleButton	&#hash_5c2846c531c58e5a	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0113F95F2949660B	loadoutInfoVis_ob	F05AD5C5	ToggleButton	&#options/loadout_info	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0115552FEF654295	interactpromptvis_ob	A21DE40F	ToggleButton	&#hash_5c2846c531c58e5a	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	01187E35FF4B6DEF	controllerHapticsLevel	C3418FC7	Dropdown	&#menu/haptics_level_gpad	&#lua_menu/off|&#lua_menu/trigger_pull|&#lua_menu/full_haptics					
+registry_oct	011AF75F294F8153	loadoutInfoVis	2A784487	ToggleButton	&#options/loadout_info	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	011E623C1245EA30	sound_hcomp_curve9	3AC629B7	SliderBarWithEditBox	&#hash_13d039dbecb75d7d		1	-50	50	0	1
+registry_oct	0121C22489353059	SoundCinematicVolume	73CB230B	SliderBarWithEditBox	&#options/cinematic_volume		10		100	0	1
+registry_oct	01337CF309ECBBE0	codcaster_killstreaks_notification	4A8CBDB1	ToggleButton	&#codcaster/killstreaks_notifications	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	0152E75341B0C162	vehicleControlOptionIndexKbm	47B472A5	Dropdown	&#options/vehicle_driver_control_component	&#options/viewbased_control|&#options/gasbrake_control					
+registry_oct	0154125F297F747B	loadoutInfoVis_zm	15755381	ToggleButton	&#options/loadout_info	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	019964CB4BC01959	br_codcaster_starting_camera	81BF08E1	Dropdown	&#codcaster/starting_camera	&#codcaster/default_camera|&#codcaster/freecam					
+registry_oct	01AE00D438E39A85	sound_hcomp_curve0	31C61B8C	SliderBarWithEditBox	&#hash_5350ade8908853ed		1	-50	50	0	1
+registry_oct	01FF23BD7538B55D	notificationAlertChannelWhisper	E70C0A87	ToggleButton	&#hash_15491e24e8ca8bf0	&#lua_menu/off|&#lua_menu/on					
+registry_oct	02108BF1EFD8777C	chatProfanityFilterEnabled	B6E9F674	ToggleButton	&#options/profanity_filter	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	030799750CECCBF5	SoundAltShellShock	9FB38B03	ToggleButton	&#options/sound_shellshock	&#menu/off|&#menu/on					
+registry_oct	0386B06471404E53	gpadEnabled	F00628FC	Dropdown	&#lua_menu/input_method	&#platform_ui/gamepad|&#options/mouse					
+registry_oct	0386D67630FD71B1	gpadEnabled	F00628FC	Dropdown	&#lua_menu/input_method	&#platform_ui/gamepad|&#options/mouse					
+registry_oct	038A13676EC6421C	scoreVis	38CB1359	ToggleButton	&#options/score_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	03BD3FBCD5C02D6C	highVisibilityModeDarkBackground	2F01E91E	ToggleButton	&#hash_3bc9237c0a57a154	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	04130A8F0C11780F	rumble_handheld	708AC333	ToggleButton	&#platform/gamepad_vibration	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	041468BB51FCCC9C	colorCustomizationSquad1Index	91F260A0	ColorSelection	&#options/color_customization_squad_member_1						
+registry_oct	0489B6BA064D2E4E	ztronEnableCrabTutorial	805713F5	ToggleButton	&#hash_72b94749840baa19	&#menu/disable|&#menu/enable					
+registry_oct	052F71B5F4C8ACD2	globalPlayerSplashOpacityPercent	1DA9A0AA	ToggleButton	&#hash_1c7b30237120d7c4	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	054994EF43A6C284	codcaster_announcements	7723081A	ToggleButton	&#codcaster/announcements	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	058B815E44900198	squadVis	11660F95	ToggleButton	&#options/squad_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	05A500C7803E4BC6	colorCustomizationPalette	ABC66914	Dropdown	&#options/color_customization_custom_color_mode	&#options/default|&#options/protanopia|&#options/deuteranopia|&#options/tritanopia|&#menu/custom					
+registry_oct	05BD894A75FD0730	slideDiveBehaviorGamepad	E10F75D9	Dropdown	&#options/slide_dive_behavior	&#options/tap_to_slide|&#options/tap_to_dive|&#options/slide_only|&#options/dive_only|&#options/sprint_hold_to_dive					
+registry_oct	05EC4ADEF4A4C963	splashes_update_contracts_setting_wz	41942AA7	Dropdown	&#hash_2be8e4288f39c8ab	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	060FF685605CA700	TargetHorizontalFoV	D3903EFB	SliderBarWithEditBox	&#platform_ui/fov_caps		10	60	120	0	1
+registry_oct	06B1974421DEDA54	highVisibilityModeContested	19BEE04F	ToggleButton	&#options/high_contrast_mode_contested	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	06DED8912802CE1A	freecam_br_speed_fast_factor	1A44AD98	SliderBarWithEditBox	&#codcaster/free_camera_high_factor		0.1	1.1	10		0.1
+registry_oct	078CB2A63853C488	enablePAPCamo	98055EAF	ToggleButton	&#hash_21c45b0067579c6d	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	079C24BD424BB64F	armorPlateApplyKBM	A5232A50	Dropdown	&#options/armor_plate_behavior	&#options/apply_one|&#options/apply_all|&#options/hold					
+registry_oct	07BE559C2FCFD755	sound_hcomp_curve1	32C61D1F	SliderBarWithEditBox	&#hash_13d039dbecb75d7d		1	-50	50	0	1
+registry_oct	07EF2B2431703F39	codcaster_xray_type	DA2C2B53	Dropdown	&#codcaster/xray	&#lua_menu/disabled|&#lua_menu/enabled|&#codcaster/xray_friendly|&#codcaster/xray_enemy					
+registry_oct	07F546D65D46C937	isAlternateDetonateKBM	97021523	Dropdown	&#options/detonate_behavior	&#hash_6a64e6fef592e34|&#options/one_by_one					
+registry_oct	083FB8D8B7C71E04	notificationAlertWeaponBuilds	B2209DC1	ToggleButton	&#hash_125cc45bb39c95d6	&#lua_menu/off|&#lua_menu/on					
+registry_oct	088EC17C51BCCD4C	sound_hcomp_enabled	94973A7E	ToggleButton	&#hash_66815e4855434bf2	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	08A5B1AE028FCC49	centerDotScale	972F0E83	Dropdown	&#options/center_dot_scale	&#lua_menu/default|&#options/textsize_bigger|&#options/textsize_biggest					
+registry_oct	08EBE3F8438D1D9B	timerVis	A56519F4	ToggleButton	&#hash_6d8fdf36bc07033	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0905D9A867293332	freecam_mouse_smooth_factor	3EE8D0D9	SliderBarWithEditBox	&#codcaster/freecam_rotation_smoothing		0.05	1	10		0.05
+registry_oct	095D38AB7125BFE4	SoundEffectsVolume	0D938A7C	SliderBarWithEditBox	&#options/effects_volume		10		100	0	1
+registry_oct	09E2F643E182BEF0	motionControlVignettageColor	A58C087D	Dropdown	&#hash_7f78d6cef90b2604	&#lua_menu/color_black|&#hash_5fc4a4c93718194c|&#hash_7c3d208b0696f214					
+registry_oct	0A2E5C3907C1195F	httpDownloadTexturesEnable	EF0D9B8A	Dropdown	&#options/texture_downloading	&#hash_9c4fcbb9bd3e10|&#options/optimized					
+registry_oct	0A70DD47664AC0ED	EnableEquipmentMinimalMode	CBF76F06	ToggleButton	&##options/enable_equipment_minimal_mode	&#options/default|&##options/minimal					
+registry_oct	0A72CB024C42E2C5	emoteWheelPositionGpd	F904261A	Dropdown	&#hash_7a799a483dca6253	&#lua_menu/default|&#options/centered					
+registry_oct	0A8417C1B6634024	motionControlBorder	CFF36C76	Dropdown	&#options/motion_reduction_border	&#lua_menu/off|&#options/thin|&#tuning_sliders/thick					
+registry_oct	0ACA9544A7E2E449	invertPitchGamepad	F3BCD960	Dropdown	&#options/invert_vertical_look_on_foot	&#options/standard|&#options/inverted					
+registry_oct	0B3509996E5E7AD7	codcaster_minimap	62B5CE8D	ToggleButton	&#codcaster/minimap	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	0B69D4C5EAA650F0	codcaster_nameplates	D2BCB4A0	ToggleButton	&#codcaster/playernameplates	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	0BD4EDD0D11761A7	sprintRestoreGpad	4C5722D3	ToggleButton	&#hash_22cd61c33bc036b0	&#lua_menu/disabled|&#lua_menu/enabled	50		1000	0	50
+registry_oct	0C2B9A37367282A1	landVehicleMouseSensitivityMultiplier	6FB46705	SliderBarWithEditBox	&#options/groundveh_sensitivity_multiplier		0.05	0.1	2		0.5
+registry_oct	0C9AA905F7866EE1	Ads4xZoomGyroSensitivityMultiplier	E4B7984B	SliderBarWithEditBox	&#hash_415d27f76a98e43d		0.05	0.1	4		0.5
+registry_oct	0CA6BB225376AA93	adsGyroSensitivityMultiplier	CDBA907A	SliderBarWithEditBox	&#platform/ads_gyro_sensitivity_multiplier		0.05	0.1	4		0.5
+registry_oct	0CCE08AA299078DD	motionControlHorizontalLine	4C4765A2	Dropdown	&#options/motion_reduction_horizontal_line	&#lua_menu/off|&#options/standard|&#options/extended|&#options/textsize_biggest					
+registry_oct	0D27BC9097361FD1	zoomHybridCmdGamepad	307301CB	Dropdown	&#options/change_zoom_toggle_hybrid_behavior	&#options/sprint_tacticalsprint_steadyaim_keybind|&#options/melee_finishingmove_keybind					
+registry_oct	0D62AE56C14C850D	jumpScareEnabled	5F844418	ToggleButton	&#hash_14748fc03d538a4e	&#lua_menu/disabled|&#lua_menu/enabled	0.05	0.1	2		0.05
+registry_oct	0DDDC6B88831AED2	freecam_br_vertical_speed	17279162	SliderBarWithEditBox	&#codcaster/free_camera_vertical_speed		0.5	10	200	1	0.5
+registry_oct	0E68A85D6853801F	toggleScoreboardCursor	3382B229	ToggleButton	&#options/scoreboard_cursor	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0E6DE9132970C367	gyroRatchetingAction	0204AEAF	Dropdown	&#hash_50ba9c3e99c26bcd	&#lua_menu/disabled|&#menu/use_reload|&#options/sprint_hold_breath|&#options/meleezoom|&#platform/touchpad					
+registry_oct	0E6EC52E178DF86F	splashes_callout_revives_setting_wz	FAA983D1	Dropdown	&#options/splashes_callout_category_revives	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	0E71B1CF50B22995	highVisibilityModeAllies	5E9B884C	ToggleButton	&#options/high_contrast_mode_allies	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0E7208928F773FA5	codcaster_seriesscore_bestoflimit	FD7E191E	Dropdown	&#codcaster/series_score_bestof_limit						
+registry_oct	0E72FB2AB9FA101D	thirdPersonStickSensitivityMultiplier	BE15CF6B	SliderBarWithEditBox	&#options/third_person_sensitivity_multiplier		0.05	0.1	2		0.5
+registry_oct	0F1D3CDBEBC799DF	minimapStyle	CCEFA249	ToggleButton	&#options/minimap_rotation	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0F3D9811FD3F989F	splashes_update_public_events_setting_wz	51F40F5B	Dropdown	&#hash_7e946a75a8f84f07	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	0F674460283C3C8C	ads4xZoomGamepadSensitivityMultiplier	ABBD1FB3	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_4x		0.05	0.1	4		0.5
+registry_oct	0F7579E2F08A9D2F	AutoMantleCancelsReloadGpad	79B5415F	ToggleButton	&#hash_63cc018054672082	&#menu/off|&#menu/on					
+registry_oct	0F894968C1213C78	aerialcam_animation_min_duration	68C5EF59	SliderBarWithEditBox	&#codcaster/aerial_camera_transition_time		0.05	0.05	2		0.05
+registry_oct	0F8FF76B86074B2E			Dropdown	&#options/tex_filter_aniso	&#options/quality_low|&#options/quality_normal|&#options/quality_high|&#options/quality_ultra					
+registry_oct	0F9E42085A73FF1A	minimapOpacityPercent_zm	283767D2	ToggleButton	&#options/minimap_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0FDE4B085AA9F25A	minimapOpacityPercent_ob	4166ED62	ToggleButton	&#options/minimap_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	0FE525085AAFD076	minimapOpacityPercent	7C623EDE	ToggleButton	&#options/minimap_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	1072E9A682850523	ztronEnableTextHints	FBEDBA78	ToggleButton	&#hash_42b0d39bce4b67a6	&#menu/disable|&#menu/enable					
+registry_oct	1096C04FEB3CCD31	mountButtonConfig	6C92030C	Dropdown	&#options/mount_config	&#lua_menu/disabled|&#options/double_tap_ads|&#options/ads_plus_melee|&#options/ads					
+registry_oct	10BD9E46F186846C	questVis	467EF301	ToggleButton	&#hash_6041e2dcaed8638e	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	10D0767BEFD74518	tutorialsEnabled	496520F5	ToggleButton	&#hash_4944581393707330	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	10E59B7C7B146729	weaponMotionBlurEnabled	8C059403	ToggleButton	&#platform_ui/weapon_motion_blur	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	10EEAD37BFECD814	freecam_horizontal_smooth_modifier	1FD0468A	SliderBarWithEditBox	&#codcaster/free_camera_smoothing		0.05	1	10		0.05
+registry_oct	116445BAAE6FB860	arachnophobiaMode	BD36F045	ToggleButton	&#options/arachnophobia_mode	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	1176F6820FC1D568	weaponFovScale	A3C1877A	Dropdown	&#options/weapon_fov_scale	&#lua_menu/narrow|&#lua_menu/default|&#lua_menu/wide	10	-10	10		
+registry_oct	11A61F36DFE1CC05	hudScale_ob	917EE558	SliderBarWithEditBox	&#hash_121ba3f70813ed0c		0.1	-0.3	0.3		
+registry_oct	11CB4436E0012721	hudScale_zm	8C9F3124	SliderBarWithEditBox	&#hash_1262c6f708502b28		0.1	-0.3	0.3		
+registry_oct	126100396E6DE116	MountMovementEnabledGamepad	BFF1DEC3	ToggleButton	&#hash_c53c30962b174ab	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	12C0822BE1982A1A	killedMessageOpacityPercent_zm	7469699B	ToggleButton	&#options/killed_message_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	12D45ECA94CAA5FB	inputRelatedPrompts	93E6170D	Dropdown	&#options/menu_prompts	&#options/automatic|&#platform_ui/gamepad|&#options/kbm					
+registry_oct	12E9DF6E61DCB52D	dedicatedMeleeSlotBehaviorGpad	94A393E2	Dropdown	&#hash_647f75d3c769f1ec						
+registry_oct	13008B2BE1CE1D5A	killedMessageOpacityPercent_ob	5B39E40B	ToggleButton	&#options/killed_message_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	1307652BE1D3FB76	killedMessageOpacityPercent	9E97F97D	ToggleButton	&#options/killed_message_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	133CA6A9B049CA92	displayHardwareAlertIcon	4BBF56C8	ToggleButton	&#options/ingame_hardware_alert_icons_title	&#menu/off|&#menu/on					
+registry_oct	13772387CBFDE7E3	sprintCancelsReloadGpad	FDEB806F	ToggleButton	&#options/sprint_cancels_reload	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	13904E0D26441100	allowCrossplayChat	55EBED2A	ToggleButton	&#options/crossplay_communication	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	13CC74783F558C13	toggleMapCursorEnable	656B6FA4	ToggleButton	&#options/map_cursor	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	13E4EBEE8A05267C	scoreVis_zm	CD29A7AF	ToggleButton	&#options/score_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	14000EA9EFEC7A31	splashes_update_resurgence_setting_wz	7554043F	Dropdown	&#hash_6697ab46cccba739	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	141EE6EE8A369644	scoreVis	38CB1359	ToggleButton	&#options/score_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	1425C0EE8A3C7460	scoreVis_ob	AC5D4F1F	ToggleButton	&#options/score_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	143FC92F976A1EFF	shoulderSwapSharedInputKBM	2B930083	Dropdown	&#options/change_camera_side_shared_input	&#options/dedicated_keybind|&#options/sprint_tacticalsprint_steadyaim_keybind					
+registry_oct	14462FA99FFFDE40	SoundMuteLicensedMusic	C58E556B	ToggleButton	&#hash_5014f219a24a6e44	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	148949115253248D	crosshairAlpha	1BDFFD65	SliderBarWithEditBox	&#options/crosshair_opacity	&#lua_menu/disabled|&#lua_menu/enabled	10		100	0	1
+registry_oct	149B82068078FFF0	motionControlVignettage	AFF891EA	ToggleButton	&#hash_5bda57184d44c804	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	149CE44C22E6D852	sprintAssistDelayKBM	3F96820B	SliderBarWithEditBox	&#hash_68cdc24550d4ede3		50		1000	0	200
+registry_oct	14BBD90E0A991EC6			Dropdown	&#options/deferred_physics_quality	&#lua_menu/disabled|&#lua_menu/low|&#lua_menu/high					
+registry_oct	15C4D684F309E4C3	GyroFlickStickTime	6D34D3C6	SliderBarWithEditBox	&#platform/gyro_flick_stick_time		0.05	0.1	5		0.5
+registry_oct	15E804C3E22CF651	ztronEnableAltFieldUpgradeMapping	72575C0A	ToggleButton	&#hash_6b1b0bc899dd2cb2	&#menu/disable|&#menu/enable					
+registry_oct	160DA95D2444AB04	splashes_update_circle_movement_setting	9F69147A	Dropdown	&#hash_324d77d8375db3c	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	1615C4BB514EE6DC	hitMarkersVisualsEnabled	300D2F2F	ToggleButton	&#options/hit_markers_visuals	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	16B8B1484D119502	compassVis	0BCC90DF	ToggleButton	&#options/compass	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	175163A88D004A84	airVehicleMouseSensitivityMultiplier	395B4674	SliderBarWithEditBox	&#options/flyveh_mouse_sensitivity_multiplier		0.05	0.1	4		0.5
+registry_oct	17938DA8309F8541	GyroSensitivityVertical	EA196973	SliderBarWithEditBox	&#platform/gyro_sensitivity_vertical		0.05		40		0.5
+registry_oct	17A8573AC3A0D4D1	minimapScalePercent	B4C88037	SliderBarWithEditBox	&#options/minimap_scale		1	75	150	0	1
+registry_oct	17BD84ECCFE24F3A	VehicleADSLeanOutKBM	0E441313	Dropdown	&#options/vehicle_ads_leanout	&#options/meleezoom|&#options/ads					
+registry_oct	1825C6C216D32FBC	CrosshairDotEnabled	1FD451DB	Dropdown	&#options/crosshair_dot	&#lua_menu/disabled|&#lua_menu/enabled|&#lua_menu/static					
+registry_oct	1858C49EB93026AB	controllerVibrationIntensity_handheld	04BD4A3D	SliderBarWithEditBox	&#platform/gamepad_vibration_intensity		5		100	0	1
+registry_oct	186C040DC782E46E	customKillfeedDisplayTime	6C067CD9	Dropdown	&#hash_690ddcd7d4685ad2	&#hash_70e3cfabe9af4544|&#hash_6084b4faf7ada260|&#hash_623210af56343138|&#hash_1d18f53ae6fac391|&#hash_1fbba81fefc69846					
+registry_oct	189ABB6AF5D47BC1	grenadeHoldKBM	63AD4E8C	Dropdown	&#options/equipment_behavior	&#game/hold|&#game/toggle					
+registry_oct	18CC4DB2662D0A23	invertPitchKBM	BCC80257	Dropdown	&#options/invert_vertical_look_on_foot	&#options/standard|&#options/inverted					
+registry_oct	18CC91E290700D5E	dangerPingBehavior	4DC2F760	Dropdown	&#menu/danger_ping_double_tap	&#options/dedicated_keybind|&#options/single_tap|&#lua_menu/double_tap					
+registry_oct	18D7ACC9F81DD1E5	splashes_callout_eliminations_setting_wz	AEE0BA25	Dropdown	&#options/splashes_callout_category_eliminations	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	18E1D1D7B2DCC27C	crosshairSpreadEnabled	12F80C95	ToggleButton	&#hash_4bf24758f4cbda0b	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	18ED8C7997BF64C7	freecam_br_horizontal_speed	BB399740	SliderBarWithEditBox	&#codcaster/free_camera_speed		1	10	200	0	1
+registry_oct	1932E5A68F2E0449	pickuppromptvis	F823B36B	ToggleButton	&#hash_1fdf4f6f52df9270	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	197617DB6136CF6B	codcaster_waypoint_markers	28C5A171	ToggleButton	&#codcaster/waypoint_markers	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	19936459AAE97D2B	holdManualFireKBM	EC598BBA	Dropdown	&#options/manual_fire_behavior	&#game/press|&#game/hold					
+registry_oct	19EAD8C402EDAEE0	invertPitchWingsuitKbm	6BA14C05	Dropdown	&#hash_77d0481efa053b1	&#options/standard|&#options/inverted					
+registry_oct	19EE468BB207B8F3	ThirdPersonADSCorrectionKBM	D97DBDC5	Dropdown	&#options/third_person_ads_correction	&#options/third_person_ads_correction_none|&#options/third_person_ads_correction_precision					
+registry_oct	1A96222DDC0C45FB	closeInventoryOnSprintEnabled	BA562D5D	ToggleButton	&#options/close_backpack_on_sprint	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	1ACF5971FFD07C06	colorCustomizationSquad3Index	D77827FE	ColorSelection	&#options/color_customization_squad_member_3						
+registry_oct	1B2EC67702D12F9B	ztronDisplayPlayerArrow	F7F26532	ToggleButton	&#hash_2fad00687c52acca	&#menu/disable|&#menu/enable					
+registry_oct	1B551E2C40AC4B3F	orbitalcam_angle_is_fixed	87DDA917	Dropdown	&#codcaster/3rd_person_camera_follow_mode	&#codcaster/orbital|&#codcaster/fixed					
+registry_oct	1B90B606C384A369	GyroBehavior	37E2A820	Dropdown	&#platform/gyro_behavior	&#lua_menu/disabled|&#options/ads_only|&#options/hipfire_only|&#lua_menu/enabled|&#options/ads_and_offhand					
+registry_oct	1BA710EE3789C6F4	splashes_callout_downs_setting_wz	951E2CD0	Dropdown	&#options/splashes_callout_category_downs	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	1BC05E627881D0D8	TextScaling	ECAD2BCF	Dropdown	&#options/textsize	&#options/default|&#options/textsize_bigger|&#options/textsize_biggest					
+registry_oct	1BF20EEE37C9AF08	splashes_callout_downs_setting_mp	A32BBA64	Dropdown	&#options/splashes_callout_category_downs	&#lua_menu/enabled|&#lua_menu/disabled					
+registry_oct	1C55AAB35C97A9EE	toggleHoldBreathEnabledGpad	178AB5B5	Dropdown	&#options/focus_behavior	&#game/hold|&#game/toggle|&#lua_menu_mobile/auto					
+registry_oct	1C64082B03C831C2	invertPitchThirdPersonGamepad	030793BE	Dropdown	&#options/invert_vertical_look_third_person	&#options/standard|&#options/inverted					
+registry_oct	1C9FD9DEB4BB399F	colorCustomizationContestedIndex	1B869C96	ColorSelection	&#lua_menu/contested						
+registry_oct	1CAA6547A736B787	highVisibilityModeNeutrals	29DF4682	ToggleButton	&#options/high_contrast_mode_neutrals	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	1CE6A69EECCF29C0	codcaster_playernumbers	8BE854B7	ToggleButton	&#codcaster/player_numbers	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	1D76A00EB93773C7	slideDiveInvertHoldKBM	6AC04EA7	Dropdown	&#options/slide_dive_behavior	&#options/standard|&#options/inverted					
+registry_oct	1DE3FD8155C21C6D	orbisMouseMenuSensitivity	BA96E309	SliderBarWithEditBox	&#options/menu_cursor_sensitivity_multiplier		0.05	0.5	5		0.5
+registry_oct	1DEC4705A8377CF4	highVisibilityModeEnabled	D1E2BA07	ToggleButton	&#hash_107525e202654ef2	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	1DF5D042865BFF61	notificationAlertPartyRequests	34D2CDCE	ToggleButton	&#hash_78dc8e948393086c	&#lua_menu/off|&#lua_menu/on					
+registry_oct	1E34390A3BA7EA1F	aerialcam_default_tethered	43DD4AE8	Dropdown	&#codcaster/aerial_camera_default	&#codcaster/free|&#codcaster/follow					
+registry_oct	1E7769AFEE1F6DB0	motionControlHorizontalLineThickness	2EA5F49C	SliderBarWithEditBox	&#hash_4ab7e050a02cafc8	&#hash_3dc5064710ea6e75|&#tuning_sliders/thin|&#options/medium|&#tuning_sliders/thick|&#hash_6042a8c1be62ee1f	1	1	8	0	1
+registry_oct	1EBF4A89DE262AD7	nameplateDisplay	47568AFC	Dropdown	&#options/nameplate_display	&#options/full_name|&#options/abbreviated|&#options/icon_only					
+registry_oct	1F28C930E83E969E	gpadMinDeadzoneRight	83680AE9	SliderBarWithEditBox	&#platform_ui/right_stick_min_deadzone		1		75	0	10
+registry_oct	1F4F4A3C5F7D6570	holdSprintGamepad	41376C97	Dropdown	&#options/sprint_supersprint	&#game/toggle|&#game/hold					
+registry_oct	1FE37D0DC1E1465B			SliderBarWithEditBox	&#options/video_mode		1	33	200	0	10
+registry_oct	20167B23EC923753	mantleAssistTacSprintOnlyGamepad	D3F2A384	ToggleButton	&#hash_34c96f313ee834f1	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	208B6A4F683A732E	MountMovementEnabledKBM	4685D5AC	ToggleButton	&#hash_c53c30962b174ab	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	20A3A6AA5C0DADC5	displayTelemetrySystemClock	584FE801	ToggleButton	&#options/telemetry_system_clock_option	&#lua_menu/off|&#lua_menu/on					
+registry_oct	20DD6FB976F94D2F	invertPitchFlyingGamepad	05A24F81	Dropdown	&#options/invert_vertical_look_flying	&#options/standard|&#options/inverted					
+registry_oct	20F7815AAE1AEBBB	mantleAssistCheckAngleGamepad	4FC49A3D	Dropdown	&#hash_4ab678ffb338bd3e	&#lua_menu/tight|&#lua_menu/medium|&#lua_menu/loose					
+registry_oct	2116199820EEE9C6	zoomHybridCmdKBM	726CE464	Dropdown	&#options/change_zoom_toggle_hybrid_behavior	&#options/sprint_tacticalsprint_steadyaim_keybind|&#options/melee_finishingmove_keybind|&#options/changezoom_keybind					
+registry_oct	212CB5858D72590E	BlackLevel	4097CB3A	SliderBarWithEditBox	&#options/gamma		1		100	0	1
+registry_oct	215229FCA2C12A19			Dropdown	&#options/tex_res	&#options/quality_very_low|&#options/quality_low|&#options/quality_normal|&#options/quality_high					
+registry_oct	21935D58420E9F97	interactpromptvis	62D9B809	ToggleButton	&#hash_5c2846c531c58e5a	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	21AA55A251768B64	codcaster_killfeed	6A729DE2	ToggleButton	&#codcaster/killfeed	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	21D93BF4D1CAE228	adsLowZoomMouseSensitivityMultiplier	307E6837	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_lowzoom			0.1	4		0.1
+registry_oct	223E87DB2AB51A88	useDevKeyboard	27953762	ToggleButton	&#menu/debug_keyboard	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	22BE38D6A771FCFB	codcaster_seriesscore_override_team2	3902380E	Dropdown	&#codcaster/team2_series_score_override						
+registry_oct	234D6C6732CF4F25	locationSelectorCursorMouseSpeedMultiplier	00B327E8	SliderBarWithEditBox	&#options/tablet_sensitivity_multiplier			0.1	2		0.05
+registry_oct	23945834C1EA0E7E	motionControlVignettageOpacity	3920F1FB	SliderBarWithEditBox	&#hash_30b1842592df561a		1		100	0	1
+registry_oct	23BAFD0B526D9CEA	pingWheelDelayKBM	68573C1D	Dropdown	&#options/ping_wheel_delay	&#options/short|&#options/moderate|&#options/longest					
+registry_oct	240564E532B2612A	scorestreakVis_ob	33FB67A9	ToggleButton	&#options/scorestreak	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	240C5EE532B875A6	scorestreakVis	078C10F3	ToggleButton	&#options/scorestreak	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	24302BD7FBC58FCF	crosshairColorCustomization	DDB1C55F	ColorSelection	&#options/crosshair_color						
+registry_oct	24315BE532D78CCA	scorestreakVis_zm	412ADA55	ToggleButton	&#options/scorestreak	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	2432DE843CA3E682	playerHudPromptsVisibility	6ED97420	Dropdown	&#options/player_hud_prompts	&#hash_6030c86b387a2fd0|&#options/never_disappear					
+registry_oct	24525479CF84AA71	obHealthbarVisible	21016557	Dropdown	&#options/ob_healthbar_visible	&#options/none|&#options/all|&#hash_51b92ee7eee8787e|&#hash_1b4b700ab4bc622c					
+registry_oct	2463B1F12B9F0B13	toggleADSEnabledGamepad	F78F4D4D	Dropdown	&#options/aim_down_sight	&#game/hold|&#game/toggle					
+registry_oct	24D840E1F996D568			Dropdown	&#options/reflection_probes_quality	&#options/quality_low|&#options/quality_high					
+registry_oct	24F1D33EE7F050A8	ztronEnableRemainingEnemy	4B01A5E9	ToggleButton	&#hash_33301321417fa1b3	&#menu/disable|&#menu/enable					
+registry_oct	251FADA81564805B	holdBreathGamepadSensitivityMultiplier	B83B71AB	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_hold_breath		0.05	0.1			0.5
+registry_oct	2520204360CC966A	colorCustomizationPartyIndex	51E87011	ColorSelection	&#lua_menu/party						
+registry_oct	255AFC7266B40463	SoundMainVolume	60AFB95B	SliderBarWithEditBox	&#options/master_volume		10		100	0	1
+registry_oct	2582939AF386839B	WallJumpAssistKBM	02CAF356	Dropdown	&#hash_533e99f7b94054ec	&#lua_menu/disabled|&#hash_781bbc8d193afdbd|&#hash_68aefdc9a06b3f71|&#lua_menu/enabled					
+registry_oct	25BEA4E752AFC1CF	pickuppromptvis_ob	0D151231	ToggleButton	&#hash_1fdf4f6f52df9270	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	25C4A2E752B42A17	pickuppromptvis	F823B36B	ToggleButton	&#hash_1fdf4f6f52df9270	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	25CA963272B3E913	aerialcam_horizontal_speed	8EAF5B13	SliderBarWithEditBox	&#codcaster/aerial_camera_movement_speed		1	10	100	0	1
+registry_oct	25E385E752CEA95F	pickuppromptvis_zm	29F4EC2D	ToggleButton	&#hash_1fdf4f6f52df9270	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	25FD5994F09827F2	vehicleFreeLookActivationKBM	10BD1EB6	Dropdown	&#options/vehicle_free_look	&#game/always_enabled|&#game/toggle|&#game/hold					
+registry_oct	266DC915939B7DD5	splashes_callout_killstreak_use_setting_wz	67C1A225	Dropdown	&#hash_7e01cc8fd8164e4d	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	26A241247452FC59	displayTelemetryHitchSeverity	565CA6D9	ToggleButton	&#hash_55a69ddb62b99431	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	2721376B6B84D7D7	displayTelemetrySystemClock	584FE801	ToggleButton	&#options/telemetry_system_clock_option	&#lua_menu/off|&#lua_menu/on					
+registry_oct	27243D6F325FA6E6	killedMessageOpacityPercent	9E97F97D	ToggleButton	&#options/killed_message_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	27F36FB837ADF22C	FlickStickActivatesGyro	CA16EDE9	Dropdown	&#platform/flick_stick_activates_gyro	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	284F41CBCABD0424	scoreFeedOpacityPercent	CF9A2BAF	ToggleButton	&#options/score_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	287098CB79049BF9	displayTelemetryPacketLoss	1B7B6D37	ToggleButton	&#options/telemetry_packet_loss	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	28FA47DF63BD1A11	slideAndDtpHoldTimeGpad	1E790B0B	Dropdown	&#hash_382976ff3e16d7b6	&#options/short|&#options/medium|&#options/long					
+registry_oct	29028E9D25CA48F8	pingWheelDelayGpad	123E1F55	Dropdown	&#options/ping_wheel_delay	&#lua_menu/disabled|&#options/short|&#options/moderate|&#options/longest					
+registry_oct	29140B0D3FEFBF4A	codcaster_statuseffect	5EED34E9	ToggleButton	&#codcaster/status_effect_indicators	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	294157B585D04F62	isAutoSkipKillcam	366169A8	ToggleButton	&#hash_9256445b876eafc	&#menu/off|&#menu/on					
+registry_oct	294228F6BDA9E621			Dropdown	&#options/display_mode	&#options/mode_windowed|&#options/mode_fullscreen|&#options/mode_fullscreen_borderless|&#options/mode_fullscreen_extended_window					
+registry_oct	29A962D6CEEC524E	mantleAssistSidewaysGamepad	64175AD9	ToggleButton	&#hash_44cc21d1e287cd58	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	29AF22A7925F9E6E	ammoCounterOpacityPercent	1D21AA4B	SliderBarWithEditBox	&#options/ammo_counter_opacity	&#lua_menu/disabled|&#lua_menu/enabled	10		100	0	1
+registry_oct	29B9974D2E35D62B	autoCrouchTacSprintOnlyGpad	F2216204	ToggleButton	&#hash_30fe967c603423e2	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	29F390F567095ECC	freecam_speed_slow_factor	8C4603CC	SliderBarWithEditBox	&#codcaster/free_camera_slow_factor		0.1	0.1	0.9		0.1
+registry_oct	29FAC7454D0482F9	subtitlesBgOpacity	C69297E2	SliderBarWithEditBox	&#options/subtitles_backing_opacity		10		100	0	1
+registry_oct	2A443612CE4BB517	displayTelemetryCpuTime	52FB1D4B	ToggleButton	&#options/telemetry_cpu_time_option	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	2A494181411C31FB			Dropdown	&#platform_ui/depth_of_field	&#lua_menu/disabled|&#lua_menu/cutscene|&#lua_menu/enabled					
+registry_oct	2ACB0659A6AA6BB7	snd_muteAudioWhileOutOfFocus	E20ED798	ToggleButton	&#options/mute_audio_while_out_of_focus	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	2B09D1B7D057B97E	autoSprintBackwardGpad	A7B3B2F1	ToggleButton	&#hash_24f3b87d723c145d	&#lua_menu/disabled|&#lua_menu/enabled	50		1000	0	50
+registry_oct	2B5F5BB2195BFEAD	toggleADSEnabledKeyboard	E041167F	Dropdown	&#options/aim_down_sight	&#game/hold|&#game/toggle					
+registry_oct	2B777DB72F3A3DC6	codcaster_teamlist	9F8CF8A7	ToggleButton	&#codcaster/team_list	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	2BA83C853A88C9DA	customPingDurationEnabled	DDFCEDE7	Dropdown	&#hash_b13c6fb774c5a31	&#lua_menu/disabled|&#lua_menu/enabled|&#hash_1ce76a8988185176	5		20	0	5
+registry_oct	2C480F46E7D758DA	autoForwardInputSequence	9AF06424	Dropdown	&#options/auto_forward	&#lua_menu/disabled|&#options/single_tap|&#options/double_tap					
+registry_oct	2C5AAC0AFC7649E8			Dropdown	&#hash_1566a8048ac3518	&#options/quality_low|&#options/quality_normal|&#options/quality_high					
+registry_oct	2D38E00F3F8FB9F8	displayTelemetryVRAMUsage	EE369365	ToggleButton	&#options/telemetry_vram_counter	&#lua_menu/off|&#lua_menu/on					
+registry_oct	2D6C8F0FB8D01052	GyroFlickStickActivation	5E0CDFE7	Dropdown	&#platform/gyro_flick_stick_activation	&#lua_menu/disabled|&#hash_52a0e118614696d8|&#lua_menu/enabled					
+registry_oct	2D781364C67119E2	hidePartyCode	D9AA148E	ToggleButton	&#options/hide_party_code	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	2DBACD0D1F861DAC	thirdPersonMouseSensitivityMultiplier	E94D915E	SliderBarWithEditBox	&#options/third_person_sensitivity_multiplier		0.05	0.1	2		0.5
+registry_oct	2DF89454AB34EA8B	CenterScoreboard	BF1E9986	ToggleButton	&##options/enable_center_scoreboard	&#options/default|&#options/minimal					
+registry_oct	2EA7C6225F56C231	autoGroundMantleKeyboard	EC24CAE7	Dropdown	&#hash_4155ef738dbac792	&#lua_menu/disabled|&#hash_6c8ababa23605707|&#lua_menu/enabled					
+registry_oct	2ED562C837F31613	notificationAlertChallenges	FA9A58E2	ToggleButton	&#hash_6323c846b00b5a72	&#lua_menu/off|&#lua_menu/on					
+registry_oct	2F64DE172EC12CAA	GyroInvertVertical	5CE2FAA4	ToggleButton	&#platform/gyro_invert_vertical	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	2F66A9A7981E8939	MountReturnEnabledGamepad	99234598	ToggleButton	&#hash_ac28144449f66e4	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	2FDBA52546B6152C	CrosshairEnabled	7F6CDED8	Dropdown	&#options/crosshairs	&#lua_menu/disabled|&#lua_menu/enabled|&#lua_menu/static|&#options/center_dot					
+registry_oct	2FE7A54BFCCB24F6	useAnonymizationSelf	11FA6C9A	ToggleButton	&#menu/display_anonymous_gamertag_to_others	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3070B6162D666987	httpStreamUsageLimit	3A25059B	ToggleButton	&#options/texture_downloadlimit_enabled	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	307A80B96849F6D6	sound_hcomp_curve14	18DFEAB1	SliderBarWithEditBox	&#hash_71dff92a7298d349		1	-50	50	0	1
+registry_oct	30A66DC804B142D0	ztronEnableFloatingDamageNumbers	187E5E5C	ToggleButton	&#hash_453f28e3cbd251ef	&#menu/disable|&#menu/enable					
+registry_oct	30B2B1246150DD2B	autoMantleAirborneKeyboard	FBBE29E6	Dropdown	&#options/automatic_airborne_mantle	&#lua_menu/disabled|&#options/partial|&#lua_menu/enabled					
+registry_oct	30CF05ADBC34B954	UseAnonymization	B7B9D920	ToggleButton	&#hash_7543f4a93f09c73b	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	30F1BEB01DA695E5	vehicleControlOptionIndexGamepad	0464184A	Dropdown	&#options/vehicle_driver_control_component	&#options/viewbased_control|&#options/gasbrake_control					
+registry_oct	31669659F7338B9B	sound_hcomp_curve10	1CDFF0FD	SliderBarWithEditBox	&#hash_e60130a618d0a52		1	-50	50	0	1
+registry_oct	316EE0C55B798C2E	toggleTacticalADSConfigKBM	A7138DEC	Dropdown	&#options/tactical_ads_activation	&#lua_menu/disabled|&#options/ads_plus_melee|&#options/ads_plus_armor|&#options/ads_plus_altfire|&#options/tactical_ads_key|&#options/double_tap_ads					
+registry_oct	3174B9CA63D53D88	armorPlateApplyGamepad	30B3622F	Dropdown	&#options/armor_plate_behavior	&#options/apply_one|&#options/apply_all					
+registry_oct	31A0AE408DDF1F08	SoundVoiceVolume	EAA3E830	SliderBarWithEditBox	&#options/voice_volume		10		100	0	1
+registry_oct	31B5CF5DBAA4B140	holdSprintKeyboard	EAE1F5C1	Dropdown	&#options/sprint_supersprint	&#game/toggle|&#game/hold					
+registry_oct	32121B7FE56D95CD	TacticalAdsMouseSensitivityMultiplier	5D4541BB	SliderBarWithEditBox	&#options/tactical_ads_sensitivity_multiplier		0.1	0.1	4		
+registry_oct	321902D2E32DB167	Ads2xZoomGyroSensitivityMultiplier	38ED5DC1	SliderBarWithEditBox	&#hash_41561bf76a92b12b		0.05	0.1	4		0.5
+registry_oct	32629B6916D67D3A	damageBasedHitMarkersEnabled	F399CCDC	ToggleButton	&#options/damage_based_hit_markers	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	329C35B3CF8BEDC1	splashes_callout_body_shield_setting_wz	05F62D27	Dropdown	&#hash_49565421a4d23069	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	32BB1EF8CD9F4E98	GyroInputSteadyingThreshold	E3ED959F	SliderBarWithEditBox	&#platform/gyro_input_steadying_threshold		0.5		180		20
+registry_oct	338FE2AB5EA093CE	invertPitchWingsuitGpad	B9046DED	Dropdown	&#hash_77d0481efa053b1	&#options/standard|&#options/inverted					
+registry_oct	3416357957D5E495	minimapInfoVisibility	3B3FE214	Dropdown	&#options/minimap_information	&#hash_50acd0f8d21eb9d5|&#hash_67056d48b9d378db|&#hash_58e0404ba9bfe20e					
+registry_oct	3457E434E28EA83C	freecam_translation_ignore_pitch	4333FA80	Dropdown	&#codcaster/free_camera_movement_mode	&#codcaster/free_camera_movement_free|&#codcaster/free_camera_movement_horizontal					
+registry_oct	3467E3930AA9FD27	sound_hcomp_curve5	2EC616D3	SliderBarWithEditBox	&#hash_77e287dd71e0ab2b		1	-50	50	0	1
+registry_oct	348034E58707F2EC	codcaster_seriesscore	57DFCB03	ToggleButton	&#codcaster/series_score	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	34989AE6B66559A6	vehicleControlOptionIndexKillstreaksKbm	D1B655EE	Dropdown	&#hash_199705e363f7d00c	&#options/viewbased_control|&#options/gasbrake_control					
+registry_oct	34D2859B07E0CF89	walkMoveScale	49979C29	Dropdown	&#menu/walk_move_scale	&#options/walk_speed_slow|&#options/walk_speed_moderate|&#options/walk_speed_fast					
+registry_oct	35794122F3119310	invertPitchVehicleFlyingKBM	E0E803E8	Dropdown	&#options/invert_vertical_look_flying	&#options/standard|&#options/inverted					
+registry_oct	3595E609E9294F5A	WallJumpBehaviorKBM	48611C05	Dropdown	&#hash_5a358d0700d18ea3	&#options/press|&#options/hold|&#options/dedicated_keybind					
+registry_oct	35BE45FD1BBDCD5D	sndMixPreset	39841495	Dropdown	&#options/mix_preset						
+registry_oct	35DDF160FB87FBA7	SoundMusicVolume	EFD43D49	SliderBarWithEditBox	&#options/music_volume		10		100	0	1
+registry_oct	360B80DA000500DF	tacticalSprintGpad	71618A92	Dropdown	&#options/tac_sprint_behavior	&#options/double_tap|&#options/single_tap_sprint|&#options/single_tap_run					
+registry_oct	360E0AE11913C6E5	ActiveRollBehaviorKBM	811E5D7A	Dropdown	&#hash_4f68b96df529583b	&#options/tap_to_slide|&#hash_5bcde1183bf84d53|&#options/double_tap					
+registry_oct	36F94DA538818E41	adsLowZoomGamepadSensitivityMultiplier	9418903B	SliderBarWithEditBox	&#menu/ads_low_zoom_stick_sensitivity_multiplier		0.05	0.1	4		0.5
+registry_oct	36FD46CED4123ADF	lookKeybindsSensitivityHorizontal	FADFF106	SliderBarWithEditBox	&#options/look_keybinds_sensitivity_horizontal		0.05	0.1	4		0.5
+registry_oct	37103668937363BB	textChatFontSizeIndex	8338F2E0	Dropdown	&#options/textchat_textsize	&#options/default|&#options/textsize_bigger|&#options/textsize_biggest					
+registry_oct	371F802E1DDD4B74	textChatAlertSound	2B1C307D	ToggleButton	&#hash_473b90555c2cfadb	&#lua_menu/off|&#lua_menu/on					
+registry_oct	374F9FCD9B9F77D5	colorCustomizationAllyIndex	7EA74661	ColorSelection	&#lua_menu/team						
+registry_oct	377561B1BC453399	slideAndDtpHoldTimeKBM	70A09DA3	Dropdown	&#hash_382976ff3e16d7b6	&#options/short|&#options/medium|&#options/long					
+registry_oct	37B2FCFEDDC1EA38	displayTelemetryGpuTemperature	DBBA2414	ToggleButton	&#options/telemetry_gpu_temperature_option	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	382365A248AFD59B	adsSensitivityMultiplierTimingGpad	B47BE3AB	Dropdown	&#options/ads_sensitivity_multiplier_timing	&#lua_menu/instant|&#lua_menu/gradual|&#lua_menu/afterzoom					
+registry_oct	38A7C212F610CEA4	codcaster_seriesscore_override_team1	3802367B	Dropdown	&#codcaster/team1_series_score_override						
+registry_oct	38B66E692DCDE533	gpadMaxDeadzoneLeft	F83593EA	SliderBarWithEditBox	&#platform_ui/left_stick_max_deadzone		1	5	100	0	10
+registry_oct	38C5CE60A34B4B87	autoSprintGamepad	79BB2C71	Dropdown	&#hash_9ae9ab97756e63	&#lua_menu/disabled|&#hash_f85fa22a11b8124|&#hash_11d2c211f1f84a6d					
+registry_oct	38F87D213B49B06B	useHoldKBMProfile	E206FF1C	Dropdown	&#options/use_hold_kbm_profile_option	&#options/press|&#game/hold					
+registry_oct	393338105B16EE1A	aerialcam_horizontal_smooth_modifier	FC537D8A	SliderBarWithEditBox	&#codcaster/aerial_camera_movement_smoothing		0.05	1	10		0.05
+registry_oct	3940B2A00598EFA4	WingsuitAutoDeployKbm	6B49E16D	Dropdown	&#hash_27d5fd1136ab9ba4	&#options/manual|&#options/automatic					
+registry_oct	3966393E783ACAC1			Dropdown	&#options/ssao	&#lua_menu/disabled|&#lua_menu/low|&#lua_menu/medium|&#lua_menu/high|&#options/quality_ultra					
+registry_oct	39A4BE3A703B5C80	notificationAlertMyChannelMessages	728DAB31	ToggleButton	&#hash_304e93e1e678c161	&#lua_menu/off|&#lua_menu/on					
+registry_oct	39A7A72F8572B36E	globalPlayerSplashOpacityPercent_zm	B5B95B86	ToggleButton	&#hash_1c7b30237120d7c4	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	39B7BE1E7EC930D6	TargetThirdPersonHorizontalFoV	3E1AB22F	SliderBarWithEditBox	&#platform_ui/third_person_fov		10	70	90	0	1
+registry_oct	39CC882F85919AFE	globalPlayerSplashOpacityPercent_ob	A6856886	ToggleButton	&#hash_1c7b30237120d7c4	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	39D3A22F8597E5DA	globalPlayerSplashOpacityPercent	1DA9A0AA	ToggleButton	&#hash_1c7b30237120d7c4	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3A270389F058565B	MountPullAwayDelayTypeGamepad	D73701F9	Dropdown	&#options/weapon_mounting_movement_exit	&#lua_menu/disabled|&#lua_menu/instant|&#hash_1d0e869550359f75					
+registry_oct	3A3C592B06882916	autoWeaponSwitchKeyboard	5EE33DDB	ToggleButton	&#options/automatic_weapon_switch	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3A4EB7ECF31BFE8B	customZoomSensitivityEnabledKBM	2A7EBDBF	ToggleButton	&#options/custom_zoom_sensitivity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3A9C98F2EA5C3BD8	autoSprintKBM	00DA37A6	Dropdown	&#hash_9ae9ab97756e63	&#lua_menu/disabled|&#hash_f85fa22a11b8124|&#hash_11d2c211f1f84a6d					
+registry_oct	3A9EC38A0E1B50E8	obitFeedOpacityPercent	ACA74AB3	ToggleButton	&#options/obit_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3AB6D7BDCE1338E2	splashes_update_plunder_setting_wz	8F2560A0	Dropdown	&#hash_a2d5d8b4df08fea	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	3B1C10EC1EC5B387	groundMantleBehaviorGamepad	8B30C52A	ToggleButton	&#options/ground_mantle_behavior	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3B3D578DC2905AFF	mouseSmoothing	0F7FA95E	ToggleButton	&#options/mouse_smoothing	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3B42ABB86F5F5178	rumble	B729A8B4	ToggleButton	&#platform/gamepad_vibration	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3B471C8AE101EB61	toggleTooltipEnable	CDB433EF	ToggleButton	&#options/tooltips	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3B662C567663C5B8	AutoHangShouldMantleKeyboard	8AC4532F	ToggleButton	&##options/auto_hang_mantle	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3B6E15D3B35A29B2	adsLowZoomGyroSensitivityMultiplier	40A07BD3	SliderBarWithEditBox	&#hash_3016e6c20046de2		0.05	0.1	4		0.5
+registry_oct	3C214764A392E53F	isAlternateDetonateGpad	09E8298B	Dropdown	&#options/detonate_behavior	&#hash_6a64e6fef592e34|&#options/one_by_one					
+registry_oct	3C28441543782A81	mantleAssistSidewaysKBM	9695223E	ToggleButton	&#hash_44cc21d1e287cd58	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3C401A5DF6F0BC95	Ads8xZoomGyroSensitivityMultiplier	9340F187	SliderBarWithEditBox	&#hash_41341ff76a75d191		0.05	0.1	4		0.5
+registry_oct	3C57F5D3CBB81893			Dropdown	&#options/shadow_quality	&#options/quality_very_low|&#options/quality_low|&#options/quality_normal|&#options/quality_high|&#options/quality_ultra					
+registry_oct	3C5B65A6F965D38B			AdvancedTab	&#options/motion_reduction_control						
+registry_oct	3C67877423608B16	centerDotScale	972F0E83	Dropdown	&#options/center_dot_scale_sat	&#lua_menu/default|&#options/textsize_bigger|&#options/textsize_biggest					
+registry_oct	3CCEA818631BA5A1	colorCustomizationNeutralIndex	E554B2D8	ColorSelection	&#options/neutral						
+registry_oct	3CF3D937E3000352	codcaster_playerlist	AECFD687	Dropdown	&#codcaster/player_list	&#codcaster/portraitlist_toggle|&#codcaster/playerlist_toggle					
+registry_oct	3D225D6D0079D302	autoCrouchGpad	598DCC06	ToggleButton	&#hash_6bed1116e62919f1	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3DC3FB186D9A4B10	thirdPersonParachuteCamActivation	F2F42EAD	Dropdown	&#options/third_person_parachute_camera	&#options/first_person_parachute|&#hash_cc9985a12355488|&#options/third_person_parachute	0.05	0.1	2		0.05
+registry_oct	3DD5808DF17FEADF	ztronEnableWeaponIndicator	C132AD82	ToggleButton	&#hash_4f60363eb3a4186	&#menu/disable|&#menu/enable					
+registry_oct	3E0E35E8EEE6B89C	scoreFeedOpacityPercent	CF9A2BAF	ToggleButton	&#options/score_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3E142FE8EEEB1A18	scoreFeedOpacityPercent_ob	D459C3DD	ToggleButton	&#options/score_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3E19921AFCE41094	splashes_display_duration_setting	94200DDF	SliderBarWithEditBox	&#hash_3df62b2414f86e58		1	2	8	0	1
+registry_oct	3E412AE8EF11FF84	scoreFeedOpacityPercent_zm	E9260989	ToggleButton	&#options/score_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3E45FF76049FCE11	ads8xZoomMouseSensitivityMultiplier	50D36053	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_8x			0.1	4		0.1
+registry_oct	3E4787FBB8A400FC	displayTelemetryGpuClock	BE791250	ToggleButton	&#options/telemetry_gpu_clock_option	&#lua_menu/off|&#lua_menu/on					
+registry_oct	3E5C50F57575F59F	toggleScoreboardGpad	359319A9	Dropdown	&#menu/scoreboard_gpad_setting	&#game/hold|&#game/toggle					
+registry_oct	3E80ADA5B131AF33	VoiceChatEnabled	51FE525C	ToggleButton	&#lua_menu/use_voice_communications	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3E89CB0E3724237D	swimDiveFromNonSprintKBM	677CE9E2	Dropdown	&#options/swim_dive_behavior	&#options/swim_dive_behavior_sprint|&#options/swim_dive_behavior_plunge					
+registry_oct	3EB463F2E4D978F4	mouseWheelDelay	4AB2B98A	SliderBarWithEditBox	&#options/mouse_wheel_delay		1		500	0	10
+registry_oct	3EE39AA30B66A274	autoCrouchKbm	E8580CE8	ToggleButton	&#hash_6bed1116e62919f1	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3F0D959C2758C67D	progressionsplashvis	19728767	ToggleButton	&#options/progression_splash_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3F0ED478E25CFD30	questVis_ob	34D64F17	ToggleButton	&#hash_6041e2dcaed8638e	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3F14739C275EAB65	progressionsplashvis_ob	11B668E5	ToggleButton	&#options/progression_splash_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3F3A989C277FB981	progressionsplashvis_zm	36D279A1	ToggleButton	&#options/progression_splash_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3F3BBF78E283C76C	questVis	467EF301	ToggleButton	&#hash_6041e2dcaed8638e	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3F45B1B3E1B639EC	sound_hcomp_curve7	30C619F9	SliderBarWithEditBox	&#hash_9d02cc012240d22		1	-50	50	0	1
+registry_oct	3F5AF2EE293E6A87	CrosshairDotEnabled	1FD451DB	ToggleButton	&#options/crosshair_dot	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	3F6496805789BFDB	minimapStyleBR	F9E81DF9	Dropdown	&#options/minimap_style_br	&#options/minimap_circle|&#options/minimap_square					
+registry_oct	3FA566ED72912C2C	adsGamepadSensitivityMultiplier	C822F9E4	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier		0.05	0.1	4		0.5
+registry_oct	4005411AE48097A5	pickupfeedvis_ob	F825B90F	ToggleButton	&#hash_33b05d53fd1cf30a	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	402A661AE49FF2C1	pickupfeedvis_zm	D9415EBF	ToggleButton	&#hash_33b05d53fd1cf30a	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	40CBC45F437D3FCE	colorCustomizationEnemyIndex	5B82A72D	ColorSelection	&#lua_menu/enemy						
+registry_oct	412AFAB2BC0C74A2	freecam_br_exit_closest_behavior_enabled	8CB76275	Dropdown	&#codcaster/free_camera_exit_behavior	&#codcaster/free_camera_exit_behavior_last_spectated_player|&#codcaster/free_camera_exit_behavior_nearest_player					
+registry_oct	42076BCD8A4DD559	autoGroundMantleGamepad	585F99A5	Dropdown	&#hash_4155ef738dbac792	&#lua_menu/disabled|&#hash_6c8ababa23605707|&#hash_f85fa22a11b8124					
+registry_oct	42521ED9E7AA97F4			ToggleButton	&#options/bullet_impacts	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	428E1EAC4B8A46B6	codcaster_scoreheader	F6A97421	ToggleButton	&#codcaster/score_header	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	42D1DE3BC8FF2CCD	VehicleADSLeanOutGamepad	9D5B6514	Dropdown	&#options/vehicle_ads_leanout	&#options/meleezoom|&#options/ads					
+registry_oct	42F31FE7E0F82036	minimapStyle	CCEFA249	Dropdown	&#hash_4999f16b1669c792	&#options/minimap_circle|&#options/minimap_square					
+registry_oct	432F29014CF0D8EF	sprintRestoreKBM	1A90769B	ToggleButton	&#hash_22cd61c33bc036b0	&#lua_menu/disabled|&#lua_menu/enabled	50		1000	0	50
+registry_oct	4371E67DCEE6D392	customZoomSensitivityEnabledGyro	8879CAB6	ToggleButton	&#hash_2aff016da1a75905	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4374EF2872CB7985	MountReturnEnabledKBM	05EA0C7F	ToggleButton	&#hash_ac28144449f66e4	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	437DDFCDA6EA1C61	toggleEquipmentWheelEnabled	6F397B7B	Dropdown	&#options/equipment_wheel_name	&#game/hold|&#game/toggle					
+registry_oct	43BDA9977CF15218	sound_hcomp_curve13	19DFEC44	SliderBarWithEditBox	&#hash_77e287dd71e0ab2b		1	-50	50	0	1
+registry_oct	43C01C90127F8C0C	controllerVibrationIntensity	70BAAD02	SliderBarWithEditBox	&#platform/gamepad_vibration_intensity		5		100	0	1
+registry_oct	43D59E8CC4597073	perksVis	6C844FDC	ToggleButton	&#hash_75a3d161adba96e0	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	44206EDF1F37EB66	ads2xZoomGamepadSensitivityMultiplier	BBB0F415	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_2x		0.05	0.1	4		0.5
+registry_oct	4423F0960BCF5464	sound_hcomp_curve11	1BDFEF6A	SliderBarWithEditBox	&#hash_5be641366b76341f		1	-50	50	0	1
+registry_oct	4430F22BE32FEC73	toggleBackpackCursor	C99D6CB9	ToggleButton	&#options/backpack_cursor	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	44F243C824AC587F	autoAim	68F63ADB	ToggleButton	&#menu/ads_auto_aim	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	457F24874921DC37	autoMantleAirborneGamepad	45DCBC72	Dropdown	&#options/automatic_airborne_mantle	&#lua_menu/disabled|&#options/partial|&#lua_menu/enabled					
+registry_oct	45B3080245E7A8C1	KBMUseReloadProfile	BC39C7E4	Dropdown	&#options/gamepad_reload_behaviors	&#options/gamepad_reload_behaviors_tap_reload|&#options/gamepad_reload_behaviors_tap_use|&#options/gamepad_reload_behaviors_contextual_tap|&#options/gamepad_reload_behaviors_contextual_reload					
+registry_oct	45BAEB0940C02BE5	orbitalcam_mouse_smooth_factor	61B1BFE2	SliderBarWithEditBox	&#codcaster/orbital_camera_rotation_smoothing		0.05	1	10		0.05
+registry_oct	45F47FE4345F90B6	scorestreakVis	078C10F3	ToggleButton	&#options/scorestreak	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	46B1FA017ACC4DB7	notificationAlertGameMessages	51086B6A	ToggleButton	&#hash_3184b21fb3375a8a	&#lua_menu/off|&#lua_menu/on					
+registry_oct	46C2BC9821CAA530	displayNetworkAlertIcon	87205484	ToggleButton	&#options/ingame_network_alert_icons_title	&#menu/off|&#menu/on					
+registry_oct	46C91341BDE343A2	horizontalCompassEnabled	12916EC0	ToggleButton	&#options/compass	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4703FC484EDBF3B7	slideDiveSharedInputKBM	414E4285	Dropdown	&#options/slide_dive_shared_input	&#lua_menu/independent|&#options/shared					
+registry_oct	470D397FC5A11C50	autoSprintBackwardKBM	D1E7C6D9	ToggleButton	&#hash_24f3b87d723c145d	&#lua_menu/disabled|&#lua_menu/enabled	50		1000	0	50
+registry_oct	47A249071EBE0F1D	ztronEnablePersistentRoundIndicator	49291C49	ToggleButton	&#hash_67d99759373bd108	&#menu/disable|&#menu/enable					
+registry_oct	480C76C3F21B03F6	splashes_update_killstreak_warnings_setting_wz	EEC8D140	Dropdown	&#hash_6236d8cebdf2d04e	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	485ADEE9DEC2E8BB	medalnotificationVis	CD434263	ToggleButton	&#options/medal_notification_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	485C16EC23070556	colorBlindFilterUIIntensity	A1D167DC	SliderBarWithEditBox	&#options/color_customization_filter_intensity_ui		10		100	0	1
+registry_oct	485F73C908564B83	SoundMonoAmount	C28AD52F	SliderBarWithEditBox	&#options/mono_amount		10		100	0	1
+registry_oct	4916304CDBA12004	ActiveRollAssistKBM	4762653D	Dropdown	&#hash_2734aafd718ea16f	&#lua_menu/disabled|&#options/partial|&#options/always					
+registry_oct	491FD9A7DEAEA735	ads4xZoomMouseSensitivityMultiplier	364E769F	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_4x			0.1	4		0.1
+registry_oct	4936079B868F245A	codcaster_team_identity	CDFBEDC2	Dropdown	&#codcaster/team_identity	&#codcaster/swap_teams_default|&#codcaster/team_identity_custom					
+registry_oct	4A9B0589ED34873C	ViewMouseVertSensitivity	25FE9363	SliderBarWithEditBox	&#options/mouse_vert_sensitivity_caps		0.05	0.01	4		0.5
+registry_oct	4A9EC958D5AF1275	splashes_callout_gulag_setting_wz	FC6B16B3	Dropdown	&#options/splashes_callout_category_gulag	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	4AA97DEE81D82D88	zmDamageNumbersVisible	95F16879	ToggleButton	&#hash_638c68cd99b23c60	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4AF6E9A81EE89DD5	invertedFlashEnabled	81F3FC8F	ToggleButton	&#options/inverted_flash	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4AFB610074B6BBDA	displayTelemetryInputLatency	966E401E	ToggleButton	&#hash_7cc7b70deac31b02	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4AFBA81DED3903FD	BumperPingEnabled	EE754A3B	ToggleButton	&#platform/bumper_ping	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4B1FE149984EE94C	invertPitchVehicleGroundKBM	E1D169D4	Dropdown	&#options/invert_vertical_look_ground	&#options/standard|&#options/inverted					
+registry_oct	4B3B75374670DD94	ZtronEnableRumble	254D8874	ToggleButton	&#hash_279cb96c02c2703	&#menu/disable|&#menu/enable					
+registry_oct	4BB74D44231B97CC	toggleScoreboardKBM	1F9AA861	Dropdown	&#menu/scoreboard_setting	&#game/hold|&#game/toggle					
+registry_oct	4BCC1C02BB6EE505	gpadMinDeadzoneLeft	93D9F49C	SliderBarWithEditBox	&#platform_ui/left_stick_min_deadzone		1		75	0	10
+registry_oct	4C62ADD32BC45A55	telemetryScale	974CFD02	Dropdown	&#options/telemetry_scale	&#options/default|&#lua_menu/textsize_bigger					
+registry_oct	4CA094D8E501BA94	doubleTapPingDelayKBM	95012260	Dropdown	&#options/double_tap_ping_delay	&#options/short|&#options/moderate|&#options/longest					
+registry_oct	4CB4DD6CA68B07CE	motionControlDotGrid	5C1A2EB3	Dropdown	&#options/motion_reduction_dot_grid	&#lua_menu/off|&#options/standard|&#options/sparse|&#options/dense					
+registry_oct	4CD154C95C39F404	directionalCompassType	AAE113FD	Dropdown	&#hash_654b2fb8ea5ceb04	&#hash_4a3efccdbf3db9d|&#hash_5c0bdfb37243695a|&#lua_menu/disabled					
+registry_oct	4D5FF8C0E3CAF159	medalnotificationVis	CD434263	ToggleButton	&#options/medal_notification_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4D6716C0E3D14301	medalnotificationVis_ob	5F106759	ToggleButton	&#options/medal_notification_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4D80BBAA3B554829	ActiveRollAutoMountaineerGpad	FD7AF77E	Dropdown	&#options/active_roll_auto_mountaineer	&#lua_menu/disabled|&#options/partial|&#options/always					
+registry_oct	4DA6F3C0E406EB7D	medalnotificationVis_zm	6BF02825	ToggleButton	&#options/medal_notification_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4DC9CABC1F913CE0	splashes_invert_feed_order_setting	4935CCFC	ToggleButton	&#options/splashes_invert_feed_order	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4E0A30E66DFD56CA	ads6xZoomGamepadSensitivityMultiplier	F61B8D29	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_6x		0.05	0.1	4		0.5
+registry_oct	4E0C6F9879EC9EFD	displayTelemetryLatency	2DCB0B52	ToggleButton	&#options/telemetry_server_latency	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4E342E77B6124C4F	adsMouseSensitivityMultiplier	16513360	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier			0.1	4		0.1
+registry_oct	4E406091E02AFC7F	gore	1F94477A	ToggleButton	&#options/dismemberment	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4E5C3E97010A5D32	adsHighZoomMouseSensitivityMultiplier	C670E3DB	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_highzoom			0.1	4		0.1
+registry_oct	4EA857C305ED8857	soundImmerseEnable	295536C1	ToggleButton	&#hash_1813f1aa9137f0fc	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	4EB8C3D5BD680AEC	FTUETipsEnabled	0695546C	Dropdown	&#options/ftuetips	&#lua_menu/disabled|&#lua_menu/enabled|&#lua_menu/reset					
+registry_oct	4EEA2D0627E29D5C	gpadUseReloadProfile	8E0D45EC	Dropdown	&#options/gamepad_reload_behaviors	&#options/gamepad_reload_behaviors_tap_reload|&#options/gamepad_reload_behaviors_tap_use|&#options/gamepad_reload_behaviors_contextual_tap|&#options/gamepad_reload_behaviors_contextual_reload					
+registry_oct	4EEA6F316DCAC831	lookKeybindsSensitivityVertical	F46638B0	SliderBarWithEditBox	&#options/look_keybinds_sensitivity_vertical		0.1	0.1	4		
+registry_oct	4FC8810D16A1BA5A	pingDurationOption	1E6FF538	SliderBarWithEditBox	&#hash_196cfa848e471a9	&#lua_menu/disabled|	1	1	20	0	1
+registry_oct	500BD7E042972E2F	ads6xZoomMouseSensitivityMultiplier	6BF168E1	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_6x			0.1	4		0.1
+registry_oct	502B018F9165CC09	autoDoorBashKbm	1C74F13C	ToggleButton	&#options/sprinting_door_bash	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5040684EB5D80AB2	subtitlesFontSize	505AA796	Dropdown	&#options/subtitles_size	&#menu/default|&#options/textsize_bigger|&#options/textsize_biggest					
+registry_oct	507CA8BD0BDBEA62	SoundMono	B4C23C3B	ToggleButton	&#options/mono_audio	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	508CDE7FADDDFFA4	adsHighZoomGyroSensitivityMultiplier	E4AC1CBF	SliderBarWithEditBox	&#hash_7acef7760de00b3e		0.05	0.1	4		0.5
+registry_oct	50ABC38F57C5783A	hearVictimEnabled	050B532E	ToggleButton	&#options/hear_victim	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	50C9115D1124CCEA	akimboBehaviorGpad	2B95AEFC	Dropdown	&#options/akimbo_behavior	&#lua_menu/independent|&#lua_menu/paired					
+registry_oct	50D0B5EAA5B8117C	ztronEnablePickupDialogue	C09F1DD3	ToggleButton	&#hash_1d56a1754adcb833	&#menu/disable|&#menu/enable					
+registry_oct	50D2F1EF05486152	swimDiveFromNonSprintGamepad	5ED27625	Dropdown	&#options/swim_dive_behavior	&#options/swim_dive_behavior_sprint|&#options/swim_dive_behavior_plunge					
+registry_oct	50FF63F8E4FFFFD0	landVehicleStickSensitivityMultiplier	665138AC	SliderBarWithEditBox	&#options/groundveh_sensitivity_multiplier		0.05	0.1	4		0.5
+registry_oct	5101765C198C2BFD	vehicleInitialFreeLookGamepad	94BD2C93	Dropdown	&#options/vehicle_initial_camera_setting	&#options/behind_vehicle|&#options/free_look					
+registry_oct	5126FE2EBDF33253	holdBreathMouseSensitivityMultiplier	5B9C7907	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_hold_breath		0.05	0.1			0.5
+registry_oct	5129EA97E1EA1DB5	toggleTacticalADSConfig	D32022A0	Dropdown	&#options/tactical_ads_activation	&#lua_menu/disabled|&#options/ads_plus_sprint|&#options/ads_plus_melee|&#options/ads_plus_dpad_down|&#options/double_tap_ads					
+registry_oct	516964E9F3B605F3	ActiveRollCameraGpad	C6AC825D	Dropdown	&#hash_45389039dc78cad7	&#hash_7b922367c11a65d0|&#hash_7f33fc0d6ee25c09					
+registry_oct	51A2F9E6663EFA8D	zmHealthbarVisible	96645C63	Dropdown	&#hash_4b5ce2b7db32c365	&#options/none|&#options/all|&#hash_51b92ee7eee8787e|&#hash_1b4b700ab4bc622c					
+registry_oct	51B01EFE235CE9BB	colorCustomizationSquad4Index	DA345CE1	ColorSelection	&#options/color_customization_squad_member_4						
+registry_oct	51D63D0E5212AEF4	codcaster_playercard	25097CF9	ToggleButton	&#codcaster/player_card	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	52017266A79C3C9F	disableWinKey	5F099DAA	Dropdown	&#options/system_key_minimize	&#options/operating_system|&#options/windowskey_game					
+registry_oct	522D5F5A5BC49300	ads8xZoomGamepadSensitivityMultiplier	13B71507	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_8x		0.05	0.1	4		0.5
+registry_oct	52BE94DC264853BC	gpadMaxDeadzoneRight	F4C4D5B7	SliderBarWithEditBox	&#platform_ui/right_stick_max_deadzone		1	5	100	0	10
+registry_oct	5357BEA0421F0566	locationSelectorCursorGamepadSpeedMultiplier	D950645C	SliderBarWithEditBox	&#options/tablet_sensitivity_multiplier			0.1	4		0.05
+registry_oct	5374A05CF572D65C	mantleAssistTacSprintOnlyKBM	1426BFA3	ToggleButton	&#hash_34c96f313ee834f1	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	540D61636E0E8F4D	aimResponseCurveType	8F3AF2B0	Dropdown	&#options/aim_response_curve_type	&#options/standard|&#options/linear|&#options/dynamic					
+registry_oct	546C3E39AEE53C48	splashes_callout_special_pickups_setting_wz	BD75F75C	Dropdown	&#hash_d6b0a7cee051e80	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	547AC6C915BB52F5	themeFrameVisibility	A0301BA7	ToggleButton	&#hash_7268fbd8d5368ae0	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5535FC05914EA3A1	ztronEnableTextBubble	0D476338	ToggleButton	&#hash_2f6a9d8c874266f1	&#menu/disable|&#menu/enable					
+registry_oct	555F8BE61E6F1641	SoundVoiceChatDeviceType	811F7EDA	Dropdown	&#options/voice_chat_output_device	&#options/headset|&#options/speakers					
+registry_oct	55C2094E53C10805	colorCustomizationYouIndex	B3A3DF84	ColorSelection	&#lua_menu/you						
+registry_oct	55D8817CA27DB369	ZtronEnableDifficultyHints	3BF586EE	ToggleButton	&#hash_701167ad4a9a98ad	&#menu/disable|&#menu/enable					
+registry_oct	55E5946CC4118AEE	ActiveRollAutoMountaineerKBM	1D452990	Dropdown	&#options/active_roll_auto_mountaineer	&#lua_menu/disabled|&#options/partial|&#options/always					
+registry_oct	568C98B9F87D3493	toggleHoldBreathEnabledKBM	7827C8FD	Dropdown	&#options/focus_behavior	&#game/hold|&#game/toggle|&#lua_menu_mobile/auto					
+registry_oct	56A9613944C1C9E5	dedicatedMeleeSlotBehaviorKbm	60F29094	Dropdown	&#hash_647f75d3c769f1ec						
+registry_oct	5742AFFD9B35D18D	camMovementMotionSickness	09853B86	Dropdown	&#options/cam_movement_motion_sickness	&#options/default_100|&#options/less_75|&#options/least_50					
+registry_oct	5755C012C62FFCB5	motionControlVisualAnchorsOpacity	C1FF4C53	SliderBarWithEditBox	&#hash_3caf930cefeec9d		1		100	0	1
+registry_oct	575F34881F09F8A7	progressionsplashvis	19728767	ToggleButton	&#options/progression_splash_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	57DD0928BE1E4CC1	highVisibilityModeEnemies	177C84BE	ToggleButton	&#options/high_contrast_mode_enemies	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	57FABDD1243CCCC1	autoDoorBashGpad	43018FFA	ToggleButton	&#options/sprinting_door_bash	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	580FCB2BE772C0F1	minimapRadarBackingEnabled	66E470C6	ToggleButton	&#options/radar	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	585BD5F60F073E45	sound_hcomp_curve4	2DC61540	SliderBarWithEditBox	&#hash_6e3f571be167cad		1	-50	50	0	1
+registry_oct	586C833F35125EF2	displayRealID	6B29AF58	ToggleButton	&#options/display_real_id	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5891AF6118FDE8D5	codcaster_xray_objectives	9C5E456F	ToggleButton	&#codcaster/xray_objectives	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	58B48D6385F9343A	autoDoorPeekGpad	9B151877	ToggleButton	&#hash_13a5bbabfcf62767	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	591B6514758E48E1	colorCustomizationSquad2Index	553B1BE3	ColorSelection	&#options/color_customization_squad_member_2						
+registry_oct	5920A295E1D19E7C	textchatBgOpacity	C91C49C8	SliderBarWithEditBox	&#options/textchat_backing_opacity		10		100	0	1
+registry_oct	599EF9BD4688D3BC	adsStickSwap	802B84C4	Dropdown	&#platform/ads_stick_swap	&#lua_menu/disabled|&#lua_menu/instant|&#lua_menu/afterzoom					
+registry_oct	59A76E15C166F2B9	freecam_br_speed_slow_factor	0222A38D	SliderBarWithEditBox	&#codcaster/free_camera_slow_factor		0.05	0.05	0.95		0.05
+registry_oct	59C45EA5D8B1C60E	notificationAlertChannelRequests	25A8F7F1	ToggleButton	&#hash_3bd43401a751defd	&#lua_menu/off|&#lua_menu/on					
+registry_oct	59D266F2AB020FA2	doubleTapPingDelayGpad	13A2530E	Dropdown	&#options/double_tap_ping_delay	&#lua_menu/disabled|&#options/short|&#options/moderate|&#options/longest					
+registry_oct	59F7200532FE2AED	WallJumpBehaviorGpad	3AF8DDED	Dropdown	&#hash_5a358d0700d18ea3	&#options/press|&#options/hold|&#lua_menu/disabled					
+registry_oct	5A1D9379B0410E6A	displayTelemetryBattery	89DE577D	Dropdown	&#options/telemetry_battery	&#options/always_on|&#hash_5ade5bdcf5417873|&#hash_7cd53f3f15b22372					
+registry_oct	5A245AEE98CFD313	displayTelemetryLatency	2DCB0B52	ToggleButton	&#options/telemetry_server_latency	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5A6ABE0C5D42970A	mountButtonConfigKBM	D7061878	Dropdown	&#options/mount_config	&#lua_menu/disabled|&#options/double_tap_ads|&#options/ads_plus_melee|&#options/ads|&#options/auto_mount_toggle|&#options/auto_mount_hold|&#options/ads_plus_interact					
+registry_oct	5A73A6442AB8B096	toggleScoreboardMap	9E00A56B	Dropdown	&#options/scoreboard_map	&#game/hold|&#game/toggle					
+registry_oct	5A83CF3B96C5D4FB	groundMantleBehavior	FF2CE2EF	ToggleButton	&#options/ground_mantle_behavior	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5AD111E2286CF237	httpStreamLimitMBytes	F15B7F8E	SliderBarWithEditBox	&#options/texture_downloadlimit		4	1	64	1	1
+registry_oct	5AD77AAC8A2F598C			ToggleButton	&#options/proximity_chat	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5AEBC4EC443841FA	sprintAfterSlideGpad	6B8A3BF8	ToggleButton	&#options/slide_cancel_sprint	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5AF8B7E6EE95608C	autoSprintSideGpad	94C80FC7	ToggleButton	&#hash_5a62526c17e9959f	&#lua_menu/disabled|&#lua_menu/enabled	50		1000	0	50
+registry_oct	5B0B6ABBDEA299F3	motionBlurEnabled	99B96EBF	Dropdown	&#platform_ui/motion_blur	&#lua_menu/disabled|&#lua_menu/cutscene|&#lua_menu/enabled					
+registry_oct	5B31FA06BDF6911D	holdWalk	CC478319	Dropdown	&#options/walk_behavior	&#game/toggle|&#game/hold					
+registry_oct	5B61B069FE6D64A2	ViewMouseHorzSensitivity	9D0BCB3D	SliderBarWithEditBox	&#options/mouse_horz_sensitivity		0.05	0.01	99		0.5
+registry_oct	5B912705A1D0D051	mouseMonitorDistanceCoef	B94D4F84	SliderBarWithEditBox	&#options/mouse_monitor_distance_coef				5		0.05
+registry_oct	5B945CB2198B6AE8	splashes_update_gulag_setting_wz	2AF2833E	Dropdown	&#hash_3e23c463a378a760	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	5BD984DB3C28A83E			Dropdown	&#options/screen_space_shadows	&#lua_menu/disabled|&#options/quality_low|&#options/quality_high					
+registry_oct	5C027304356BC247	codcaster_xray_loadout	A16F17BD	ToggleButton	&#codcaster/xray_loadout_elements	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	5C203BB6F3E8256E	subtitlesZM	2901B373	ToggleButton	&#lua_menu_t10/zm	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5C2198711A8A95F4	GyroFlickStickTurnSmoothingThreshold	3027EE09	SliderBarWithEditBox	&#platform/gyro_flick_stick_smoothing_threshold		0.05		10		0.05
+registry_oct	5C26A5FEF2E9CF43	displayTelemetryGpuTime	983ECF37	ToggleButton	&#options/telemetry_gpu_time_option	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5C3B36B6F3FEE4A7	subtitlesBR	363DF212	ToggleButton	&#lua_menu/leaderboard_warzone	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5C451CB6F4070CFE	subtitlesOB	2021F8F3	ToggleButton	&#hash_41feb40ca5265c13	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5C4C36B6F40D57DA	subtitlesMP	3E26A55B	ToggleButton	&#lua_menu/subtitles_mp	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5C66B22F79E1F1D9	UseADSFovScaling	079542FE	Dropdown	&#platform_ui/ads_fov	&#lua_menu/independent|&#lua_menu/affected					
+registry_oct	5C766AAED84D1B9D	vehicleCameraAutoRecenterGamepad	11AA03C6	Dropdown	&#options/vehicle_camera_auto_center	&#lua_menu/disabled|&#hash_7da6b4dab2bde0dc|&#lua_menu/camera_recenter_short_delay|&#lua_menu/camera_recenter_long_delay					
+registry_oct	5C79BFA97DBE7C5B	mouseFilter	C7F0ADC6	SliderBarWithEditBox	&#options/mouse_filtering		1		10	0	2
+registry_oct	5CE9B642A6D2B79B	motionControlDotGridThickness	3E3997CB	SliderBarWithEditBox	&#hash_6ad57046eeb38983		1	1	8	0	1
+registry_oct	5D3726C228703152	ActiveRollVignetting	E7067785	ToggleButton	&#hash_22ffdce09d61a5ad	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	5D591458ABDBEAFB	TacticalADSResetBehaviorKBM	52D965B9	Dropdown	&#options/tactical_ads_behavior	&#options/toggle|&#options/on_respawn|&#options/release_ads	0.1	0.1	4		0.1
+registry_oct	5E023C281A850FC4	viewHorzSensitivity	3FBBBA5C	SliderBarWithEditBox	&#platform/look_horz_sensitivity		0.05	0.1	4		0.5
+registry_oct	5E6F31AAD8FBBCE4	motionControlBorderColor	73201359	Dropdown	&#options/motion_reduction_border_color	&#lua_menu/color_black|&#hash_5fc4a4c93718194c|&#hash_7c3d208b0696f214					
+registry_oct	5E8A4D2D1747221D	freecam_default_fov	D4261084	SliderBarWithEditBox	&#codcaster/free_camera_field_of_view		1	60	120	0	1
+registry_oct	5EB3E5885479600B	CrosshairEnabled	7F6CDED8	Dropdown	&#hash_12c250a4ae70e308	&#lua_menu/disabled|&#lua_menu/enabled|&#lua_menu/static					
+registry_oct	5EFB333F67E2521A			GenericButton	&#options/color_customization						
+registry_oct	5FCBDEBF64B8B13E	freecam_speed_toggle	F6C5413B	Dropdown	&#codcaster/free_camera_input_type	&#game/hold|&#game/toggle					
+registry_oct	6009F0D7C7812032	gobblegumVis	ADF6BA57	ToggleButton	&#options/gobblegums	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	603AF7802834B88F	camMovementThirdPersonMotionSickness	86BD8FF8	Dropdown	&#options/cam_movement_third_person_motion_sickness	&#options/default_100|&#options/less_75|&#options/least_50					
+registry_oct	60F45641619C8298	airVehicleStickSensitivityMultiplier	02AE19FD	SliderBarWithEditBox	&#options/flyveh_mouse_sensitivity_multiplier		0.05	0.1	4		0.5
+registry_oct	611D1AB5ED909650	displayPlayerHealthbars	96DC2294	ToggleButton	&#options/display_player_healthbars	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	61981D09B8054F56	AutoHangShouldMantleGamepad	0B98CD7D	ToggleButton	&##options/auto_hang_mantle	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	61F826008CADDC13	ads2xZoomMouseSensitivityMultiplier	87746C1D	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_2x			0.1	4		0.1
+registry_oct	621B861A89A0FC48	colorCustomizationSquad5Index	7E248DD4	ColorSelection	&#options/color_customization_squad_member_5						
+registry_oct	623E02108BE328DD	splashes_callout_redeployment_setting_wz	B41025AD	Dropdown	&#options/splashes_callout_category_redeployment	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	6272AEB01EDC83C5	aerialcam_vertical_smooth_modifier	8554DCBC	SliderBarWithEditBox	&#codcaster/aerial_camera_vertical_movement_smoothing		0.05	1	10		0.05
+registry_oct	6295B3FC39E0CFAB	ActiveRollAssistGpad	10CF77F5	Dropdown	&#hash_2734aafd718ea16f	&#lua_menu/disabled|&#options/partial|&#options/always					
+registry_oct	62D18C650486558D	invertPitchThirdPersonKBM	FE538A91	Dropdown	&#options/invert_vertical_look_third_person	&#options/standard|&#options/inverted					
+registry_oct	62FCB0600E31233A	viewVertSensitivity	FD578836	SliderBarWithEditBox	&#platform/look_vert_sensitivity		0.05	0.1	4		0.5
+registry_oct	630EADABF00A3A6F	GyroSensitivityHorizontal	886A7671	SliderBarWithEditBox	&#platform/gyro_sensitivity_horizontal		0.05		40		0.5
+registry_oct	63109FEBB6E366F3	sound_hcomp_curve3	34C62045	SliderBarWithEditBox	&#hash_5be641366b76341f		1	-50	50	0	1
+registry_oct	633E38142A2357D5	HideWeaponUI	5414AEE7	ToggleButton	&#options/hide_weapon_ui	&#options/show|&#options/hide					
+registry_oct	638601F92D1DEE39	proneType	71ABE9AD	Dropdown	&#options/prone	&#game/toggle|&#game/hold|&#menu/go_to					
+registry_oct	63AC706A787BF681	aimResponseCurveAdjustAccelValue	86F953E6	SliderBarWithEditBox	&#options/aim_response_curve_slope_scale	&#options/standard|&#options/linear|&#options/dynamic					0.1
+registry_oct	63ADB49FDAF64D5B	freecam_clipping_enabled	67FF65AB	ToggleButton	&#codcaster/free_camera_clipping_enabled	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	63C17ED9AA0311BA	mouseAdsUseMonitorDistance	CD3CE852	Dropdown	&#options/ads_mouse_sensitivity	&#menu/legacy|&#menu/relative					
+registry_oct	63EF207E0F0DE1DC	sound_hcomp_curve2	33C61EB2	SliderBarWithEditBox	&#hash_e60130a618d0a52		1	-50	50	0	1
+registry_oct	6407DA26DB7FFBCB	displayTelemetryPacketLoss	1B7B6D37	ToggleButton	&#options/telemetry_packet_loss	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	641068EC860EE8A3	cornerSliceEnabled	5B3F4E9F	ToggleButton	&#hash_670fd35b9ee2eaf5	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	641B444F0E8273D5	freecam_vertical_speed	B234EA85	SliderBarWithEditBox	&#codcaster/free_camera_vertical_speed		0.5	10	100	1	0.5
+registry_oct	6447F9DEB6DB7B02	vehicleFovScale	1ECE0A6C	Dropdown	&#options/vehicle_fov_scale	&#lua_menu/narrow|&#lua_menu/default|&#lua_menu/wide					
+registry_oct	64A82806361AEDC6	grenadeHold	746AFDC0	Dropdown	&#options/equipment_behavior	&#game/hold|&#game/toggle					
+registry_oct	64ED373BA40F48CA	vehicleInitialFreeLookKBM	5CEBA7DC	Dropdown	&#options/vehicle_initial_camera_setting	&#options/behind_vehicle|&#options/free_look					
+registry_oct	64F29FB51AB97FEE	parachuteAutoDeployBehaviorGpadPremium	D3297631	Dropdown	&#options/parachute_automatic_behavior	&#lua_menu/disabled|&#options/free_fall|&#options/always					
+registry_oct	64F5881E9741AC33	thirdPersonAds	DF77480F	Dropdown	&#options/third_person_ads	&#options/first_person|&#options/third_person					
+registry_oct	6536E7F2F7EA6F28	parachuteAutoDeployBehaviorGpad	849DEB18	Dropdown	&#options/parachute_automatic_behavior	&#lua_menu/disabled|&#options/free_fall|&#options/always					
+registry_oct	656F732710BE86C1			Dropdown	&#options/streaming_quality	&#options/quality_low|&#options/default					
+registry_oct	657E73B355AB955C			Dropdown	&#options/terrain_quality	&#menu/very_low|&#menu/low|&#menu/medium|&#menu/high|&#menu/very_high					
+registry_oct	65FBB9909BA8AD4D	GyroFlickStickThreshold	537C0362	SliderBarWithEditBox	&#platform/gyro_flick_stick_threshold			0.1	0.95		0.2
+registry_oct	66036D915C94F8A4	equipmentPanelOpacityPercent	F4BB84E5	SliderBarWithEditBox	&#options/equipment_panel_opacity	&#lua_menu/disabled|&#lua_menu/enabled	10		100	0	1
+registry_oct	6613F886A828138E	GyroInputSteadyingInitialScale	B3E42582	SliderBarWithEditBox	&#hash_721ad1b8679261d5						0.2
+registry_oct	6671957D631A879B	meatShieldInputTypeGpad	12CD9E97	Dropdown	&#hash_65a1df851c3622ce	&#hash_6a515e2e4c9ccf5f|&#hash_2155b2e09389cdd|&#hash_64874b2974882944|&#hash_480adec0bbabaf1e|&#hash_52aae1e72fbec51c					
+registry_oct	66786AF120D15857	tacticalSprintKBM	FE942404	Dropdown	&#options/tac_sprint_behavior	&#options/double_tap|&#options/single_tap_sprint|&#options/single_tap_run					
+registry_oct	66AE1BFAA4B45115	aerialcam_rotation_smooth_modifier	EF81447C	SliderBarWithEditBox	&#codcaster/aerial_camera_rotation_speed		0.05	10	30		0.05
+registry_oct	66B1EC9CE1A618A3	invertPitchVehicleGroundGamepad	CCC00C1B	Dropdown	&#options/invert_vertical_look_ground	&#options/standard|&#options/inverted					
+registry_oct	66B56BAAC4730CB0	gpadRightTrigDeadzone	211C4E99	SliderBarWithEditBox	&#platform_ui/controller_right_trigger_deadzone		1		75	0	10
+registry_oct	66C44A0237C28968	emoteWheelPositionKbm	18FF3277	Dropdown	&#hash_7a799a483dca6253	&#lua_menu/default|&#options/centered					
+registry_oct	66C620EFF8F2281E	autoSprintSideKBM	4A5F29AF	ToggleButton	&#hash_5a62526c17e9959f	&#lua_menu/disabled|&#lua_menu/enabled	50		1000	0	50
+registry_oct	67169B1F364E40B0	obitFeedOpacityPercent_zm	009C1615	ToggleButton	&#options/obit_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	67358E1F3668DB28	obitFeedOpacityPercent	ACA74AB3	ToggleButton	&#options/obit_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	673C881F366EEFA4	obitFeedOpacityPercent_ob	F36CA369	ToggleButton	&#options/obit_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	67460312E7228DD3	textChatTimeDisplayed	09D23908	Dropdown	&#options/text_message_time_displayed	&#options/short|&#options/medium|&#options/long|&#options/very_long					
+registry_oct	6763BF8598117C2F			Dropdown	&#options/ssr	&#lua_menu/disabled|&#options/quality_normal|&#options/quality_high					
+registry_oct	67ED52942F9C6594	obDamageNumbersVisible	59327FF5	ToggleButton	&#options/ob_damage_numbers_visible	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6820C09CFB5003D1	notificationFeedOpacityPercent	6ADF5FDC	ToggleButton	&#options/notification_feed_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6876A859D5368092	freecam_vertical_smooth_modifier	EE383DBC	SliderBarWithEditBox	&#hash_f92d05f77ff597b		0.05	1	10		0.05
+registry_oct	68A05FEF6D83EE7D	colorCustomizationSquad6Index	5B9E4B87	ColorSelection	&#options/color_customization_squad_member_6						
+registry_oct	68DAD854F574CD64	TacticalADSResetBehaviorGpad	AD3D5351	Dropdown	&#options/tactical_ads_behavior	&#options/toggle|&#options/on_respawn|&#options/release_ads	0.1	0.1	4		0.1
+registry_oct	690F57A17B2F8C5F	displayTelemetryFPS	9ED6157F	ToggleButton	&#options/telemetry_fps_counter	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	696488F764F0A9D4	squadVis_ob	405E89F3	ToggleButton	&#options/squad_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	69AB5BF7652C6000	squadVis_zm	493E4473	ToggleButton	&#options/squad_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	69C7BEDE744D44F5	ztronEnableScalePlayerHUD	50B65B9D	Dropdown	&#hash_16a146ff03eee4b0	&#menu/compact|&#menu/standard					
+registry_oct	69CE3DD79DBA7FBC	holdManualFireGamepad	3DECD60D	Dropdown	&#options/manual_fire_behavior	&#game/press|&#game/hold					
+registry_oct	69E50BD6BB458FA7	adsHighZoomGamepadSensitivityMultiplier	283DF09F	SliderBarWithEditBox	&#options/ads_sensitivity_multiplier_highzoom		0.05	0.1	4		0.5
+registry_oct	69EB5C21988725BD	UseAnonymizationSelf	11FA6C9A	ToggleButton	&#hash_6c6adf30cdf2b64d	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	69FEA59F36F89269	gpadUseReloadProfileBR	A3B3E068	Dropdown	&#options/gamepad_reload_behaviors	&#options/gamepad_reload_behaviors_tap_reload|&#options/gamepad_reload_behaviors_tap_use|&#options/gamepad_reload_behaviors_contextual_tap|&#options/gamepad_reload_behaviors_contextual_reload					
+registry_oct	6A1533E064942C7D	LedgeHangMantleBehaviorGpad	1967B75D	Dropdown	&#options/ledge_hang_mantle_behavior	&#options/ledge_hang_mantle_behavior_mantle_only|&#options/ledge_hang_mantle_behavior_movement					
+registry_oct	6A8C4EE268A4FBB5	sprintAssistMaxDeflectionDelayGamepad	E0692A09	SliderBarWithEditBox	&#hash_68cdc24550d4ede3		50		1000	0	200
+registry_oct	6A9A0096353EEEC9	minimapIconScalePercent	BE4C5DBE	SliderBarWithEditBox	&#options/minimap_icon_scale		1	75	125	0	1
+registry_oct	6AE51BA95A398EA7	AutoMantleCancelsReloadKBM	79FAE1F7	ToggleButton	&#hash_63cc018054672082	&#menu/off|&#menu/on					
+registry_oct	6B1B0085F9949F4C	WallJumpAssistGamepad	E02D92C1	Dropdown	&#hash_533e99f7b94054ec	&#lua_menu/disabled|&#hash_781bbc8d193afdbd|&#hash_68aefdc9a06b3f71|&#lua_menu/enabled					
+registry_oct	6B3E25CD67C563B8	adsSensitivityMultiplierTimingKBM	2762B3C3	Dropdown	&#options/ads_sensitivity_multiplier_timing	&#lua_menu/instant|&#lua_menu/gradual|&#lua_menu/afterzoom					
+registry_oct	6B6405300693F284	aerialcam_vertical_speed	D72CD185	SliderBarWithEditBox	&#codcaster/aerial_camera_vertical_movement_speed		1	10	100	0	1
+registry_oct	6B751354EB2F5062	gpadSticksConfig	DC6C20E0	Dropdown	&#platform/thumbstick_layout						
+registry_oct	6B8EDB8B47EBD49B	joystickInventoryNavEnabled	8C794723	Dropdown	&#options/joystick_inventory_navigation	&#platform/dpad|&#platform/stick					
+registry_oct	6BD5467192EF25E6	minimapOpacityPercent	7C623EDE	ToggleButton	&#options/minimap_opacity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6BE0A639C7419EC0	GyroInvertHorizontal	F08B00C2	ToggleButton	&#platform/gyro_invert_horizontal	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6BFD75D236E1E690	MicrophoneVolume	49053A83	SliderBarWithEditBox	&#options/microphone_volume		10		100	0	1
+registry_oct	6C525E44B6B751D7	MountPullAwayDelayTypeKBM	043A605E	Dropdown	&#options/weapon_mounting_movement_exit	&#lua_menu/disabled|&#lua_menu/instant|&#hash_1d0e869550359f75					
+registry_oct	6C636FD605B7547D	loadoutInfoVis	2A784487	ToggleButton	&#options/loadout_info	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6CAAC8BA700709FA	motionControlBorderOpacity	2A61A1FF	SliderBarWithEditBox	&#hash_3aacd35d14e78ab2		1		100	0	1
+registry_oct	6CB4E733103E2AAD	UseAnonymizationSelfLocal	1AFB5471	ToggleButton	&#hash_7ec323ea643bef1d	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6CEC42B27C7985A1	sound_hcomp_curve15	17DFE91E	SliderBarWithEditBox	&#hash_9d02cc012240d22		1	-50	50	0	1
+registry_oct	6CF17EE32A49E24A	ActiveRollBehaviorGpad	11F4AE08	Dropdown	&#hash_4f68b96df529583b	&#options/tap_to_slide|&#hash_5bcde1183bf84d53|&#options/double_tap					
+registry_oct	6CFE67AD546A90BC	autoDoorPeekKbm	0F5BE31F	ToggleButton	&#hash_13a5bbabfcf62767	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6DA481393AC355CD			Dropdown	&#options/particle_quality	&#options/quality_very_low|&#options/quality_low|&#options/quality_normal|&#options/quality_high					
+registry_oct	6DC4997B9F974C1A			Dropdown	&#options/shader_quality	&#lua_menu/low|&#lua_menu/medium|&#lua_menu/high					
+registry_oct	6DCC0FBA80661EA3	autoCrouchTacSprintOnlyKbm	02403F26	ToggleButton	&#hash_30fe967c603423e2	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6DD1F0F1EB4D8CCD	healthWidgetVisibility	CAA049C3	ToggleButton	&#options/health_widget_visibility	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6E5539CDBF272408	inGameTextChatEnabled	42FA6D86	ToggleButton	&#options/ingame_textchat	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6EE0E644E76EC97D	roundsVis	05012EFE	ToggleButton	&#options/rounds_vis	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6F07AE79A90171A2	mantleAssistBackwardsKBM	E024395B	ToggleButton	&#hash_5ba8e2bbbcc64d5b	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	6F55DD06BFB917C2	splashes_update_redeployment_setting_wz	D3935AB6	Dropdown	&#hash_21d6e76108ce30ca	&#hash_29f51a03912067d2|&#hash_4b06f47ecea8d2eb|&#lua_menu/disabled					
+registry_oct	6FEAB04E6EF16472	WingsuitAutoDeployGpad	E1322D65	Dropdown	&#hash_27d5fd1136ab9ba4	&#options/manual|&#options/automatic					
+registry_oct	6FFEB5CB16D0BD13	meatShieldInputTypeKbm	E8B99BBF	Dropdown	&#hash_65a1df851c3622ce	&#hash_6a515e2e4c9ccf5f|&#hash_2155b2e09389cdd|&#hash_64874b2974882944|&#hash_480adec0bbabaf1e|&#hash_4db1c6c1eb5ffed1|&#hash_52aae1e72fbec51c					
+registry_oct	7055823BF5E6572D	vehicleHudPromptsVisibility	0DADAC9F	Dropdown	&#options/vehicle_hud_prompts	&#options/fade_after_seconds|&#options/never_disappear					
+registry_oct	709922D119D22831	GyroUsesAdsStickSensitivity	4C517513	ToggleButton	&#platform/gyro_uses_ads_stick_sensitivity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	710CFA1349AE30FC	ActiveRollCameraKBM	3A6382B5	Dropdown	&#hash_45389039dc78cad7	&#hash_7b922367c11a65d0|&#hash_7f33fc0d6ee25c09					
+registry_oct	71BB60DFBF549213	quitScreenOnDamageEnabled	0742CE0F	ToggleButton	&#options/quit_screen_on_damage	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	72085EA1126D9E25	mantleAssistBackwardsGamepad	29918B4C	ToggleButton	&#hash_5ba8e2bbbcc64d5b	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	720BAF90B8DBEB87	hudScale_mp	977A719C	SliderBarWithEditBox	&#hash_1214a9f7080dd890		0.1	-0.3	0.3		
+registry_oct	720DA33EDB271572			Dropdown	&#options/water_quality	&#lua_menu/disabled|&#options/water_caustics|&#options/wave_wetness|&#options/all					
+registry_oct	726925CAD160A0AF	crouchType	22AD4813	Dropdown	&#options/crouch	&#game/toggle|&#game/hold|&#menu/go_to					
+registry_oct	726DDBE4EEE147C9	sound_hcomp_curve6	2FC61866	SliderBarWithEditBox	&#hash_71dff92a7298d349		1	-50	50	0	1
+registry_oct	7299CA6B053A700D	selectBrStaminaBar	2311D7B7	Dropdown	&#options/stamina_bar_br	&#lua_menu/disabled|&#hash_44ab81af3a697172|&#hash_49b29a66e273aa8					
+registry_oct	736396CCDC5EC51E	splashes_callout_contracts_setting_wz	676200AE	Dropdown	&#options/splashes_callout_category_contracts	&#hash_4b06f47ecea8d2eb|&#hash_29f51a03912067d2|&#lua_menu/disabled					
+registry_oct	7392B90FCBAE5DE0	showAttachmentsDuringInspect	42D9D341	ToggleButton	&#hash_5a77832c08de610c	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	73B6C85533C949FC	GyroFovSensitivityScaling	24D4FCBD	ToggleButton	&#options/gyro_fov_sensitivity_scaling	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	73D0171FF7D5A2D7	motionControlVisualAnchorsColor	B22E6875	ColorSelection	&#hash_7f719093220d256b						
+registry_oct	73D5B60133282B20	colorCustomizationScreenFilterTargets	08D59723	Dropdown	&#options/color_customization_filter_targets	&#options/world|&#options/interface_cc|&#options/both					
+registry_oct	73E53CA9CCB94918	themeHueShift_mp	5BAF5388	ColorSelection	&#hud_editor/color						
+registry_oct	73EAA1731B3F6D3F	VoiceChatVolume	9E704491	SliderBarWithEditBox	&#options/voice_chat_volume		10		100	0	1
+registry_oct	73EC56A9CCBF93F4	themeHueShift_ob	55B3C744	ColorSelection	&#hud_editor/color						
+registry_oct	73EDBA8555DC967D			Dropdown	&#hash_7481f7801bc845ce	&#lua_menu/off|&#lua_menu/low|&#lua_menu/high					
+registry_oct	74073EA9CCD632E4	themeHueShift_wz	5D793CB4	ColorSelection	&#hud_editor/color						
+registry_oct	740AE0973F97203E	showPlatformFirstPartyName	4E472D1E	ToggleButton	&#options/steam_show_platform_first_party_name	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	743429A9CCFCFD20	themeHueShift_zm	68980EB0	ColorSelection	&#hud_editor/color						
+registry_oct	74B257689B7D6A99	ztronEnableFTUE	3E6158D9	ToggleButton	&#hash_1f52a8d4f82b472c	&#menu/disable|&#menu/enable					
+registry_oct	74C3D0AF33D21ECA	targetAssist	21CD51FF	ToggleButton	&#menu/target_assist	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	756D26179E032620	gpadButtonsConfig	3C6BFC3A	Dropdown	&#platform/button_layout						
+registry_oct	75DD975A9167407B	highVisibilityModeOutlineOnly	80DF662E	Dropdown	&#options/high_contrast_type	&#options/high_contrast_outline_both|&#options/high_contrast_outline_only					
+registry_oct	7675607C1ECE5B40	colorBlindFilterWorldIntensity	D5DFC564	SliderBarWithEditBox	&#options/color_customization_filter_intensity_world		10		100	0	1
+registry_oct	7681C0CC1629A54E	aerialcam_pucks_enabled	A78AB851	ToggleButton	&#codcaster/pucks	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	77419DABFA97124C			Dropdown	&#options/volumetric_quality	&#menu/low|&#menu/medium|&#menu/high					
+registry_oct	7767BA8A24D5509D	freecam_speed_fast_factor	AABE3BFD	SliderBarWithEditBox	&#codcaster/free_camera_high_factor		0.1	1.1	2.5		0.1
+registry_oct	77B23B07994105AC	togglePingToStreakCycleUp	FE9C1329	Dropdown	&#hash_3a374726f2613f27	&#hash_344e7fa515df8642|&#hash_344e7ea515df848f					
+registry_oct	77B54FACC02EA673	notificationAlertFriendRequests	C56979B2	ToggleButton	&#hash_77f44cbc3349cadc	&#lua_menu/off|&#lua_menu/on					
+registry_oct	77CF8C7DA4B893A3	customZoomSensitivityEnabledGpad	9C222497	ToggleButton	&#options/custom_zoom_sensitivity	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	77E2ACF0D91EED81			GenericButtonWithValue	&#platform/edit_button_layout						
+registry_oct	7817394A49B48502	autoWeaponSwitchGamepad	E09B89D9	ToggleButton	&#options/automatic_weapon_switch	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	781C337773EAA1B3	mantleAssistCheckAngleKBM	75C4214A	Dropdown	&#hash_4ab678ffb338bd3e	&#lua_menu/tight|&#lua_menu/medium|&#lua_menu/loose					
+registry_oct	784B30EE85068B10	sound_hcomp_curve8	39C62824	SliderBarWithEditBox	&#hash_5350ade8908853ed		1	-50	50	0	1
+registry_oct	792517085E02ECEF	parachuteAutoDeployBehaviorKBM	67DCB58A	Dropdown	&#options/parachute_automatic_behavior	&#lua_menu/disabled|&#options/free_fall|&#options/always					
+registry_oct	79601472AA373809			Dropdown	&#options/weather_grid_volumes_quality	&#lua_menu/disabled|&#options/quality_low|&#options/quality_normal|&#options/quality_high|&#options/quality_ultra					
+registry_oct	79E1E5C48876C612	toggleRadialWidgetKBM	3587AB22	Dropdown	&#options/radial_wheel_behavior	&#game/hold|&#game/toggle					
+registry_oct	7A3A08FEC9B4D621	codcaster_jerseynumbers	7BD92934	Dropdown	&#codcaster/player_numbers_type	&#codcaster/player_numbers_type_default|&#codcaster/player_numbers_type_jersey					
+registry_oct	7A3F6D243BA42405	gpadLeftTrigDeadzone	23521CC0	SliderBarWithEditBox	&#platform_ui/controller_left_trigger_deadzone		1		75	0	10
+registry_oct	7A576497A5895B6A	hitMarkersVisualsEnabledSP	D4B1F92C	ToggleButton	&#options/hit_markers_visuals	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	7A8DA6DB81EA268B	Ads6xZoomGyroSensitivityMultiplier	4804A37D	SliderBarWithEditBox	&#hash_416423f76a9efc1f		0.05	0.1	4		0.5
+registry_oct	7AAD7BA89BB82EEC	akimboBehaviorKBM	5171670E	Dropdown	&#options/akimbo_behavior	&#lua_menu/independent|&#lua_menu/paired					
+registry_oct	7AD3585F8C29DBB5	sndHitmarkerPreset	D37301D0	Dropdown	&#options/cer_hit_marker_presets	&#menu/none|&#hash_7a4081333870b9aa|&#options/classic					
+registry_oct	7AE11FA225CFDA8A	adsSensitivityMultiplierTimingGyro	D307EB3A	Dropdown	&#hash_7cd43f33d5425cb	&#lua_menu/instant|&#lua_menu/gradual|&#lua_menu/afterzoom					
+registry_oct	7B00C5997B43D6F8	combatRadialVis	7E183B4C	ToggleButton	&#hash_63e1817fdcbfe995	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	7B66F7159C044DB9	colorCustomizationScreenFilterPalette	3AAE4A16	Dropdown	&#options/color_customization_filter_mode	&#options/none|&#options/filter_1|&#options/filter_2|&#options/filter_3					
+registry_oct	7B68A760832B73FF	mapAssistOption	21AA3BA7	Dropdown	&#options/map_assist_option	&#hash_54d79508c6f7a003|&#hash_49d399ea67c7f26b|&#hash_5af80927590c1e99|&#hash_16daa503ec03a019|&#hash_248a60500d6b0cf					
+registry_oct	7B8EAB10C1D2C1B0	preferedMFAAuthentication	70EA1590	Dropdown	&#	&#options/none|&#hash_3b22b6572a12bb5|&#hash_7701016028ff4f4b					
+registry_oct	7BCCAAAE61D2F5B9	GyroGravityVectorEnabled	4B265050	Dropdown	&#hash_7a352273b77baa4e	&#platform_ui/gamepad|&#lua_menu/gravity					
+registry_oct	7BE339B3B5E32274	toggleGameStats	A44E078A	Dropdown	&#options/game_stats	&#game/toggle|&#game/hold					
+registry_oct	7C681EF55CC089B1	vehicleControlOptionIndexKillstreaksGamepad	6967B7E9	Dropdown	&#hash_199705e363f7d00c	&#options/viewbased_control|&#options/gasbrake_control					
+registry_oct	7CE33E7468EC862A	codcaster_starting_camera	4E1A20F0	Dropdown	&#codcaster/starting_camera	&#codcaster/default_camera|&#codcaster/freecam|&#codcaster/aerial_cam|&#codcaster/3rdpersoncam					
+registry_oct	7D286FF628F4576E	compassVis_ob	EE0B1E8D	ToggleButton	&#options/compass	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	7D2F69F628FA6BEA	compassVis	0BCC90DF	ToggleButton	&#options/compass	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	7D6F4EF6293021FE	compassVis_zm	C326B159	ToggleButton	&#options/compass	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	7D84368DA6687D47	crosshairSpreadEnabled	12F80C95	ToggleButton	&#options/crosshair_spread	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_oct	7D8A2D4F2C83A7B2	freecam_horizontal_speed	72EB9C13	SliderBarWithEditBox	&#codcaster/free_camera_speed		1	10	100	0	1
+registry_oct	7DE87F37C386E635	mouseAccel	36F6C1F4	SliderBarWithEditBox	&#options/mouseacceleration		0.05		10		0.5
+registry_oct	7E33F54E7203C927	textChatEnabled	31739CC1	Dropdown	&#options/textchatenabled	&#lua_menu/enabled|&#hash_22dc59c1d75174c6|&#lua_menu/disabled					
+registry_oct	7E6271CC65C7EEDB	colorCustomizationYouIndex	B3A3DF84	ParentlessExpander	&#options/color_customization_squad_expander						
+registry_oct	7F6078A0B6A033E0	vehicleCameraAutoRecenterKeyboard	9BFCDDEA	Dropdown	&#options/vehicle_camera_auto_center	&#lua_menu/disabled|&#hash_7da6b4dab2bde0dc|&#lua_menu/camera_recenter_short_delay|&#lua_menu/camera_recenter_long_delay					
+registry_oct	7F757FA9313766D1	TacticalAdsGamepadSensitivityMultiplier	B8AF9E7F	SliderBarWithEditBox	&#options/tactical_ads_sensitivity_multiplier		0.1	0.1	4		
+registry_oct	7F84D0B96FD1DD67	codcaster_sponsors	A63E7781	ToggleButton	&#codcaster/sponsors	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	7F954F357BEBDB80	codcaster_fieldupgrades_notification	E3472373	ToggleButton	&#codcaster/field_upgrade	&#lua_menu_mp/hide|&#lua_menu_mp/show					
+registry_oct	7FA30E2275D4BBB2	sound_hcomp_curve12	1ADFEDD7	SliderBarWithEditBox	&#hash_6e3f571be167cad		1	-50	50	0	1
+registry_nov	2A04A31F05A76011	directionalCompassTypeBR	0CE8BC2D	Dropdown	&#hash_5ed110209bbc3689	||					
+registry_nov	4AD5BFED6324D283	hudVisibility	7FD0F016	ToggleButton	&#hash_23a4ab35eb04657b	|					
+registry_nov	5B3B65F2B4936303	codcaster_looknclick_enabled	72C92415	ToggleButton	&#codcaster/bindings_look_n_click	|					
+registry_nov	5C0132B6F3CD6594	subtitlesSP	3A179485	ToggleButton	&#lua_menu/subtitles_sp	|					
+registry_nov	686E09BFBF001AFD	vehicleControlOptionIndexKillstreaks	4566325E	Dropdown	&#hash_199705e363f7d00c	|					
+registry_nov	74574056FBFCD499	vehicleControlOptionIndex	A114EC8F	Dropdown	&#options/vehicle_driver_control_component	|					
+registry_beta	056745A3B761E865	SoundWarTracksVolume	446B0B1C	SliderBarWithEditBox	&#options/war_track_volume	&#lua_menu/disabled|&#lua_menu/enabled	2		100	0	2
+registry_beta	0BE5A7972CD322A1	dangerPingBehaviorGpad	CD2C37EA	Dropdown	&#menu/danger_ping_double_tap	&#options/single_tap|&#lua_menu/double_tap					
+registry_beta	1082B9F46ACE893C	warTrackPassengerEnable	336E893B	ToggleButton	&#options/war_track_passenger	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_beta	5A6E1F1552C9C844	backpackDragAndDrop	7068A5A7	ToggleButton	&#options/backpack_drag_and_drop	&#lua_menu/disabled|&#lua_menu/enabled					
+registry_beta	714DB2A3DE9C839B	toggleUseInteractEnableKBM	F8CC6E93	Dropdown	&#hash_5591ab4b1920f16c	&#game/hold|&#game/toggle					
+registry_beta	7E31415419A7EEF3	toggleUseInteractEnableGpad	623576FB	Dropdown	&#hash_5591ab4b1920f16c	&#game/hold|&#game/toggle					
+registry_betaGfx	23E49D24903816BC	SustainabilityMode	7633E873	Dropdown	&#options/eco_mode	&#menu/off|&#lua_menu/eco_mode_efficiency|&#lua_menu/eco_mode_low					
+registry_betaGfx	3E80C42CE06F2CE0	twitchIdentityEnabled	834CAB81	ToggleButton	&#hash_1c303d2b8530ddcb	&#lua_menu/disabled|&#lua_menu/enabled					

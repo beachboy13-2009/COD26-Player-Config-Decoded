@@ -1,0 +1,45 @@
+group	key	kind	A	B	label
+View and input	E48A0995@1	f32	32953	50711	ViewHorzCustomSensitivity
+View and input	9850A44B@1	f32	32953	50711	ViewVertCustomSensitivity
+View and input	C68F23E3@0	bool	57752	20945	ThirdPersonADSCorrectionLockOnGpad
+View and input	A3C1877A@0	f32	55232	7764	WeaponFOVScale
+View and input	49979C29@1	f32	55725	19055	WalkMoveScale
+View and input	123E1F55@1	i32	2139	58861	PingWheelDelayGpad
+View and input	68573C1D@1	i32	33351	58861	PingWheelDelayKBM
+Touch	08795F01@0	f32	14695	9383	ViewTouchHorzSensitivity
+Touch	521F5D27@0	f32	14695	46990	ViewTouchVertSensitivity
+Touch	BBCDCF4C@0	f32	25547	41052	AdsTouchSensitivityMultiplier
+Touch	403318CB@0	f32	25547	41052	AdsLowZoomTouchSensitivityMultiplier
+Touch	DBE38AF7@0	f32	25547	21371	AdsHighZoomTouchSensitivityMultiplier
+Touch	4EC7915B@0	f32	2795	21371	HoldBreathTouchSensitivityMultiplier
+Camera and aerial	4D934C4D@0	f32	14695	62110	Camera_smooth_factor
+Camera and aerial	68C5EF59@0	f32	14695	65063	Aerialcam_animation_min_duration
+Camera and aerial	7CB39C17@0	f32	14695	65063	Aerialcam_animation_max_duration
+Camera and aerial	EAE62352@0	f32	14695	7764	Aerialcam_yaw
+Camera and aerial	FC537D8A@0	f32	14695	47578	Aerialcam_horizontal_smooth_modifier
+Camera and aerial	8554DCBC@0	f32	14695	47578	Aerialcam_vertical_smooth_modifier
+Camera and aerial	EF81447C@0	f32	14695	21371	Aerialcam_rotation_smooth_modifier
+Camera and aerial	8EAF5B13@0	f32	14695	34145	Aerialcam_horizontal_speed
+Camera and aerial	D72CD185@0	f32	14695	19455	Aerialcam_vertical_speed
+Freecam	084E1D42@0	f32	14695	13783	Freecam_gamepad_sensitivity
+Freecam	7807F632@0	f32	14695	13783	Freecam_mouse_sensitivity
+Freecam	106B7D09@0	f32	14695	34240	Freecam_gamepad_smooth_factor
+Freecam	3EE8D0D9@0	f32	14695	34240	Freecam_mouse_smooth_factor
+Freecam	D4261084@0	f32	14695	5108	Freecam_default_fov
+Freecam	1FD0468A@0	f32	14695	40397	Freecam_horizontal_smooth_modifier
+Freecam	EE383DBC@0	f32	14695	40397	Freecam_vertical_smooth_modifier
+Freecam	72EB9C13@0	f32	14695	37288	Freecam_horizontal_speed
+Freecam	B234EA85@0	f32	14695	9847	Freecam_vertical_speed
+Freecam	AABE3BFD@0	f32	14695	38787	Freecam_speed_fast_factor
+Freecam	8C4603CC@0	f32	14695	19455	Freecam_speed_slow_factor
+Freecam BR	BB399740@0	f32	14695	595	Freecam_br_horizontal_speed
+Freecam BR	17279162@0	f32	14695	21371	Freecam_br_vertical_speed
+Freecam BR	1A44AD98@0	f32	14695	43496	Freecam_br_speed_fast_factor
+Freecam BR	0222A38D@0	f32	14695	47620	Freecam_br_speed_slow_factor
+Orbital	C5899DFD@0	f32	14695	53301	Orbitalcam_gamepad_sensitivity
+Orbital	FEA83719@0	f32	14695	53301	Orbitalcam_mouse_sensitivity
+Orbital	8E0FDC5E@0	f32	14695	46350	Orbitalcam_gamepad_smooth_factor
+Orbital	61B1BFE2@0	f32	14695	34240	Orbitalcam_mouse_smooth_factor
+Orbital	1BC54D72@0	f32	14695	53301	Orbitalcam_player_movement_smooth_factor
+Orbital	A4108446@0	f32	14695	56539	Orbitalcam_fixed_base_distance
+Orbital	34A5A7BB@0	f32	14695	6692	Orbitalcam_fixed_vertical_offset

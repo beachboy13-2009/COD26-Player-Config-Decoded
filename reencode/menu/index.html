@@ -1,0 +1,84 @@
+<!doctype html>
+<html lang="en">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width,initial-scale=1">
+<title>COD26 · Settings</title>
+<link rel="icon" href="data:,">
+<link rel="stylesheet" href="menu.css">
+<script src="state.js" defer></script>
+<script src="display.js" defer></script>
+<script src="portable.js" defer></script>
+<script src="menu.js" defer></script>
+</head>
+<body>
+<header>
+  <div class="brand"><span class="mark" aria-hidden="true"></span>COD<span>26</span></div>
+  <div class="identity">Settings<span id="workspace">Offline workspace</span></div>
+  <div id="account" hidden><span id="accountLabel"></span><button id="switch" class="small" hidden>Switch account</button></div>
+  <label class="search"><svg viewBox="0 0 24 24"><circle cx="10" cy="10" r="6"/><path d="m15 15 6 6"/></svg>
+  <input id="search" type="search" aria-label="Search all settings" placeholder="Search settings" autocomplete="off"><kbd>/</kbd></label>
+  <button id="review">Review changes <b id="count">0</b></button>
+</header>
+<main>
+  <aside>
+    <div class="eyebrow">Navigation</div>
+    <nav id="tabs" aria-label="Settings pages"></nav>
+    <div id="scope" hidden></div>
+    <div class="utilities">
+      <div class="eyebrow">My settings</div>
+      <button id="backup"><svg viewBox="0 0 24 24"><path d="M4 13v6h16v-6M12 3v12m-5-5 5 5 5-5"/></svg>Back up</button>
+      <button id="share"><svg viewBox="0 0 24 24"><circle cx="6" cy="12" r="3"/><circle cx="18" cy="5" r="3"/><circle cx="18" cy="19" r="3"/><path d="m9 10 6-4m-6 8 6 4"/></svg>Share settings</button>
+      <button id="import"><svg viewBox="0 0 24 24"><path d="M4 15v5h16v-5M12 16V3M7 8l5-5 5 5"/></svg>Import</button>
+      <label class="devToggle"><input type="checkbox" id="dev">Developer details</label>
+      <label class="devToggle" title="Unlock controls the game may reject or reset"><input type="checkbox" id="experimental">Experimental edits</label>
+      <label class="devToggle extraToggle" title="Show additional settings within each category"><input type="checkbox" id="hiddenSettings">Hidden settings</label>
+    </div>
+  </aside>
+  <section class="middle">
+    <div class="title"><h1 id="title">Settings</h1>
+    <select hidden id="jumpSection" aria-label="Jump to section"></select>
+    <select hidden id="filter" aria-label="Filter access">
+      <option>All access</option><option>Editable</option><option>Copy only</option>
+      <option>Donor available</option><option>Read only</option><option>Unresolved</option>
+    </select></div>
+    <div id="subs" aria-label="Subpages"></div>
+    <div id="trialBar" hidden>
+      <div><strong id="trialTitle"></strong><span id="trialHelp"></span></div>
+      <button id="enableTrials">Enable edits</button>
+    </div>
+    <div id="list" tabindex="-1"></div>
+  </section>
+  <section id="inspect" aria-label="Setting details"></section>
+</main>
+<footer>
+  <div id="notice" role="status">Offline · Original ZIP stays unchanged</div>
+  <button id="reset" disabled>Discard changes</button>
+  <button class="primary" id="build" >Generate config <span>→</span></button>
+</footer>
+<dialog id="dialog" aria-labelledby="dialogTitle">
+  <div id="hero" hidden></div>
+  <div class="title"><h2 id="dialogTitle"></h2><button id="close" aria-label="Close">×</button></div>
+  <div id="message"></div><div id="changes"></div><div id="actions"></div>
+  <section id="layer" hidden role="dialog" aria-modal="true" aria-labelledby="layerTitle">
+    <div class="card" tabindex="-1">
+      <h3 id="layerTitle"></h3>
+      <div id="layerGauge" class="gauge"><progress max="100"></progress>
+        <div class="gaugeText"><span role="status"></span><span class="count"></span></div></div>
+      <div id="layerBody"></div>
+      <div id="layerActions" class="actions"></div>
+    </div>
+  </section>
+</dialog>
+<div id="boot" role="dialog" aria-modal="true" aria-labelledby="bootTitle">
+  <div class="card" tabindex="-1">
+    <div class="brand"><span class="mark" aria-hidden="true"></span>COD<span>26</span></div>
+    <h2 id="bootTitle">Retrieving current settings</h2>
+    <div id="bootGauge" class="gauge"><progress max="100"></progress>
+      <div class="gaugeText"><span role="status">Starting…</span><span class="count"></span></div></div>
+    <div id="bootBody"></div>
+    <div id="bootActions" class="actions"></div>
+  </div>
+</div>
+</body>
+</html>

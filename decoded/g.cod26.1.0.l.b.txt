@@ -1,9 +1,8 @@
-// COD26 read-only profile view. Each record retains its ID, suffix, descriptors and snapshot value.
-// A hash match checks the name only. Original capitalization is unknown.
+// COD26 profile layout. Values are omitted. Angle brackets indicate payload types.
+// Matching the ID supports a spelling. Gameplay effects require separate evidence.
 
 // 677427B4 [unresolved] word32
-677427B4@0;55910;7764 = 0 // 0 to 4294967295
+677427B4@0;55910;7764 = <word32>
 
 // 8106F3B8 [hash matched] f32
-TargetHorizontalFoVSp@0;24892;45350 = 90
-
+TargetHorizontalFoVSp@0;24892;45350 = <f32>

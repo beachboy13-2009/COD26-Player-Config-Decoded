@@ -1,0 +1,588 @@
+rid	tab	subtab	section	parent	label	evidence	links
+S001	Quick Settings		Keyboard & Mouse		Weapon Mount Exit	menu-id	g.cod26.1.0.b:1:043A605E@1:string:26709:20945|g.cod26.1.0.b:1:043A605E@2:string:43344:20945
+S002	Quick Settings		Keyboard & Mouse		Mouse Wheel Delay	menu-id	g.cod26.1.0.b:1:4AB2B98A@1:i32:7589:58861
+S003	Quick Settings		Keyboard & Mouse		Walk Speed	menu-id	g.cod26.1.0.b:1:49979C29@1:f32:55725:19055
+S004	Quick Settings		Controller		Horizontal Stick Sensitivity	menu-id	g.cod26.1.0.b:1:3FBBBA5C@1:f32:158:50711
+S005	Quick Settings		Controller		Vertical Stick Sensitivity	menu-id	g.cod26.1.0.b:1:FD578836@1:f32:158:50711
+S006	Quick Settings		Controller		Look Inversion (On Foot)	menu-id	g.cod26.1.0.b:1:F3BCD960@1:bool:17649:48403
+S007	Quick Settings		Controller		Left Trigger	menu-id	g.cod26.1.0.b:1:23521CC0@1:f32:34488:39714
+S008	Quick Settings		Controller		ADS Sens. Multiplier (High Zoom)	menu-id	g.cod26.1.0.b:1:283DF09F@1:f32:24622:21371
+S009	Quick Settings		Controller		Target Aim Assist	menu-id	g.cod26.1.0.b:1:21CD51FF@1:bool:17649:20945
+S010	Quick Settings		Controller		Right Trigger	menu-id	g.cod26.1.0.b:1:211C4E99@1:f32:34488:39714
+S011	Quick Settings		Controller		ADS Aim Assist	menu-id	g.cod26.1.0.b:1:68F63ADB@1:bool:17649:20945
+S012	Quick Settings		Controller		Motion Sensor ADS Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:CDBA907A@1:f32:24622:21371
+S013	Quick Settings		Graphics		Field of View (FOV)	name	g.cod26.1.0.l.txt:0:Fov@1:f32:65095:45350|g.cod26.pm.1.0.l.txt:0:Fov@0:f32:24892:9411
+S014	Quick Settings		Audio		Master Game Volume	name	g.cod26.1.0.l.txt:0:Volume@0:f32:54363:21371|s.1.0.cod26.txt:0:Volume@0:f32:14317:21371
+S015	Keyboard & Mouse	Mouse	Input Device		Aiming Input Device	name	g.cod26.1.0.l.txt:0:EnableGamepad@0:bool:57752:48403|g.cod26.1.0.l.txt:0:EnableGamepadHandheld@0:bool:57752:20945
+S016	Keyboard & Mouse	Mouse	Mouse		Mouse Sensitivity	name	g.cod26.1.0.l.txt:0:MouseHorizontalSensibility@0:f32:12088:6692
+S017	Keyboard & Mouse	Mouse	Mouse	Mouse Sensitivity	Vertical Sensitivity Multiplier	name	g.cod26.1.0.l.txt:0:MouseVerticalSensibility@1:f32:43387:21371
+S018	Keyboard & Mouse	Mouse	Mouse	Mouse Sensitivity	3rd Person Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:E94D915E@1:f32:24622:21371
+S019	Keyboard & Mouse	Mouse	Mouse	Mouse Sensitivity	Ground Vehicles Sensitivity Multiplier	name	g.cod26.1.0.l.txt:0:MouseLandSensitivityMultiplier@1:f32:24622:45613
+S020	Keyboard & Mouse	Mouse	Mouse	Mouse Sensitivity	Air Vehicles Sensitivity Multiplier	name	g.cod26.1.0.l.txt:0:MouseAirSensitivityMultiplier@1:f32:24622:21371
+S021	Keyboard & Mouse	Mouse	Mouse	Mouse Sensitivity	Tablet Sensitivity Multiplier	name	g.cod26.1.0.l.txt:0:MouseInGameTabletSensitivity@1:f32:58456:21371
+S022	Keyboard & Mouse	Mouse	Mouse		ADS Sensitivity Multiplier	name	g.cod26.1.0.l.txt:0:ADSSensitivity@1:f32:24622:21371
+S023	Keyboard & Mouse	Mouse	Mouse	ADS Sensitivity Multiplier	ADS Sens. Multiplier (Focus)	name	g.cod26.1.0.l.txt:0:ADSHoldBreathSensitivity@1:f32:24622:21371
+S024	Keyboard & Mouse	Mouse	Mouse	ADS Sensitivity Multiplier	Tactical Stance Sensitivity Multiplier	name	g.cod26.1.0.l.txt:0:TacticalAdsMouseSensitivityMultiplier@1:f32:24622:21371
+S025	Keyboard & Mouse	Mouse	Mouse		Look Inversion (On Foot)	name	g.cod26.1.0.l.txt:0:MouseInvertPitch@0:bool:57752:48403
+S026	Keyboard & Mouse	Mouse	Mouse		Simplified Controls Preset	none	
+S027	Keyboard & Mouse	Mouse	Mouse		Low Motor Strain Preset	none	
+S028	Keyboard & Mouse	Mouse	Mouse		Mouse Advanced Settings	none	
+S029	Keyboard & Mouse	Keybinds	Keybinds		Binding Preview	none	
+S030	Keyboard & Mouse	Keybinds	Keybinds		Unbound Actions	none	
+S031	Keyboard & Mouse	Keybinds	Keybinds		Keybinds Preset	name	g.cod26.1.0.b:1:C207E27F@1:i32:24606:7764
+S032	Keyboard & Mouse	Keybinds	Keybinds		System Key Behavior	menu-id	g.cod26.1.0.b:1:5F099DAA@0:bool:57752:48403
+S033	Keyboard & Mouse	Movement	Intelligent Movement		Sprint Assist	menu-id	g.cod26.1.0.b:1:00DA37A6@1:string:29490:7764
+S034	Keyboard & Mouse	Movement	Intelligent Movement	Sprint Assist	Sprint Assist Delay	name	g.cod26.1.0.l.txt:0:Sprint Assist Delay KBM@1:i32:23176:7764
+S035	Keyboard & Mouse	Movement	Intelligent Movement	Sprint Assist	Sprint Assist Sideways	menu-id	g.cod26.1.0.b:1:4A5F29AF@1:bool:17649:20945
+S036	Keyboard & Mouse	Movement	Intelligent Movement	Sprint Assist	Sprint Assist Backward	menu-id	g.cod26.1.0.b:1:D1E7C6D9@1:bool:17649:20945
+S037	Keyboard & Mouse	Movement	Intelligent Movement		Mantle Assist	menu-id	g.cod26.1.0.b:1:EC24CAE7@1:string:40705:7764
+S038	Keyboard & Mouse	Movement	Intelligent Movement	Mantle Assist	Sideways	menu-id	g.cod26.1.0.b:1:9695223E@1:bool:17649:48403
+S039	Keyboard & Mouse	Movement	Intelligent Movement	Mantle Assist	Backwards	menu-id	g.cod26.1.0.b:1:E024395B@1:bool:17649:48403
+S040	Keyboard & Mouse	Movement	Intelligent Movement	Mantle Assist	Tactical Sprint Only	menu-id	g.cod26.1.0.b:1:1426BFA3@1:bool:17649:48403
+S041	Keyboard & Mouse	Movement	Intelligent Movement	Mantle Assist	Mantle Assist Angle	menu-id	g.cod26.1.0.b:1:75C4214A@0:string:7350:7764
+S042	Keyboard & Mouse	Movement	Intelligent Movement		Crouch Assist	menu-id	g.cod26.1.0.b:1:E8580CE8@1:bool:17649:48403
+S043	Keyboard & Mouse	Movement	Intelligent Movement	Crouch Assist	Crouch Assist Tactical Sprint	menu-id	g.cod26.1.0.b:1:02403F26@1:bool:17649:48403
+S044	Keyboard & Mouse	Movement	Intelligent Movement		Corner Slice	menu-id	g.cod26.1.0.b:1:5B3F4E9F@1:bool:17649:20945
+S045	Keyboard & Mouse	Movement	Movement Behaviors		Crouch Behavior	menu-id	g.cod26.1.0.b:1:22AD4813@1:string:4429:11445
+S046	Keyboard & Mouse	Movement	Movement Behaviors		Prone Behavior	menu-id	g.cod26.1.0.b:1:71ABE9AD@1:string:4429:11445
+S047	Keyboard & Mouse	Movement	Movement Behaviors		Sprint/Tactical Sprint Behavior	menu-id	g.cod26.1.0.b:1:EAE1F5C1@1:bool:17649:48403
+S048	Keyboard & Mouse	Movement	Movement Behaviors		Automatic Airborne Mantle	menu-id	g.cod26.1.0.b:1:FBBE29E6@1:string:34999:43096|g.cod26.pm.1.0.b:1:FBBE29E6@0:string:44770:43096
+S049	Keyboard & Mouse	Movement	Movement Behaviors		Parachute Automatic Behavior	menu-id	g.cod26.1.0.b:1:67DCB58A@1:string:15319:11445
+S050	Keyboard & Mouse	Movement	Movement Behaviors		Sprint Restore	menu-id	g.cod26.1.0.b:1:1A90769B@1:bool:17649:20945|g.cod26.pm.1.0.b:1:1A90769B@0:bool:57752:48403
+S051	Keyboard & Mouse	Movement	Movement Behaviors		Slide Maintains Sprint	menu-id	g.cod26.1.0.b:1:A47456EA@0:bool:57752:20945|g.cod26.pm.1.0.b:1:A47456EA@0:bool:57752:48403
+S052	Keyboard & Mouse	Movement	Movement Behaviors		Mantle Cancels Reload	menu-id	g.cod26.1.0.b:1:79FAE1F7@0:bool:57752:20945
+S053	Keyboard & Mouse	Movement	Movement Behaviors		Walk Behavior	menu-id	g.cod26.1.0.b:1:CC478319@1:bool:17649:20945
+S054	Keyboard & Mouse	Movement	Movement Behaviors		Walk Speed	menu-id	g.cod26.1.0.b:1:49979C29@1:f32:55725:19055
+S055	Keyboard & Mouse	Movement	Movement Behaviors		Grounded Mantle	menu-id	g.cod26.1.0.b:1:FF2CE2EF@1:string:24537:11445
+S056	Keyboard & Mouse	Movement	Movement Behaviors		Slide/Dive Activation	menu-id	g.cod26.1.0.b:1:414E4285@1:bool:17649:48403
+S057	Keyboard & Mouse	Movement	Movement Behaviors		Slide/Dive Behavior	menu-id	g.cod26.1.0.b:1:6AC04EA7@1:bool:17649:48403
+S058	Keyboard & Mouse	Movement	Movement Behaviors		Tactical Sprint Activation	menu-id	g.cod26.1.0.b:1:FE942404@1:string:31582:11445|g.cod26.pm.1.0.b:1:FE942404@0:string:50564:43096
+S059	Keyboard & Mouse	Movement	Movement Behaviors		Plunging Underwater	menu-id	g.cod26.1.0.b:1:677CE9E2@1:bool:17649:20945
+S060	Keyboard & Mouse	Movement	Movement Behaviors		Sprinting Door Bash	menu-id	g.cod26.1.0.b:1:1C74F13C@1:bool:17649:20945
+S061	Keyboard & Mouse	Movement	Movement Behaviors		Auto Door Peek	menu-id	g.cod26.1.0.b:1:0F5BE31F@1:bool:17649:48403
+S062	Keyboard & Mouse	Movement	View		Change Camera Side Activation	menu-id	g.cod26.1.0.b:1:2B930083@1:bool:17649:20945
+S063	Keyboard & Mouse	Movement	View		Look Keys Sensitivity Horizontal	menu-id	g.cod26.1.0.b:1:FADFF106@1:f32:24622:21371
+S065	Keyboard & Mouse	Movement	View		Look Keys Sensitivity Vertical	menu-id	g.cod26.1.0.b:1:F46638B0@1:f32:24622:21371
+S066	Keyboard & Mouse	Movement	Vehicle Behaviors		Vehicle Control Mode	menu-id	g.cod26.1.0.b:1:47B472A5@1:bool:17649:20945
+S067	Keyboard & Mouse	Movement	Vehicle Behaviors		Scorestreak Vehicle Control Mode	menu-id	g.cod26.1.0.b:1:D1B655EE@0:bool:57752:48403
+S068	Keyboard & Mouse	Movement	Vehicle Behaviors		Free Look Activation	menu-id	g.cod26.1.0.b:1:10BD1EB6@1:string:16431:7764
+S069	Keyboard & Mouse	Movement	Vehicle Behaviors		Vehicle Camera Recenter	menu-id	g.cod26.1.0.b:1:9BFCDDEA@1:string:17298:58629|g.cod26.1.0.b:1:9BFCDDEA@2:string:49881:7764
+S070	Keyboard & Mouse	Movement	Vehicle Behaviors		Camera Initial Position	menu-id	g.cod26.1.0.b:1:5CEBA7DC@1:bool:17649:48403
+S071	Keyboard & Mouse	Movement	Vehicle Behaviors		Lean-Out Activation	menu-id	g.cod26.1.0.b:1:0E441313@1:bool:17649:48403
+S072	Keyboard & Mouse	Combat	Combat Behaviors		Aim Down Sight Behavior	menu-id	g.cod26.1.0.b:1:E041167F@1:bool:17649:48403
+S073	Keyboard & Mouse	Combat	Combat Behaviors		Tactical Stance Activation	menu-id	g.cod26.1.0.b:1:A7138DEC@1:string:5663:43096
+S074	Keyboard & Mouse	Combat	Combat Behaviors		Tactical Stance Behavior	menu-id	g.cod26.1.0.b:1:52D965B9@1:string:53916:7764
+S075	Keyboard & Mouse	Combat	Combat Behaviors		Interact Behavior	menu-id	g.cod26.1.0.b:1:F8CC6E93@0:bool:57752:48403
+S076	Keyboard & Mouse	Combat	Combat Behaviors		Dedicated Melee Weapon Activation	menu-id	g.cod26.1.0.b:1:60F29094@2:string:23085:9045|g.cod26.1.0.b:1:60F29094@3:string:11740:9045|g.cod26.1.0.b:1:60F29094@4:string:58278:9045|g.cod26.1.0.b:1:60F29094@5:string:51134:9045|g.cod26.pm.1.0.b:1:60F29094@0:string:23085:9045|g.cod26.pm.1.0.b:1:60F29094@1:string:11740:9045|g.cod26.pm.1.0.b:1:60F29094@2:string:48062:9045|g.cod26.pm.1.0.b:1:60F29094@3:string:35771:9045
+S077	Keyboard & Mouse	Combat	Combat Behaviors		Body Shield/Finishing Move Behavior	menu-id	g.cod26.1.0.b:1:E8B99BBF@0:string:29716:7764|g.cod26.1.0.b:1:E8B99BBF@1:string:9693:7764
+S078	Keyboard & Mouse	Combat	Combat Behaviors		Equipment Behavior	menu-id	g.cod26.1.0.b:1:63AD4E8C@1:i32:19082:11445
+S079	Keyboard & Mouse	Combat	Combat Behaviors		Weapon Mount Activation	menu-id	g.cod26.1.0.b:1:D7061878@1:string:63988:55471
+S080	Keyboard & Mouse	Combat	Combat Behaviors		Combat Advanced Settings	none	
+S081	Keyboard & Mouse	Combat	Overlay Behaviors		Mode Specific Overlays	none	
+S082	Keyboard & Mouse	Combat	Overlay Behaviors	Mode Specific Overlays	Inventory Behavior	candidate	g.cod26.1.0.b:1:B531D428@1:bool:17649:20945|g.cod26.1.0.b:1:F2056CD9@0:bool:57752:48403
+S083	Keyboard & Mouse	Combat	Overlay Behaviors	Mode Specific Overlays	Close Inventory on Sprint	menu-id	g.cod26.1.0.b:1:BA562D5D@1:bool:17649:20945
+S084	Keyboard & Mouse	Combat	Overlay Behaviors	Mode Specific Overlays	Scoreboard Behavior	menu-id	g.cod26.1.0.b:1:1F9AA861@1:bool:17649:48403
+S085	Keyboard & Mouse	Combat	Overlay Behaviors	Mode Specific Overlays	Map Behavior	menu-id	g.cod26.1.0.b:1:9E00A56B@1:bool:17649:20945
+S086	Keyboard & Mouse	Combat	Overlay Behaviors	Mode Specific Overlays	In-Game Statistics Behavior	menu-id	g.cod26.1.0.b:1:A44E078A@1:bool:17649:20945
+S087	Keyboard & Mouse	Combat	Overlay Behaviors		Danger Ping Behavior	menu-id	g.cod26.1.0.b:1:4DC2F760@0:string:52259:43096
+S088	Keyboard & Mouse	Combat	Overlay Behaviors		Overlay Advanced Settings	none	
+S089	Keyboard & Mouse	Combat	Overlay Behaviors / More		Inventory Mouse Cursor	menu-id	g.cod26.1.0.b:1:C99D6CB9@1:bool:17649:20945
+S090	Keyboard & Mouse	Combat	Overlay Behaviors / More		Scoreboard Mouse Cursor	menu-id	g.cod26.1.0.b:1:3382B229@1:bool:17649:48403
+S091	Keyboard & Mouse	Combat	Overlay Behaviors / More		Map Cursor	menu-id	g.cod26.1.0.b:1:656B6FA4@1:bool:17649:20945
+S092	Keyboard & Mouse	Combat	Overlay Behaviors / More		Double Tap Danger Ping Delay	menu-id	g.cod26.1.0.b:1:95012260@1:i32:40676:51152
+S093	Keyboard & Mouse	Combat	Overlay Behaviors / More		Ping Wheel Delay	menu-id	g.cod26.1.0.b:1:68573C1D@1:i32:33351:58861|g.cod26.1.0.b:1:68573C1D@2:string:18516:43096
+S094	Keyboard & Mouse	Combat	Overlay Behaviors / More		Wheels Behavior	menu-id	g.cod26.1.0.b:1:3587AB22@1:bool:17649:48403
+S095	Controller	Controller	Input Device		Aiming Input Device	name	g.cod26.1.0.l.txt:0:EnableGamepad@0:bool:57752:48403|g.cod26.1.0.l.txt:0:EnableGamepadHandheld@0:bool:57752:20945
+S096	Controller	Controller	Inputs		Button Layout Preset	registry	g.cod26.1.0.b:1:3C6BFC3A@1:string:37804:39783
+S097	Controller	Controller	Inputs		Stick Layout Preset	menu-id	g.cod26.1.0.b:1:DC6C20E0@1:string:10827:42334
+S098	Controller	Controller	Inputs		Horizontal Stick Sensitivity	menu-id	g.cod26.1.0.b:1:3FBBBA5C@1:f32:158:50711
+S099	Controller	Controller	Inputs		Vertical Stick Sensitivity	menu-id	g.cod26.1.0.b:1:FD578836@1:f32:158:50711
+S100	Controller	Controller	Inputs		Simplified Controls Preset	none	
+S101	Controller	Controller	Inputs		Low Motor Strain Preset	none	
+S102	Controller	Controller	Inputs		Bumper Ping	menu-id	g.cod26.1.0.b:1:EE754A3B@1:bool:17649:48403
+S103	Controller	Controller	Inputs		Swap LB/RB with LT/RT	none	
+S104	Controller	Controller	Controller		Controller Vibration	menu-id	g.cod26.1.0.b:1:B729A8B4@1:bool:17649:20945
+S105	Controller	Controller	Controller	Controller Vibration	Controller Vibration Intensity	menu-id	g.cod26.1.0.b:1:70BAAD02@1:f32:6996:21371
+S106	Controller	Controller	Controller		Deadzone Inputs	none	
+S107	Controller	Controller	Controller	Deadzone Inputs	Test Stick Deadzone	none	
+S108	Controller	Controller	Controller	Deadzone Inputs	Left Stick Min	menu-id	g.cod26.1.0.b:1:93D9F49C@1:f32:34488:7081
+S109	Controller	Controller	Controller	Deadzone Inputs	Left Stick Max	menu-id	g.cod26.1.0.b:1:F83593EA@1:f32:6996:22338
+S110	Controller	Controller	Controller	Deadzone Inputs	Right Stick Min	menu-id	g.cod26.1.0.b:1:83680AE9@1:f32:34488:7081
+S111	Controller	Controller	Controller	Deadzone Inputs	Right Stick Max	menu-id	g.cod26.1.0.b:1:F4C4D5B7@1:f32:6996:22338
+S112	Controller	Controller	Controller	Deadzone Inputs	Left Trigger	menu-id	g.cod26.1.0.b:1:23521CC0@1:f32:34488:39714
+S113	Controller	Controller	Controller	Deadzone Inputs	Right Trigger	menu-id	g.cod26.1.0.b:1:211C4E99@1:f32:34488:39714
+S114	Controller	Aiming	Aiming		Sensitivity Multiplier	none	
+S115	Controller	Aiming	Aiming	Sensitivity Multiplier	3rd Person Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:BE15CF6B@1:f32:24622:21371
+S116	Controller	Aiming	Aiming	Sensitivity Multiplier	Ground Vehicles Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:665138AC@1:f32:24622:21371
+S117	Controller	Aiming	Aiming	Sensitivity Multiplier	Air Vehicles Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:02AE19FD@1:f32:24622:21371
+S118	Controller	Aiming	Aiming	Sensitivity Multiplier	Tablet Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:D950645C@1:f32:24622:21371
+S119	Controller	Aiming	Aiming	Sensitivity Multiplier	ADS Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:C822F9E4@1:f32:24622:21371
+S120	Controller	Aiming	Aiming	Sensitivity Multiplier	Tactical Stance Sensitivity Multiplier	menu-id	g.cod26.1.0.b:1:B8AF9E7F@1:f32:24622:21371
+S121	Controller	Aiming	Aiming	Sensitivity Multiplier	ADS Sens. Multiplier (Focus)	menu-id	g.cod26.1.0.b:1:B83B71AB@1:f32:24622:21371
+S122	Controller	Aiming	Aiming		Look Inversion (On Foot)	menu-id	g.cod26.1.0.b:1:F3BCD960@1:bool:17649:48403
+S123	Controller	Aiming	Aiming		Aiming Advanced Settings	none	
+S124	Controller	Aiming	Aiming / More		Look Inversion	none	
+S125	Controller	Aiming	Aiming / More	Look Inversion	Look Inversion (3rd Person)	menu-id	g.cod26.1.0.b:1:030793BE@1:bool:17649:48403
+S126	Controller	Aiming	Aiming / More	Look Inversion	Look Inversion (Ground Vehicles)	menu-id	g.cod26.1.0.b:1:CCC00C1B@1:bool:17649:48403
+S127	Controller	Aiming	Aiming / More	Look Inversion	Look Inversion (Air Vehicles)	menu-id	g.cod26.1.0.b:1:05A24F81@1:bool:17649:48403
+S128	Controller	Aiming	Aiming / More		ADS Sensitivity Transition Timing	menu-id	g.cod26.1.0.b:1:B47BE3AB@1:string:63094:11445
+S129	Controller	Aiming	Aiming / More		3rd Person ADS Correction Type	name	g.cod26.1.0.b:1:01DD01AD@1:bool:17649:20945
+S130	Controller	Aiming	Aiming / More		Aim Response Curve Type	menu-id	g.cod26.1.0.b:1:8F3AF2B0@1:string:16020:11445
+S131	Controller	Aiming	Aiming / More	Aim Response Curve Type	Aim Response Curve Slope Scale	menu-id	g.cod26.1.0.b:1:86F953E6@1:f32:6996:21371
+S132	Controller	Aiming	Aiming / More		Custom Sensitivity Per Zoom	menu-id	g.cod26.1.0.b:1:9C222497@1:bool:17649:48403
+S133	Controller	Aiming	Aiming / More	Custom Sensitivity Per Zoom	ADS Sens. Multiplier (Low Zoom)	menu-id	g.cod26.1.0.b:1:9418903B@1:f32:24622:21371
+S134	Controller	Aiming	Aiming / More	Custom Sensitivity Per Zoom	ADS Sens. Multiplier (2x-3x Zoom)	menu-id	g.cod26.1.0.b:1:BBB0F415@1:f32:24622:21371
+S135	Controller	Aiming	Aiming / More	Custom Sensitivity Per Zoom	ADS Sens. Multiplier (4x-5x Zoom)	menu-id	g.cod26.1.0.b:1:ABBD1FB3@1:f32:24622:21371
+S136	Controller	Aiming	Aiming / More	Custom Sensitivity Per Zoom	ADS Sens. Multiplier (6x-7x Zoom)	menu-id	g.cod26.1.0.b:1:F61B8D29@1:f32:24622:21371
+S137	Controller	Aiming	Aiming / More	Custom Sensitivity Per Zoom	ADS Sens. Multiplier (8x-9x Zoom)	menu-id	g.cod26.1.0.b:1:13B71507@1:f32:24622:21371
+S138	Controller	Aiming	Aiming / More	Custom Sensitivity Per Zoom	ADS Sens. Multiplier (High Zoom)	menu-id	g.cod26.1.0.b:1:283DF09F@1:f32:24622:21371
+S139	Controller	Aiming	Aim Assist		Target Aim Assist	menu-id	g.cod26.1.0.b:1:21CD51FF@1:bool:17649:20945
+S140	Controller	Aiming	Aim Assist		ADS Aim Assist	menu-id	g.cod26.1.0.b:1:68F63ADB@1:bool:17649:20945
+S141	Controller	Aiming	Motion Sensor		Motion Sensor Behavior	menu-id	g.cod26.1.0.b:1:37E2A820@1:string:2720:7764
+S142	Controller	Aiming	Motion Sensor		Motion Sensor Advanced Settings	none	
+S143	Controller	Movement	Intelligent Movement		Sprint Assist	menu-id	g.cod26.1.0.b:1:79BB2C71@1:string:29490:7764
+S144	Controller	Movement	Intelligent Movement	Sprint Assist	Sprint Assist Delay	name	g.cod26.1.0.l.txt:0:Sprint Assist Delay Gamepad@1:i32:23176:7764
+S145	Controller	Movement	Intelligent Movement	Sprint Assist	Sprint Assist Sideways	menu-id	g.cod26.1.0.b:1:94C80FC7@1:bool:17649:20945
+S146	Controller	Movement	Intelligent Movement	Sprint Assist	Sprint Assist Backward	menu-id	g.cod26.1.0.b:1:A7B3B2F1@1:bool:17649:20945
+S147	Controller	Movement	Intelligent Movement		Mantle Assist	menu-id	g.cod26.1.0.b:1:585F99A5@1:string:40705:7764
+S148	Controller	Movement	Intelligent Movement	Mantle Assist	Sideways	menu-id	g.cod26.1.0.b:1:64175AD9@1:bool:17649:48403
+S149	Controller	Movement	Intelligent Movement	Mantle Assist	Backwards	menu-id	g.cod26.1.0.b:1:29918B4C@1:bool:17649:48403
+S150	Controller	Movement	Intelligent Movement	Mantle Assist	Tactical Sprint Only	menu-id	g.cod26.1.0.b:1:D3F2A384@1:bool:17649:48403
+S151	Controller	Movement	Intelligent Movement	Mantle Assist	Mantle Assist Angle	menu-id	g.cod26.1.0.b:1:4FC49A3D@0:string:7350:7764
+S152	Controller	Movement	Intelligent Movement		Crouch Assist	menu-id	g.cod26.1.0.b:1:598DCC06@1:bool:17649:48403
+S153	Controller	Movement	Intelligent Movement	Crouch Assist	Crouch Assist Tactical Sprint	menu-id	g.cod26.1.0.b:1:F2216204@1:bool:17649:48403
+S154	Controller	Movement	Intelligent Movement		Corner Slice	menu-id	g.cod26.1.0.b:1:5B3F4E9F@1:bool:17649:20945
+S155	Controller	Movement	Movement Behaviors		Slide/Dive Behavior	menu-id	g.cod26.1.0.b:1:E10F75D9@1:string:78:7764
+S156	Controller	Movement	Movement Behaviors	Slide/Dive Behavior	Slide/Dive Activation Delay	menu-id	g.cod26.1.0.b:1:1E790B0B@0:string:21780:11445
+S157	Controller	Movement	Movement Behaviors		Automatic Airborne Mantle	menu-id	g.cod26.1.0.b:1:45DCBC72@1:string:34999:43096|g.cod26.pm.1.0.b:1:45DCBC72@0:string:44770:43096
+S158	Controller	Movement	Movement Behaviors		Sprint Restore	menu-id	g.cod26.1.0.b:1:4C5722D3@1:bool:17649:20945|g.cod26.pm.1.0.b:1:4C5722D3@0:bool:57752:48403
+S159	Controller	Movement	Movement Behaviors		Slide Maintains Sprint	menu-id	g.cod26.1.0.b:1:6B8A3BF8@1:bool:17649:20945|g.cod26.pm.1.0.b:1:6B8A3BF8@0:bool:57752:48403
+S160	Controller	Movement	Movement Behaviors		Parachute Automatic Behavior	menu-id	g.cod26.1.0.b:1:849DEB18@1:string:15319:11445|g.cod26.1.0.b:1:D3297631@1:string:15319:11445
+S161	Controller	Movement	Movement Behaviors		Mantle Cancels Reload	menu-id	g.cod26.1.0.b:1:79B5415F@0:bool:57752:20945
+S162	Controller	Movement	Movement Behaviors / More		Sprint/Tactical Sprint Behavior	menu-id	g.cod26.1.0.b:1:41376C97@1:bool:17649:48403
+S163	Controller	Movement	Movement Behaviors / More		Auto Move Forward	menu-id	g.cod26.1.0.b:1:9AF06424@1:string:18044:7764
+S164	Controller	Movement	Movement Behaviors / More		Auto Door Peek	menu-id	g.cod26.1.0.b:1:9B151877@1:bool:17649:48403
+S165	Controller	Movement	Movement Behaviors / More		Grounded Mantle	menu-id	g.cod26.1.0.b:1:8B30C52A@1:string:24537:11445
+S166	Controller	Movement	Movement Behaviors / More		Tactical Sprint Activation	menu-id	g.cod26.1.0.b:1:71618A92@1:string:31582:11445|g.cod26.pm.1.0.b:1:71618A92@0:string:50564:43096
+S167	Controller	Movement	Movement Behaviors / More		Plunging Underwater	menu-id	g.cod26.1.0.b:1:5ED27625@1:bool:17649:48403
+S168	Controller	Movement	Movement Behaviors / More		Sprinting Door Bash	menu-id	g.cod26.1.0.b:1:43018FFA@1:bool:17649:20945
+S169	Controller	Movement	Vehicle Behaviors		Vehicle Control Mode	menu-id	g.cod26.1.0.b:1:0464184A@1:bool:17649:20945
+S170	Controller	Movement	Vehicle Behaviors		Scorestreak Vehicle Control Mode	menu-id	g.cod26.1.0.b:1:6967B7E9@0:bool:57752:48403
+S171	Controller	Movement	Vehicle Behaviors		Vehicle Camera Recenter	menu-id	g.cod26.1.0.b:1:11AA03C6@1:string:17298:43096
+S172	Controller	Movement	Vehicle Behaviors		Camera Initial Position	menu-id	g.cod26.1.0.b:1:94BD2C93@1:bool:17649:20945
+S173	Controller	Movement	Vehicle Behaviors		Lean-Out Activation	menu-id	g.cod26.1.0.b:1:9D5B6514@1:bool:17649:48403
+S174	Controller	Combat	Combat Behaviors		Aim Down Sight Behavior	menu-id	g.cod26.1.0.b:1:F78F4D4D@1:bool:17649:48403
+S175	Controller	Combat	Combat Behaviors		Tactical Stance Behavior	menu-id	g.cod26.1.0.b:1:AD3D5351@1:string:53916:7764
+S176	Controller	Combat	Combat Behaviors		Tactical Stance Activation	menu-id	g.cod26.1.0.b:1:D32022A0@1:string:5663:63380
+S177	Controller	Combat	Combat Behaviors		Weapon Mount Activation	menu-id	g.cod26.1.0.b:1:6C92030C@1:string:63988:58629
+S178	Controller	Combat	Combat Behaviors		Dedicated Melee Weapon Activation	menu-id	g.cod26.1.0.b:1:94A393E2@2:string:23085:9045|g.cod26.1.0.b:1:94A393E2@3:string:11740:9045|g.cod26.1.0.b:1:94A393E2@4:string:48062:9045|g.cod26.1.0.b:1:94A393E2@5:string:35771:9045|g.cod26.pm.1.0.b:1:94A393E2@0:string:23085:9045|g.cod26.pm.1.0.b:1:94A393E2@1:string:11740:9045|g.cod26.pm.1.0.b:1:94A393E2@2:string:48062:9045|g.cod26.pm.1.0.b:1:94A393E2@3:string:35771:9045
+S179	Controller	Combat	Combat Behaviors		Body Shield/Finishing Move Behavior	menu-id	g.cod26.1.0.b:1:12CD9E97@0:string:29716:7764|g.cod26.1.0.b:1:12CD9E97@1:string:9693:7764
+S180	Controller	Combat	Combat Behaviors		Armor Plate Behavior	menu-id	g.cod26.1.0.b:1:30B3622F@0:string:12966:11445
+S181	Controller	Combat	Combat Behaviors		C4 Detonation Activation	menu-id	g.cod26.1.0.b:1:09E8298B@1:bool:17649:48403|g.cod26.pm.1.0.b:1:09E8298B@1:bool:57752:20945
+S182	Controller	Combat	Combat Behaviors		Equipment Behavior	menu-id	g.cod26.1.0.b:1:746AFDC0@1:bool:17649:20945
+S183	Controller	Combat	Combat Behaviors		Manual Fire Behavior	menu-id	g.cod26.1.0.b:1:3DECD60D@1:bool:17649:48403
+S184	Controller	Combat	Combat Behaviors		Combat Advanced Settings	none	
+S185	Controller	Combat	Combat Behaviors / More		Focus Behavior	menu-id	g.cod26.1.0.b:1:178AB5B5@1:bool:17649:48403
+S186	Controller	Combat	Combat Behaviors / More		Change Zoom Activation	menu-id	g.cod26.1.0.b:1:307301CB@1:string:43928:7764
+S187	Controller	Combat	Combat Behaviors / More		Weapon Mount Exit	menu-id	g.cod26.1.0.b:1:D73701F9@1:string:26709:8284|g.cod26.1.0.b:1:D73701F9@2:string:43344:5221
+S188	Controller	Combat	Combat Behaviors / More		Interact/Reload Behavior	menu-id	g.cod26.1.0.b:1:8E0D45EC@1:string:30901:7764|g.cod26.1.0.b:1:A3B3E068@0:string:3067:43096
+S189	Controller	Combat	Combat Behaviors / More		Sprint Cancels Reload	menu-id	g.cod26.1.0.b:1:FDEB806F@1:bool:17649:48403|g.cod26.1.0.b:1:FDEB806F@2:string:56896:7764|g.cod26.pm.1.0.b:1:FDEB806F@0:bool:57752:48403|g.cod26.pm.1.0.b:1:FDEB806F@1:string:18023:43096
+S190	Controller	Combat	Combat Behaviors / More		Akimbo Behavior	menu-id	g.cod26.1.0.b:1:2B95AEFC@1:bool:17649:48403
+S191	Controller	Combat	Combat Behaviors / More		ADS Stick Swap	menu-id	g.cod26.1.0.b:1:802B84C4@1:string:47039:7764
+S192	Controller	Combat	Combat Behaviors / More		Depleted Ammo Weapon Switch	menu-id	g.cod26.1.0.b:1:E09B89D9@1:bool:17649:20945
+S193	Controller	Combat	Overlay Behaviors		Scoreboard/Map/Stats Behavior	menu-id	g.cod26.1.0.b:1:359319A9@1:bool:17649:20945
+S194	Controller	Combat	Overlay Behaviors		Overlay Advanced Settings	none	
+S195	Controller	Combat	Overlay Behaviors / More		Inventory Control	menu-id	g.cod26.1.0.b:1:8C794723@1:bool:17649:48403
+S196	Controller	Combat	Overlay Behaviors / More		Ping Wheel Delay	menu-id	g.cod26.1.0.b:1:123E1F55@1:i32:2139:58861|g.cod26.1.0.b:1:123E1F55@2:string:18516:43096
+S197	Controller	Combat	Overlay Behaviors / More		Double Tap Danger Ping Delay	menu-id	g.cod26.1.0.b:1:13A2530E@1:i32:5024:51152
+S198	Controller	Combat	Overlay Behaviors / More		Wheels Behavior	name	g.cod26.1.0.b:1:9C5B4265@1:bool:17649:48403
+S199	Graphics	Display	Display		Display Gamma	name	s.1.0.cod26.txt:0:DisplayGamma@0:enum:57228:7764
+S200	Graphics	Display	Display		Brightness	none	
+S201	Graphics	Display	Display		Constrain Mouse to Game Window	name	s.1.0.cod26.txt:0:ConstrainMouse@1:bool:17649:48403
+S202	Graphics	Display	Display		NVIDIA Reflex Low Latency	name	s.1.0.cod26.txt:0:NvidiaReflex@0:enum:33761:11445
+S203	Graphics	Display	Sustainability		Eco Mode Preset	none	
+S204	Graphics	Display	Sustainability		V-Sync (Gameplay)	name	s.1.0.cod26.txt:0:VSync@0:enum:55075:7764
+S205	Graphics	Display	Sustainability		V-Sync (Menus)	name	s.1.0.cod26.txt:0:VSyncInMenu@0:enum:55075:11445
+S206	Graphics	Display	Sustainability		Custom Frame Rate Limit	name	s.1.0.cod26.txt:0:CapFps@0:bool:57752:20945
+S207	Graphics	Display	Sustainability	Custom Frame Rate Limit	Gameplay Custom Frame Rate Limit	name	s.1.0.cod26.txt:0:MaxFpsInGame@0:i32:13305:58861
+S208	Graphics	Display	Sustainability	Custom Frame Rate Limit	Menu Custom Frame Rate Limit	name	s.1.0.cod26.txt:0:MaxFpsInMenu@0:i32:13305:27917
+S209	Graphics	Display	Sustainability	Custom Frame Rate Limit	Out of Focus Custom Frame Rate Limit	name	s.1.0.cod26.txt:0:MaxFpsOutOfFocus@0:i32:35936:15032
+S210	Graphics	Display	Sustainability		Menu Render Resolution	inferred	s.1.0.cod26.txt:0:SustainabilityMenuSceneResolution@0:enum:16519:11445
+S211	Graphics	Display	Sustainability		Pause Game Rendering	name	s.1.0.cod26.txt:0:SustainabilityPauseRendering@0:bool:57752:48403|s.1.0.cod26.txt:0:SustainabilityPauseRendering@1:i32:53673:7764
+S212	Graphics	Display	Sustainability		Focused Mode	name	s.1.0.cod26.txt:0:FocusedModeOpacity@0:f32:14317:7707|s.1.0.cod26.txt:0:FocusedMode@0:bool:57752:48403
+S213	Graphics	Display	High Dynamic Range (HDR)		High Dynamic Range (HDR)	name	s.1.0.cod26.txt:0:HDR@0:enum:3781:43096
+S214	Graphics	Display	High Dynamic Range (HDR)		HDR Brightness	candidate	g.cod26.1.0.l.txt:0:HDRGamma@0:f32:19890:21371|g.cod26.1.0.l.txt:0:HDRMaxLum@0:f32:52557:45613
+S215	Graphics	Display	High Dynamic Range (HDR)		HDR Calibration	none	
+S216	Graphics	Quality	Global Quality		Graphic Preset	name	s.1.0.cod26.txt:0:GraphicsQuality@0:enum:9088:43096
+S217	Graphics	Quality	Global Quality		Render Resolution	name	s.1.0.cod26.txt:0:ResolutionMultiplier@0:i32:64786:30730
+S218	Graphics	Quality	Global Quality		Dynamic Resolution	name	s.1.0.cod26.txt:0:DynamicSceneResolution@0:bool:57752:48403
+S219	Graphics	Quality	Global Quality	Dynamic Resolution	Dynamic Resolution Frame Rate Target	name	s.1.0.cod26.txt:0:DynamicSceneResolutionTarget@0:f32:27783:23416
+S220	Graphics	Quality	Global Quality		Upscaling / Sharpening	name	s.1.0.cod26.txt:0:AATechniquePreferredMP@0:enum:47961:48403
+S221	Graphics	Quality	Global Quality	Upscaling / Sharpening	NVIDIA DLSS Preset	name	s.1.0.cod26.txt:0:DLSSPerfModeMP@0:enum:27441:8284
+S222	Graphics	Quality	Global Quality	Upscaling / Sharpening	NVIDIA DLSS Sharpness	name	s.1.0.cod26.txt:0:DLSSSharpnessMP@0:f32:14317:40397
+S223	Graphics	Quality	Global Quality		Path Tracing + Ray Reconstruction	candidate	s.1.0.cod26.txt:0:DxrMode@0:enum:37334:7764|s.1.0.cod26.txt:0:DxrMode@1:enum:8707:7764
+S224	Graphics	Quality	Global Quality	Path Tracing + Ray Reconstruction	Path Tracing DLSS Preset	none	
+S225	Graphics	Quality	Global Quality		VRAM Scale Target	name	s.1.0.cod26.txt:0:VideoMemoryScaleMP@0:f32:59710:7707
+S226	Graphics	Quality	Global Quality		Variable Rate Shading	name	s.1.0.cod26.txt:0:VRS@0:bool:57752:20945
+S227	Graphics	Quality	Details & Textures		Texture Resolution	name	s.1.0.cod26.txt:0:TextureQuality@0:i32:61129:7764
+S228	Graphics	Quality	Details & Textures		Texture Filter Anisotropic	name	s.1.0.cod26.txt:0:TextureFilter@0:enum:63279:8284
+S229	Graphics	Quality	Details & Textures		Depth of Field	name	s.1.0.cod26.txt:0:DofEnable@0:enum:29449:43096
+S230	Graphics	Quality	Details & Textures		Detail Quality Level	candidate	s.1.0.cod26.txt:0:ModelQuality@0:enum:15002:43096
+S231	Graphics	Quality	Details & Textures		Particle Resolution	name	s.1.0.cod26.txt:0:ParticleQuality@0:enum:60198:58629
+S232	Graphics	Quality	Details & Textures		Bullet Impacts	name	s.1.0.cod26.txt:0:BulletImpacts@0:bool:57752:20945
+S233	Graphics	Quality	Details & Textures		Persistent Effects	inferred	s.1.0.cod26.txt:0:PersistentDamageLayer@0:bool:57752:20945
+S234	Graphics	Quality	Details & Textures		Shader Quality	name	s.1.0.cod26.txt:0:ShaderQuality@0:enum:19450:7764
+S235	Graphics	Quality	Details & Textures		On-Demand Texture Streaming	menu-id	g.cod26.1.0.b:1:EF0D9B8A@0:bool:57752:20945
+S236	Graphics	Quality	Details & Textures	On-Demand Texture Streaming	Allocated Texture Cache Size	none	
+S237	Graphics	Quality	Details & Textures	On-Demand Texture Streaming	Download Limits	name	g.cod26.1.0.l.txt:0:HTTPStreamUsageLimit@0:bool:57752:48403
+S238	Graphics	Quality	Details & Textures	On-Demand Texture Streaming	Daily Download Limit (GB)	name	g.cod26.1.0.l.txt:0:HTTPStreamLimitMBytes@0:word32:29045:7764
+S239	Graphics	Quality	Details & Textures		Local Texture Streaming Quality	inferred	s.1.0.cod26.txt:0:WorldStreamingQuality@0:enum:6770:11445
+S240	Graphics	Quality	Shadow & Lighting		Shadow Quality	name	s.1.0.cod26.txt:0:ShadowQuality@0:enum:3981:58629
+S241	Graphics	Quality	Shadow & Lighting		Screen Space Shadows	name	s.1.0.cod26.txt:0:ScreenSpaceShadowQuality@0:enum:42742:43096
+S242	Graphics	Quality	Shadow & Lighting		Ambient Occlusion	candidate	s.1.0.cod26.txt:0:AmbientLightingQuality@0:enum:20439:58629
+S243	Graphics	Quality	Shadow & Lighting		Screen Space Reflections	name	s.1.0.cod26.txt:0:SSRQuality@0:enum:63075:11445|s.1.0.cod26.txt:0:SSRQuality@1:enum:63075:43096
+S244	Graphics	Quality	Shadow & Lighting		Static Reflection Quality	candidate	s.1.0.cod26.txt:0:ReflectionProbeRelighting@0:i32:42543:9045|s.1.0.cod26.txt:0:ReflectionProbeHalfResolution@0:bool:57752:48403
+S245	Graphics	Quality	Environment		Tessellation	name	s.1.0.cod26.txt:0:Tessellation@0:enum:27349:11445
+S246	Graphics	Quality	Environment		Volumetric Quality	name	s.1.0.cod26.txt:0:VolumetricQuality@0:enum:4276:43096|s.1.0.cod26.txt:0:VolumetricQuality@1:enum:4276:58629
+S247	Graphics	Quality	Environment		Deferred Physics Quality	name	s.1.0.cod26.txt:0:DeferredPhysics@0:enum:6619:43096
+S248	Graphics	Quality	Environment		Weather Grid Volumes	name	s.1.0.cod26.txt:0:WeatherGridVolumesQuality@0:enum:38459:58629
+S249	Graphics	Quality	Environment		Water Quality	candidate	s.1.0.cod26.txt:0:WaterWaveWetness@0:bool:57752:20945|s.1.0.cod26.txt:0:WaterCausticsMode@0:enum:41499:11445
+S250	Graphics	View	Field of View		Field of View (FOV)	name	g.cod26.1.0.l.txt:0:Fov@1:f32:65095:45350|g.cod26.pm.1.0.l.txt:0:Fov@0:f32:24892:9411
+S251	Graphics	View	Field of View		ADS Field of View	name	g.cod26.1.0.l.txt:0:ADSFovScaling@0:bool:57752:20945
+S252	Graphics	View	Field of View		Weapon Field of View	menu-id	g.cod26.1.0.b:1:A3C1877A@0:f32:55232:7764
+S253	Graphics	View	Field of View		3rd Person Field of View	name	g.cod26.1.0.l.txt:0:ThirdPersonFov@1:f32:43597:45350|g.cod26.pm.1.0.l.txt:0:ThirdPersonFov@0:f32:20915:45350
+S254	Graphics	View	Field of View		Vehicle Field of View	menu-id	g.cod26.1.0.b:1:1ECE0A6C@0:f32:14695:21371|g.cod26.1.0.b:1:1ECE0A6C@1:string:37173:11445
+S255	Graphics	View	Camera		World Motion Blur	name	s.1.0.cod26.txt:0:MotionBlur@0:enum:37391:43096
+S256	Graphics	View	Camera		Weapon Motion Blur	name	s.1.0.cod26.txt:0:WeaponMotionBlur@0:bool:57752:20945
+S257	Graphics	View	Camera		Film Grain	name	g.cod26.1.0.b:1:13B89782@0:f32:54363:47620
+S258	Graphics	View	Camera		1st Person Camera Movement	menu-id	g.cod26.1.0.b:1:09853B86@0:f32:63540:21371|g.cod26.pm.1.0.b:1:09853B86@0:f32:63540:21371
+S259	Graphics	View	Camera		3rd Person Camera Movement	menu-id	g.cod26.1.0.b:1:86BD8FF8@0:f32:63540:21371|g.cod26.pm.1.0.b:1:86BD8FF8@0:f32:63540:21371
+S260	Graphics	View	Camera		3rd Person ADS Transition	menu-id	g.cod26.1.0.b:1:DF77480F@0:bool:57752:20945
+S261	Graphics	View	Camera		Spectator Camera	name	g.cod26.1.0.b:1:26ABC6B5@0:string:44492:11445
+S262	Graphics	View	Camera		Inverted Flashbang	menu-id	g.cod26.1.0.b:1:81F3FC8F@0:bool:57752:48403
+S263	Graphics	View	Camera		Parachute Camera Perspective	menu-id	g.cod26.1.0.b:1:F2F42EAD@0:string:17928:7764
+S264	Audio		Global		Audio Mix	name	g.cod26.1.0.l.txt:0:AudioMixPreset@0:text:5555:35888
+S265	Audio		Global		Speakers/Headphones Game Sound Device	name	s.1.0.cod26.txt:0:SoundOutputDevice@0:text:2059:35888
+S266	Audio		Global		Speaker Output	name	s.1.0.cod26.txt:0:AudioWantedChannelsNumber@0:i32:59395:43096
+S267	Audio		Global		Speaker Output & Test	none	
+S268	Audio		Volumes		Master Game Volume	name	g.cod26.1.0.l.txt:0:Volume@0:f32:54363:21371|s.1.0.cod26.txt:0:Volume@0:f32:14317:21371
+S269	Audio		Volumes	Master Game Volume	Gameplay Music Volume	name	g.cod26.1.0.l.txt:0:MusicVolume@0:f32:54363:21371|s.1.0.cod26.txt:0:MusicVolume@0:f32:14317:21371
+S270	Audio		Volumes	Master Game Volume	Dialogue Volume	name	g.cod26.1.0.l.txt:0:VoiceVolume@0:f32:54363:21371|s.1.0.cod26.txt:0:VoiceVolume@0:f32:14317:21371
+S271	Audio		Volumes	Master Game Volume	Effects Volume	name	g.cod26.1.0.l.txt:0:EffectsVolume@0:f32:54363:21371|s.1.0.cod26.txt:0:EffectsVolume@0:f32:14317:21371
+S272	Audio		Volumes	Master Game Volume	Cinematic Music Volume	name	g.cod26.1.0.l.txt:0:CinematicVolume@0:f32:54363:21371|s.1.0.cod26.txt:0:CinematicVolume@0:f32:14317:21371
+S273	Audio		Volumes	Master Game Volume	War Tracks Volume	name	g.cod26.1.0.l.txt:0:WarTracksVolume@0:f32:54363:21371|s.1.0.cod26.txt:0:WarTracksVolume@0:f32:14317:21371
+S274	Audio		Volumes		Voice Chat Volume	name	g.cod26.1.0.l.txt:0:VoiceChatVolume@0:f32:7333:21371
+S275	Audio		Voice Chat		Voice Chat	name	g.cod26.1.0.l.txt:0:VoiceChat@0:bool:57752:20945
+S276	Audio		Voice Chat		Game Voice Channel	candidate	g.cod26.1.0.b:1:5540EDDC@0:string:56338:7764
+S277	Audio		Voice Chat		Last Words Voice Chat	menu-id	g.cod26.1.0.b:1:050B532E@0:bool:57752:20945
+S278	Audio		Voice Chat		Proximity Chat	none	
+S279	Audio		Voice Chat		Voice Chat Output Device	name	s.1.0.cod26.txt:0:VoiceOutputDevice@0:text:2059:35888
+S280	Audio		Microphone		Microphone Mode	name	s.1.0.cod26.txt:0:VoicePushToTalk@0:bool:57752:20945
+S281	Audio		Microphone	Microphone Mode	Push to Talk	none	
+S282	Audio		Microphone	Microphone Mode	Open Mic Sensitivity	name	s.1.0.cod26.txt:0:MicThreshold@0:f32:18951:22597
+S283	Audio		Microphone	Microphone Mode	Mute Yourself When Connecting to Channel	name	g.cod26.1.0.b:1:18850AB6@0:bool:57752:48403
+S284	Audio		Microphone		Microphone Input Device	name	s.1.0.cod26.txt:0:SoundInputDevice@0:text:2059:35888|g.cod26.1.0.l.txt:0:VoiceInputDevice@0:enum:15420:7764
+S285	Audio		Microphone		Microphone Level	name	g.cod26.1.0.l.txt:0:MicrophoneVolume@0:f32:7333:21371
+S286	Audio		Microphone		Test Microphone	none	
+S287	Audio		Subtitles		Subtitles	name	g.cod26.1.0.b:1:1DCEF1FE@0:bool:57752:48403
+S288	Audio		Subtitles	Subtitles	Campaign	menu-id	g.cod26.1.0.b:1:3A179485@0:bool:57752:20945
+S289	Audio		Subtitles	Subtitles	Multiplayer	menu-id	g.cod26.1.0.b:1:3E26A55B@0:bool:57752:48403
+S290	Audio		Subtitles	Subtitles	Warzone	menu-id	g.cod26.1.0.b:1:363DF212@0:bool:57752:48403
+S291	Audio		Subtitles	Subtitles	Zombies	menu-id	g.cod26.1.0.b:1:2901B373@0:bool:57752:48403
+S292	Audio		Subtitles		Subtitles Size	menu-id	g.cod26.1.0.b:1:505AA796@0:i32:60079:7764
+S293	Audio		Subtitles		Subtitles Background Opacity	menu-id	g.cod26.1.0.b:1:C69297E2@0:f32:54363:7764
+S296	Audio		Functionality		Mono Audio	name	g.cod26.1.0.l.txt:0:MonoSound@0:bool:57752:48403
+S297	Audio		Functionality		Mono Amount	name	g.cod26.1.0.l.txt:0:MonoSoundAmount@0:f32:30727:56539
+S298	Audio		Functionality		Reduce Tinnitus Sound	name	g.cod26.1.0.l.txt:0:AltShellShock@0:bool:57752:48403
+S299	Audio		Functionality		War Tracks as a Passenger	menu-id	g.cod26.1.0.b:1:336E893B@0:u8:16669:20945
+S300	Audio		Functionality		Juggernaut Music	name	g.cod26.1.0.b:1:3E06CA33@0:bool:57752:20945
+S301	Audio		Functionality		Hit Marker Sound Effects	menu-id	g.cod26.1.0.b:1:D37301D0@0:string:11221:11445
+S302	Audio		Functionality		Mute Game When Minimized	name	g.cod26.1.0.l.txt:0:MuteAudioWhileOutOfFocus@0:bool:57752:48403
+S303	Interface		Subtitles		Subtitles	name	g.cod26.1.0.b:1:1DCEF1FE@0:bool:57752:48403
+S304	Interface		Subtitles	Subtitles	Campaign	menu-id	g.cod26.1.0.b:1:3A179485@0:bool:57752:20945
+S305	Interface		Subtitles	Subtitles	Multiplayer	menu-id	g.cod26.1.0.b:1:3E26A55B@0:bool:57752:48403
+S306	Interface		Subtitles	Subtitles	Warzone	menu-id	g.cod26.1.0.b:1:363DF212@0:bool:57752:48403
+S307	Interface		Subtitles	Subtitles	Zombies	menu-id	g.cod26.1.0.b:1:2901B373@0:bool:57752:48403
+S308	Interface		Subtitles		Subtitles Size	menu-id	g.cod26.1.0.b:1:505AA796@0:i32:60079:7764
+S309	Interface		Subtitles		Subtitles Background Opacity	menu-id	g.cod26.1.0.b:1:C69297E2@0:f32:54363:7764
+S310	Interface		Subtitles		Menu Text Size	menu-id	g.cod26.1.0.b:1:ECAD2BCF@0:f32:22435:21371
+S311	Interface		Subtitles		Text Chat Text Size	menu-id	g.cod26.1.0.b:1:8338F2E0@0:i32:60079:7764
+S312	Interface		Subtitles	Text Chat Text Size	Text Chat Background Opacity	name	g.cod26.1.0.txt:0:TextChat background opacity@0:f32:54363:47620
+S313	Interface		Subtitles	Text Chat Text Size	Text Chat Message Duration	menu-id	g.cod26.1.0.b:1:09D23908@0:i32:61129:7764
+S314	Interface		Subtitles		Color Customization	none	
+S315	Interface		HUD		HUD Bounds	none	
+R316	Interface		HUD		Radar	registry	g.cod26.1.0.b:1:66E470C6@1:bool:17649:48403
+M316	Interface		HUD		Minimap Shape (Multiplayer/Zombie)	shared	g.cod26.1.0.b:1:CCEFA249@1:string:16029:7764|g.cod26.pm.1.0.b:1:CCEFA249@0:string:22331:11445
+S316	Interface		HUD		Minimap Shape (Warzone)	registry	g.cod26.1.0.b:1:F9E81DF9@0:string:22331:11445
+S317	Interface		HUD		Mini Map Rotation	shared	g.cod26.1.0.b:1:CCEFA249@1:string:16029:7764|g.cod26.pm.1.0.b:1:CCEFA249@0:string:22331:11445
+S318	Interface		HUD		Horizontal Compass	menu-id	g.cod26.1.0.b:1:12916EC0@1:bool:17649:20945
+S319	Interface		HUD		Crosshairs	menu-id	g.cod26.1.0.b:1:7F6CDED8@1:bool:17649:20945
+S320	Interface		HUD	Crosshairs	Crosshair Dot	menu-id	g.cod26.1.0.b:1:1FD451DB@0:bool:57752:20945|g.cod26.1.0.b:1:1FD451DB@1:string:25556:11445
+S321	Interface		HUD	Crosshairs	Center Dot	name	g.cod26.1.0.b:1:1462CDD0@1:bool:17649:48403
+S322	Interface		HUD	Crosshairs	Center Dot Scale	menu-id	g.cod26.1.0.b:1:972F0E83@1:f32:51403:7764|g.cod26.1.0.b:1:972F0E83@2:string:34190:7764
+S323	Interface		HUD		Hit Marker Visuals	menu-id	g.cod26.1.0.b:1:300D2F2F@0:bool:57752:20945
+S324	Interface		HUD		Damage-Based Hit Markers	menu-id	g.cod26.1.0.b:1:F399CCDC@1:bool:17649:20945
+S325	Interface		HUD		Player Names	menu-id	g.cod26.1.0.b:1:47568AFC@0:string:16321:7764
+S326	Interface		HUD		In-Game Text Chat	menu-id	g.cod26.1.0.b:1:42FA6D86@0:bool:57752:20945
+S327	Interface		HUD		Vehicle HUD Prompts	menu-id	g.cod26.1.0.b:1:0DADAC9F@0:i32:6165:7764|g.cod26.pm.1.0.b:1:0DADAC9F@0:i32:6165:11445
+S328	Interface		HUD		Stamina Bar	name	g.cod26.1.0.b:1:BDCED84F@0:bool:57752:20945
+S329	Interface		Telemetry		Telemetry	none	
+S330	Interface		Telemetry	Telemetry	FPS Counter	menu-id	g.cod26.1.0.b:1:9ED6157F@0:bool:57752:48403
+S331	Interface		Telemetry	Telemetry	Server Latency	menu-id	g.cod26.1.0.b:1:2DCB0B52@0:bool:57752:48403
+S332	Interface		Telemetry	Telemetry	Packet Loss	menu-id	g.cod26.1.0.b:1:1B7B6D37@0:i32:6165:7764
+S333	Interface		Telemetry	Telemetry	Graphic Card (GPU) Temperature	menu-id	g.cod26.1.0.b:1:DBBA2414@0:bool:57752:48403
+S334	Interface		Telemetry	Telemetry	Graphic Card (GPU) Time	menu-id	g.cod26.1.0.b:1:983ECF37@0:bool:57752:48403
+S335	Interface		Telemetry	Telemetry	Graphic Card (GPU) Clock	menu-id	g.cod26.1.0.b:1:BE791250@0:bool:57752:48403
+S336	Interface		Telemetry	Telemetry	VRAM Usage	menu-id	g.cod26.1.0.b:1:EE369365@0:bool:57752:48403
+S337	Interface		Telemetry	Telemetry	Processor (CPU) Time	menu-id	g.cod26.1.0.b:1:52FB1D4B@0:bool:57752:48403
+S338	Interface		Telemetry	Telemetry	Clock	menu-id	g.cod26.1.0.b:1:584FE801@0:bool:57752:48403
+S339	Interface		Telemetry		Telemetry Label Size	menu-id	g.cod26.1.0.b:1:974CFD02@0:string:48641:7764
+S340	Interface		Telemetry		Connection Meter	name	g.cod26.1.0.b:1:A5CDF37E@0:bool:57752:48403
+S341	Interface		Telemetry		Network In-Game Alert Icons	menu-id	g.cod26.1.0.b:1:87205484@0:bool:57752:20945
+S342	Interface		Telemetry		Hardware In-Game Alert Icons	menu-id	g.cod26.1.0.b:1:4BBF56C8@0:bool:57752:20945
+S343	Interface		Menu		Gameplay Tips	menu-id	g.cod26.1.0.b:1:0695546C@0:bool:57752:20945
+S344	Interface		Menu		Skip Introduction Movie	name	s.1.0.cod26.txt:0:SkipIntro@1:bool:17649:20945
+S345	Interface		Menu		Tooltips	menu-id	g.cod26.1.0.b:1:CDB433EF@0:bool:57752:20945
+S346	Interface		Menu		Menu Prompts	menu-id	g.cod26.1.0.b:1:93E6170D@0:i32:6165:7764
+S347	Account & Network		Content Filters		Text Chat	menu-id	g.cod26.1.0.b:1:31739CC1@0:bool:57752:20945|g.cod26.1.0.b:1:31739CC1@1:string:1556:7764
+S348	Account & Network		Content Filters		Dismemberment & Gore Effects	menu-id	g.cod26.1.0.b:1:1F94477A@0:bool:57752:20945
+S349	Account & Network		Privacy		Display Friend Real Names	menu-id	g.cod26.1.0.b:1:6B29AF58@0:i32:6165:11445
+S350	Account & Network		Privacy		Friend Request	none	
+S351	Account & Network		Privacy		Party Privacy	none	
+S352	Account & Network		Privacy		Whispers Privacy	none	
+S353	Account & Network		Privacy		Manage Invites	none	
+S354	Account & Network		Privacy	Manage Invites	Party Invites	none	
+S355	Account & Network		Privacy	Manage Invites	Group Invites	none	
+S356	Account & Network		Privacy	Manage Invites	Channel Invites	none	
+S357	Account & Network		Notification Alerts		Friend Requests	menu-id	g.cod26.1.0.b:1:C56979B2@0:bool:57752:20945
+S358	Account & Network		Notification Alerts		Party Invites	menu-id	g.cod26.1.0.b:1:34D2CDCE@0:bool:57752:20945
+S359	Account & Network		Notification Alerts		Group Alerts	none	
+S360	Account & Network		Notification Alerts	Group Alerts	Group Updates	candidate	g.cod26.1.0.b:1:B6E1CD8B@0:bool:57752:48403
+S361	Account & Network		Notification Alerts	Group Alerts	Group Invites & Requests	candidate	g.cod26.1.0.b:1:C210C024@0:bool:57752:20945
+S362	Account & Network		Notification Alerts		Channels Alerts	none	
+S363	Account & Network		Notification Alerts	Channels Alerts	Channel Invites	menu-id	g.cod26.1.0.b:1:25A8F7F1@0:bool:57752:20945
+S364	Account & Network		Notification Alerts	Channels Alerts	Game Messages	menu-id	g.cod26.1.0.b:1:51086B6A@0:bool:57752:20945
+S365	Account & Network		Notification Alerts	Channels Alerts	My Channel Messages	menu-id	g.cod26.1.0.b:1:728DAB31@0:bool:57752:20945
+S366	Account & Network		Notification Alerts	Channels Alerts	Whispers	menu-id	g.cod26.1.0.b:1:E70C0A87@0:bool:57752:20945
+S367	Account & Network		Notification Alerts		Challenges	menu-id	g.cod26.1.0.b:1:FA9A58E2@0:bool:57752:20945
+S368	Account & Network		Notification Alerts		Mute Squadmate Pings	name	g.cod26.1.0.b:1:46978AAC@0:bool:57752:48403
+O002	Controller	October menu	Controller		Controller Vibration	registry	g.cod26.1.0.b:1:708AC333@1:bool:57752:48403
+O003	Controller	October menu	Controller		Controller Vibration Intensity	registry	g.cod26.1.0.b:1:70BAAD02@1:f32:6996:21371
+O004	Controller	October menu	Controller		Controller Vibration Intensity	registry	g.cod26.1.0.b:1:04BD4A3D@0:f32:54363:47578
+O005	Controller	October menu	Controller		Trigger Effect	registry	g.cod26.1.0.b:1:C3418FC7@1:string:46197:7764
+O007	Controller	October menu	Motion Sensor		Motion Sensor Function Ratcheting	registry	g.cod26.1.0.b:1:0204AEAF@1:string:17630:7764
+O008	Controller	October menu	Motion Sensor		Gravity Vector	registry	g.cod26.1.0.b:1:4B265050@1:bool:17649:20945
+O009	Controller	October menu	Motion Sensor		Motion Sensor Function Horizontal Sensitivity	registry	g.cod26.1.0.b:1:886A7671@1:f32:43999:21371
+O010	Controller	October menu	Motion Sensor		Motion Sensor Function Vertical Sensitivity	registry	g.cod26.1.0.b:1:EA196973@1:f32:43999:21371
+O011	Controller	October menu	Motion Sensor		Motion Sensor Function Horizontal Inversion	registry	g.cod26.1.0.b:1:F08B00C2@1:bool:17649:48403
+O012	Controller	October menu	Motion Sensor		Motion Sensor Function Vertical Inversion	registry	g.cod26.1.0.b:1:5CE2FAA4@1:bool:17649:48403
+O013	Controller	October menu	Motion Sensor		FOV Sensitivity Scaling	registry	g.cod26.1.0.b:1:24D4FCBD@1:bool:17649:20945
+O014	Controller	October menu	Motion Sensor		Motion Sensor Function Uses Stick ADS Sensitivity	registry	g.cod26.1.0.b:1:4C517513@1:bool:17649:48403
+O015	Controller	October menu	Motion Sensor		Motion Sensor function ADS Sensitivity Transition Timing	registry	g.cod26.1.0.b:1:D307EB3A@1:string:63094:7764
+O016	Controller	October menu	Motion Sensor		Motion Sensor Function Custom Sensitivity Per Zoom	registry	g.cod26.1.0.b:1:8879CAB6@1:bool:17649:48403
+O017	Controller	October menu	Motion Sensor		Motion Sensor function ADS Sens. Multiplier (Low Zoom)	registry	g.cod26.1.0.b:1:40A07BD3@1:f32:24622:21371
+O018	Controller	October menu	Motion Sensor		Motion Sensor Function ADS Sens. Multiplier (2x-3x Zoom)	registry	g.cod26.1.0.b:1:38ED5DC1@1:f32:24622:21371
+O019	Controller	October menu	Motion Sensor		Motion Sensor Function ADS Sens. Multiplier (4x-5x Zoom)	registry	g.cod26.1.0.b:1:E4B7984B@1:f32:24622:21371
+O020	Controller	October menu	Motion Sensor		Motion Sensor function ADS Sens. Multiplier (6x-7x Zoom)	registry	g.cod26.1.0.b:1:4804A37D@1:f32:24622:21371
+O021	Controller	October menu	Motion Sensor		Motion Sensor function ADS Sens. Multiplier (8x Zoom)	registry	g.cod26.1.0.b:1:9340F187@1:f32:24622:21371
+O022	Controller	October menu	Motion Sensor		Motion Sensor function ADS Sens. Multiplier (High Zoom)	registry	g.cod26.1.0.b:1:E4AC1CBF@1:f32:24622:21371
+O023	Controller	October menu	Motion Sensor		Motion Sensor Function Steadying Threshold	registry	g.cod26.1.0.b:1:E3ED959F@1:f32:8568:7764
+O024	Controller	October menu	Motion Sensor		Motion Sensor Function Steadying Initial Scale	registry	g.cod26.1.0.b:1:B3E42582@1:f32:6996:7764
+O025	Controller	October menu	Motion Sensor		Flick Stick Activation	registry	g.cod26.1.0.b:1:5E0CDFE7@1:string:56083:7764
+O026	Controller	October menu	Motion Sensor		Flick Stick Activates Motion Sensor Function	registry	g.cod26.1.0.b:1:CA16EDE9@1:bool:17649:48403
+O027	Controller	October menu	Motion Sensor		Flick Stick Threshold	registry	g.cod26.1.0.b:1:537C0362@1:f32:13780:7707
+O028	Controller	October menu	Motion Sensor		Flick Duration	registry	g.cod26.1.0.b:1:6D34D3C6@1:f32:51067:47620
+O029	Controller	October menu	Motion Sensor		Flick Stick Turn Smoothing Threshold	registry	g.cod26.1.0.b:1:3027EE09@1:f32:24278:40397
+O030	Controller	October menu	Other		AutoHangShouldMantleGamepad	profile	g.cod26.1.0.b:1:0B98CD7D@0:bool:57752:20945
+O031	Controller	October menu	Other		Wall Jump Assist	registry	g.cod26.1.0.b:1:E02D92C1@0:string:6059:7764
+O032	Controller	October menu	Other		Combat Roll Assist	registry	g.cod26.1.0.b:1:10CF77F5@0:string:54236:7764
+O033	Controller	October menu	Movement Behaviors		Ledge Climb Behavior	registry	g.cod26.1.0.b:1:1967B75D@1:string:44291:11445
+O034	Controller	October menu	Movement Behaviors		Wingsuit Activation	registry	g.cod26.1.0.b:1:E1322D65@0:bool:57752:20945
+O035	Controller	October menu	Movement Behaviors		Wall Jump Activation	registry	g.cod26.1.0.b:1:3AF8DDED@0:string:13368:7764
+O036	Controller	October menu	Movement Behaviors		Combat Roll Assist	registry	g.cod26.1.0.b:1:FD7AF77E@0:string:54236:43096
+O037	Controller	October menu	Movement Behaviors		Slide/Combat Roll Behavior	registry	g.cod26.1.0.b:1:11F4AE08@0:string:37467:7764|g.cod26.pm.1.0.b:1:11F4AE08@0:string:37467:43096
+O038	Controller	October menu	Movement Behaviors		Combat Roll Camera	registry	g.cod26.1.0.b:1:C6AC825D@0:string:27883:7764
+O039	Controller	October menu	Combat Behaviors / Combat Advanced Settings		Change Dpad Up Behavior	registry	g.cod26.1.0.b:1:FE9C1329@1:bool:17649:48403
+O041	Controller	October menu	Combat Behaviors / Combat Advanced Settings		Weapon Mount Movement	registry	g.cod26.1.0.b:1:BFF1DEC3@0:bool:57752:20945
+O042	Controller	October menu	Combat Behaviors / Combat Advanced Settings		Weapon Mount Return	registry	g.cod26.1.0.b:1:99234598@0:bool:57752:48403
+O044	Controller	October menu	Overlays Behaviors / Overlay Advanced Settings		Equipment Wheel Behavior	registry	g.cod26.1.0.b:1:6F397B7B@0:bool:57752:48403
+O045	Controller	October menu	Overlays Behaviors / Overlay Advanced Settings		Emotes & Sprays Wheel Position	registry	g.cod26.1.0.b:1:F904261A@0:i32:6165:7764
+O047	Keyboard & Mouse	October menu	Mouse		Look Inversion (3rd Person)	registry	g.cod26.1.0.b:1:FE538A91@1:bool:17649:48403
+O051	Keyboard & Mouse	October menu	Mouse / Mouse Advanced Settings		Custom Sensitivity Per Zoom	registry	g.cod26.1.0.b:1:2A7EBDBF@1:bool:17649:48403
+O059	Keyboard & Mouse	October menu	Mouse / Mouse Advanced Settings		ADS Sensitivity Type	registry	g.cod26.1.0.b:1:CD3CE852@1:bool:17649:20945
+O060	Keyboard & Mouse	October menu	Mouse / Mouse Advanced Settings		3rd Person ADS Correction Type	registry	g.cod26.1.0.b:1:D97DBDC5@0:bool:57752:20945
+O065	Keyboard & Mouse	October menu	Other		AutoHangShouldMantleKeyboard	profile	g.cod26.1.0.b:1:8AC4532F@0:bool:57752:20945
+O066	Keyboard & Mouse	October menu	Other		Wall Jump Assist	registry	g.cod26.1.0.b:1:02CAF356@0:string:6059:7764
+O067	Keyboard & Mouse	October menu	Other		Combat Roll Assist	registry	g.cod26.1.0.b:1:4762653D@0:string:54236:7764
+O068	Keyboard & Mouse	October menu	Movement Behaviors		Wingsuit Activation	registry	g.cod26.1.0.b:1:6B49E16D@0:bool:57752:20945
+O069	Keyboard & Mouse	October menu	Movement Behaviors		Wall Jump Activation	registry	g.cod26.1.0.b:1:48611C05@0:string:13368:7764
+O070	Keyboard & Mouse	October menu	Movement Behaviors		Combat Roll Assist	registry	g.cod26.1.0.b:1:1D452990@0:string:54236:43096
+O071	Keyboard & Mouse	October menu	Movement Behaviors		Slide/Combat Roll Behavior	registry	g.cod26.1.0.b:1:811E5D7A@0:string:37467:7764|g.cod26.pm.1.0.b:1:811E5D7A@0:string:37467:43096
+O072	Keyboard & Mouse	October menu	Movement Behaviors		Combat Roll Camera	registry	g.cod26.1.0.b:1:3A6382B5@0:string:27883:7764
+O073	Keyboard & Mouse	October menu	Movement Behaviors / Movement Advanced Settings / Advanced Keybinds Move		Slide/Dive Activation Delay	registry	g.cod26.1.0.b:1:70A09DA3@0:string:21780:11445
+O074	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Change Zoom Activation	registry	g.cod26.1.0.b:1:726CE464@1:string:43928:11445|g.cod26.pm.1.0.b:1:726CE464@0:string:20583:11445
+O075	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Interact Behavior	registry	g.cod26.1.0.b:1:E206FF1C@1:bool:17649:48403
+O076	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Interact/Reload Behavior	registry	g.cod26.1.0.b:1:BC39C7E4@1:string:30901:7764
+O077	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Focus Behavior	registry	g.cod26.1.0.b:1:7827C8FD@1:bool:17649:48403
+O078	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Sprint Cancels Reload	registry	g.cod26.1.0.b:1:F01DD007@1:bool:17649:48403|g.cod26.1.0.b:1:F01DD007@2:string:56896:7764|g.cod26.pm.1.0.b:1:F01DD007@0:bool:57752:48403|g.cod26.pm.1.0.b:1:F01DD007@1:string:18023:43096
+O079	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Depleted Ammo Weapon Switch	registry	g.cod26.1.0.b:1:5EE33DDB@1:bool:17649:20945
+O080	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Armor Plate Behavior	registry	g.cod26.1.0.b:1:A5232A50@1:string:21699:11445
+O081	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		C4 Detonation Activation	registry	g.cod26.1.0.b:1:97021523@1:bool:17649:48403|g.cod26.pm.1.0.b:1:97021523@1:bool:57752:20945
+O082	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Manual Fire Behavior	registry	g.cod26.1.0.b:1:EC598BBA@1:bool:17649:48403
+O083	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Akimbo Behavior	registry	g.cod26.1.0.b:1:5171670E@1:bool:17649:48403
+O084	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Weapon Mount Movement	registry	g.cod26.1.0.b:1:4685D5AC@0:bool:57752:20945
+O085	Keyboard & Mouse	October menu	Combat Behaviors / Combat Advanced Settings		Weapon Mount Return	registry	g.cod26.1.0.b:1:05EA0C7F@0:bool:57752:48403
+O087	Keyboard & Mouse	October menu	Overlays Behaviors / Overlay Advanced Settings		Equipment Wheel Behavior	registry	g.cod26.1.0.b:1:6F397B7B@0:bool:57752:48403
+O088	Keyboard & Mouse	October menu	Overlays Behaviors / Overlay Advanced Settings		Emotes & Sprays Wheel Position	registry	g.cod26.1.0.b:1:18FF3277@0:i32:6165:7764
+O090	Interface	October menu	Menu		Skip Killcam	registry	g.cod26.1.0.b:1:366169A8@0:bool:57752:48403
+O091	Interface	October menu	Telemetry		Battery Level	registry	g.cod26.1.0.b:1:89DE577D@0:string:58559:11445
+O092	Interface	October menu	Telemetry		Game Latency	registry	g.cod26.1.0.b:1:966E401E@0:bool:57752:48403
+O093	Interface	October menu	Telemetry		Hitch Severity	registry	g.cod26.1.0.b:1:565CA6D9@0:bool:57752:48403
+O094	Interface	October menu	Telemetry		Server Latency	registry	g.cod26.1.0.b:1:2DCB0B52@0:bool:57752:48403
+O095	Interface	October menu	Telemetry		Packet Loss	registry	g.cod26.1.0.b:1:1B7B6D37@0:i32:6165:7764
+O096	Interface	October menu	Telemetry		Clock	registry	g.cod26.1.0.b:1:584FE801@0:bool:57752:48403
+O097	Interface	October menu	Readability		Co-Op & Endgame	registry	g.cod26.1.0.b:1:2021F8F3@0:bool:57752:48403
+O099	Interface	October menu	Readability / Color Customization / Element Colors		HUD Color Palette	registry	g.cod26.1.0.b:1:ABC66914@0:u8:63736:48403
+O100	Interface	October menu	Readability / Color Customization / Element Colors		You	registry	g.cod26.1.0.b:1:B3A3DF84@0:i32:6165:12800
+O101	Interface	October menu	Readability / Color Customization / Element Colors		Team	registry	g.cod26.1.0.b:1:7EA74661@0:i32:6165:12800
+O102	Interface	October menu	Readability / Color Customization / Element Colors		Party	registry	g.cod26.1.0.b:1:51E87011@0:i32:6165:12800
+O103	Interface	October menu	Readability / Color Customization / Element Colors		Enemy	registry	g.cod26.1.0.b:1:5B82A72D@0:i32:6165:12800
+O104	Interface	October menu	Readability / Color Customization / Element Colors		Neutral	registry	g.cod26.1.0.b:1:E554B2D8@0:i32:6165:12800
+O105	Interface	October menu	Readability / Color Customization / Element Colors		Contested	registry	g.cod26.1.0.b:1:1B869C96@0:i32:6165:12800
+O106	Interface	October menu	Readability / Color Customization / Element Colors		Squad Member Colors	registry	g.cod26.1.0.b:1:B3A3DF84@0:i32:6165:12800
+O107	Interface	October menu	Readability / Color Customization / Element Colors		Squad Member 1	registry	g.cod26.1.0.b:1:91F260A0@0:i32:6165:12800
+O108	Interface	October menu	Readability / Color Customization / Element Colors		Squad Member 2	registry	g.cod26.1.0.b:1:553B1BE3@0:i32:6165:12800
+O109	Interface	October menu	Readability / Color Customization / Element Colors		Squad Member 3	registry	g.cod26.1.0.b:1:D77827FE@0:i32:6165:12800
+O110	Interface	October menu	Readability / Color Customization / Element Colors		Squad Member 4	registry	g.cod26.1.0.b:1:DA345CE1@0:i32:6165:12800
+O111	Interface	October menu	Readability / Color Customization / Element Colors		Squad Member 5	registry	g.cod26.1.0.b:1:7E248DD4@0:i32:6165:12800
+O112	Interface	October menu	Readability / Color Customization / Element Colors		Squad Member 6	registry	g.cod26.1.0.b:1:5B9E4B87@0:i32:6165:12800
+O113	Interface	October menu	Readability / Color Customization / Color Filter		Color Filter	registry	g.cod26.1.0.b:1:3AAE4A16@0:u8:63736:48403
+O114	Interface	October menu	Readability / Color Customization / Color Filter		Color Filter Target	registry	g.cod26.1.0.b:1:08D59723@0:u8:45153:5221
+O115	Interface	October menu	Readability / Color Customization / Color Filter		World Color Intensity	registry	g.cod26.1.0.b:1:D5DFC564@0:f32:54363:46990
+O116	Interface	October menu	Readability / Color Customization / Color Filter		Interface Color Intensity	registry	g.cod26.1.0.b:1:A1D167DC@0:f32:54363:21371
+O117	Interface	October menu	Readability		High Contrast Mode	registry	g.cod26.1.0.b:1:D1E2BA07@0:bool:57752:48403
+O118	Interface	October menu	Readability		High Contrast Type	registry	g.cod26.1.0.b:1:80DF662E@0:bool:57752:48403
+O119	Interface	October menu	Readability		Allies	registry	g.cod26.1.0.b:1:5E9B884C@0:bool:57752:20945
+O120	Interface	October menu	Readability		Enemies	registry	g.cod26.1.0.b:1:177C84BE@0:bool:57752:20945
+O121	Interface	October menu	Readability		Civilians	registry	g.cod26.1.0.b:1:29DF4682@0:bool:57752:20945
+O122	Interface	October menu	Readability		Uncertain	registry	g.cod26.1.0.b:1:19BEE04F@0:bool:57752:20945
+O123	Interface	October menu	Readability		Darken Background	registry	g.cod26.1.0.b:1:2F01E91E@0:bool:57752:48403
+O128	Interface	October menu	HUD		Loadout Information	registry	g.cod26.1.0.b:1:15755381@0:bool:57752:20945
+O129	Interface	October menu	HUD		Loadout Information	registry	g.cod26.1.0.b:1:F05AD5C5@0:bool:57752:20945
+O130	Interface	October menu	HUD		Loadout Information	registry	g.cod26.1.0.b:1:2A784487@0:bool:57752:20945
+O131	Interface	October menu	HUD		Minimap	registry	g.cod26.1.0.b:1:283767D2@0:bool:57752:20945
+O132	Interface	October menu	HUD		Minimap	registry	g.cod26.1.0.b:1:4166ED62@0:bool:57752:20945
+O133	Interface	October menu	HUD		Minimap	registry	g.cod26.1.0.b:1:7C623EDE@0:f32:27912:56539|g.cod26.1.0.b:1:7C623EDE@1:bool:57752:20945
+O134	Interface	October menu	HUD		Compass	registry	g.cod26.1.0.b:1:EE0B1E8D@0:bool:57752:20945
+O135	Interface	October menu	HUD		Compass	registry	g.cod26.1.0.b:1:C326B159@0:bool:57752:20945
+O136	Interface	October menu	HUD		Compass	registry	g.cod26.1.0.b:1:0BCC90DF@0:bool:57752:20945
+O137	Interface	October menu	HUD		Scorestreak Widget	registry	g.cod26.1.0.b:1:33FB67A9@0:bool:57752:20945
+O138	Interface	October menu	HUD		Scorestreak Widget	registry	g.cod26.1.0.b:1:412ADA55@0:bool:57752:20945
+O139	Interface	October menu	HUD		Scorestreak Widget	registry	g.cod26.1.0.b:1:078C10F3@0:bool:57752:20945
+O140	Interface	October menu	HUD		Score Widget	registry	g.cod26.1.0.b:1:38CB1359@0:bool:57752:20945
+O147	Interface	October menu	HUD		Squad Widget	registry	g.cod26.1.0.b:1:405E89F3@0:bool:57752:20945
+O148	Interface	October menu	HUD		Squad Widget	registry	g.cod26.1.0.b:1:493E4473@0:bool:57752:20945
+O151	Interface	October menu	HUD		Health	registry	g.cod26.1.0.b:1:CAA049C3@0:bool:57752:20945
+O153	Interface	October menu	HUD		Player & Streak Toasts	registry	g.cod26.1.0.b:1:B5B95B86@0:bool:57752:20945
+O154	Interface	October menu	HUD		Player & Streak Toasts	registry	g.cod26.1.0.b:1:A6856886@0:bool:57752:20945
+O155	Interface	October menu	HUD		Player & Streak Toasts	registry	g.cod26.1.0.b:1:1DA9A0AA@0:f32:27912:56539|g.cod26.1.0.b:1:1DA9A0AA@1:bool:57752:20945
+O156	Interface	October menu	HUD		Score Feed	registry	g.cod26.1.0.b:1:D459C3DD@0:bool:57752:20945
+O157	Interface	October menu	HUD		Score Feed	registry	g.cod26.1.0.b:1:E9260989@0:bool:57752:20945
+O158	Interface	October menu	HUD		Score Feed	registry	g.cod26.1.0.b:1:CF9A2BAF@0:f32:27912:56539|g.cod26.1.0.b:1:CF9A2BAF@1:bool:57752:20945
+O159	Interface	October menu	HUD		Elimination Feed	registry	g.cod26.1.0.b:1:F36CA369@0:bool:57752:20945
+O160	Interface	October menu	HUD		Elimination Feed	registry	g.cod26.1.0.b:1:009C1615@0:bool:57752:20945
+O161	Interface	October menu	HUD		Elimination Feed	registry	g.cod26.1.0.b:1:ACA74AB3@0:f32:27912:56539|g.cod26.1.0.b:1:ACA74AB3@1:bool:57752:20945
+O162	Interface	October menu	HUD		Elimination ID	registry	g.cod26.1.0.b:1:5B39E40B@0:bool:57752:20945
+O163	Interface	October menu	HUD		Elimination ID	registry	g.cod26.1.0.b:1:7469699B@0:bool:57752:20945
+O164	Interface	October menu	HUD		Elimination ID	registry	g.cod26.1.0.b:1:9E97F97D@0:f32:27912:56539|g.cod26.1.0.b:1:9E97F97D@1:bool:57752:20945
+O165	Interface	October menu	HUD		Pick-up Prompt	registry	g.cod26.1.0.b:1:0D151231@0:bool:57752:20945
+O166	Interface	October menu	HUD		Pick-up Prompt	registry	g.cod26.1.0.b:1:29F4EC2D@0:bool:57752:20945
+O167	Interface	October menu	HUD		Pick-up Prompt	registry	g.cod26.1.0.b:1:F823B36B@0:bool:57752:20945
+O168	Interface	October menu	HUD		Pick-up Feed	registry	g.cod26.1.0.b:1:F825B90F@0:bool:57752:20945
+O169	Interface	October menu	HUD		Pick-up Feed	registry	g.cod26.1.0.b:1:D9415EBF@0:bool:57752:20945
+O170	Interface	October menu	HUD		Interact Prompt	registry	g.cod26.1.0.b:1:A21DE40F@0:bool:57752:20945
+O171	Interface	October menu	HUD		Interact Prompt	registry	g.cod26.1.0.b:1:833989BF@0:bool:57752:20945
+O172	Interface	October menu	HUD		Interact Prompt	registry	g.cod26.1.0.b:1:62D9B809@0:bool:57752:20945
+O173	Interface	October menu	HUD		Medals	registry	g.cod26.1.0.b:1:6BF02825@0:bool:57752:20945
+O174	Interface	October menu	HUD		Medals	registry	g.cod26.1.0.b:1:CD434263@0:bool:57752:20945
+O175	Interface	October menu	HUD		Progression Notification	registry	g.cod26.1.0.b:1:11B668E5@0:bool:57752:20945
+O176	Interface	October menu	HUD		Progression Notification	registry	g.cod26.1.0.b:1:36D279A1@0:bool:57752:20945
+O177	Interface	October menu	HUD		Progression Notification	registry	g.cod26.1.0.b:1:19728767@0:bool:57752:20945
+O178	Interface	October menu	HUD		Player HUD Prompts	registry	g.cod26.1.0.b:1:6ED97420@0:i32:6165:7764
+O179	Interface	October menu	HUD		Tac Sprint Stamina Bar	registry	g.cod26.1.0.b:1:2311D7B7@0:i32:60079:7764
+O180	Interface	October menu	HUD		Hide Weapon UI	registry	g.cod26.1.0.b:1:5414AEE7@0:bool:57752:48403
+O181	Interface	October menu	HUD		CenterScoreboard	profile	g.cod26.1.0.b:1:BF1E9986@0:bool:57752:48403
+O182	Interface	October menu	HUD		EnableEquipmentMinimalMode	profile	g.cod26.1.0.b:1:CBF76F06@0:bool:57752:48403
+O183	Interface	October menu	HUD		Zombie Healthbar	registry	g.cod26.1.0.b:1:96645C63@0:bool:57752:20945|g.cod26.1.0.b:1:96645C63@1:i32:6165:11445
+O185	Interface	October menu	HUD		Zombie Damage Numbers	registry	g.cod26.1.0.b:1:95F16879@0:bool:57752:20945
+O187	Interface	October menu	HUD		Buy Station Closes When Damaged	registry	g.cod26.1.0.b:1:0742CE0F@0:bool:57752:48403
+O188	Interface	October menu	HUD		Weapon Inspect Attachment Info	registry	g.cod26.1.0.b:1:42D9D341@0:bool:57752:20945
+O189	Interface	October menu	HUD		Custom Ping Duration	registry	g.cod26.1.0.b:1:DDFCEDE7@0:string:7318:7764
+O190	Interface	October menu	HUD		Ping Duration	registry	g.cod26.1.0.b:1:1E6FF538@0:i32:54631:16402
+O191	Interface	October menu	HUD		Killfeed Duration	registry	g.cod26.1.0.b:1:6C067CD9@0:string:64210:11445
+O192	Interface	October menu	Other		Map Assist	registry	g.cod26.1.0.b:1:21AA3BA7@0:string:20095:11445
+O194	Interface	October menu	Gameplay		Enable Pack-a-Punch Camo	registry	g.cod26.1.0.b:1:98055EAF@0:bool:57752:20945
+O195	Interface	October menu	Crosshairs		crosshairSpreadEnabled	profile	g.cod26.1.0.b:1:12F80C95@1:bool:17649:20945
+O196	Interface	October menu	Crosshairs		Crosshair Opacity	registry	g.cod26.1.0.b:1:1BDFFD65@1:f32:6996:21371
+O197	Interface	October menu	Crosshairs		Crosshair Color	registry	g.cod26.1.0.b:1:DDB1C55F@1:word32:26497:32545
+O198	Interface	October menu	Crosshairs		Hit Marker Visuals	registry	g.cod26.1.0.b:1:D4B1F92C@0:bool:57752:48403|g.cod26.pm.1.0.b:1:D4B1F92C@0:bool:57752:20945
+O200	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Motion Reduction Visual Anchors		Horizontal Line	registry	g.cod26.1.0.b:1:4C4765A2@0:string:6647:7764
+O201	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Motion Reduction Visual Anchors		Horizontal Line Thickness	registry	g.cod26.1.0.b:1:2EA5F49C@0:i32:6165:11445
+O202	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Motion Reduction Visual Anchors		Dot Grid	registry	g.cod26.1.0.b:1:5C1A2EB3@0:string:38258:7764
+O203	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Motion Reduction Visual Anchors		Dot Size	registry	g.cod26.1.0.b:1:3E3997CB@0:i32:6165:11445
+O204	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Motion Reduction Visual Anchors		Anchors Opacity	registry	g.cod26.1.0.b:1:C1FF4C53@0:f32:27912:56539
+O205	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Motion Reduction Visual Anchors		Anchors Color	registry	g.cod26.1.0.b:1:B22E6875@1:word32:29045:32545
+O206	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Motion Reduction Visual Anchors		Combat Roll Vignetting	registry	g.cod26.1.0.b:1:E7067785@0:string:59871:7764
+O207	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Edges		Vignetting	registry	g.cod26.1.0.b:1:AFF891EA@0:bool:57752:48403
+O208	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Edges		Vignetting Opacity	registry	g.cod26.1.0.b:1:3920F1FB@0:f32:27912:44294
+O209	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Edges		Vignetting Color	registry	g.cod26.1.0.b:1:A58C087D@0:string:8395:7764
+O210	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Edges		Border	registry	g.cod26.1.0.b:1:CFF36C76@0:string:7975:7764
+O211	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Edges		Border Opacity	registry	g.cod26.1.0.b:1:2A61A1FF@0:f32:27912:44294
+O212	Interface	October menu	Motion Reduction Control / Aiming Advanced Settings / Edges		Border Color	registry	g.cod26.1.0.b:1:73201359@0:string:47285:7764
+O213	Interface	October menu	Other		Downs	registry	g.cod26.1.0.b:1:A32BBA64@0:i32:53673:7764
+O214	Interface	October menu	Other		Body Shield	registry	g.cod26.1.0.b:1:05F62D27@0:i32:60079:7764
+O215	Interface	October menu	Other		Contracts	registry	g.cod26.1.0.b:1:676200AE@0:i32:60079:7764
+O216	Interface	October menu	Other		Downs	registry	g.cod26.1.0.b:1:951E2CD0@0:i32:60079:7764
+O217	Interface	October menu	Other		Eliminations	registry	g.cod26.1.0.b:1:AEE0BA25@0:i32:60079:7764
+O218	Interface	October menu	Other		Gulag	registry	g.cod26.1.0.b:1:FC6B16B3@0:i32:60079:7764
+O219	Interface	October menu	Other		Killstreak Usage	registry	g.cod26.1.0.b:1:67C1A225@0:i32:60079:7764
+O220	Interface	October menu	Other		Redeployment	registry	g.cod26.1.0.b:1:B41025AD@0:i32:60079:7764
+O221	Interface	October menu	Other		Revive	registry	g.cod26.1.0.b:1:FAA983D1@0:i32:60079:7764
+O222	Interface	October menu	Other		Special Pickups	registry	g.cod26.1.0.b:1:BD75F75C@0:i32:60079:7764
+O223	Interface	October menu	Other		Circle Movement	registry	g.cod26.1.0.b:1:9F69147A@0:i32:60079:7764
+O224	Interface	October menu	Other		Contracts	registry	g.cod26.1.0.b:1:41942AA7@0:i32:60079:7764
+O225	Interface	October menu	Other		Gulag	registry	g.cod26.1.0.b:1:2AF2833E@0:i32:60079:7764
+O226	Interface	October menu	Other		Killstreak Warnings	registry	g.cod26.1.0.b:1:EEC8D140@0:i32:60079:7764
+O227	Interface	October menu	Other		Plunder	registry	g.cod26.1.0.b:1:8F2560A0@0:i32:60079:7764
+O228	Interface	October menu	Other		Public Events	registry	g.cod26.1.0.b:1:51F40F5B@0:i32:60079:7764
+O229	Interface	October menu	Other		Redeployment	registry	g.cod26.1.0.b:1:D3935AB6@0:i32:60079:7764
+O230	Interface	October menu	Other		Resurgence	registry	g.cod26.1.0.b:1:7554043F@0:i32:60079:7764
+O231	Interface	October menu	Other		Display Duration	registry	g.cod26.1.0.b:1:94200DDF@0:i32:36847:34832
+O232	Interface	October menu	Other		Invert Feed Order	registry	g.cod26.1.0.b:1:4935CCFC@0:bool:57752:48403
+O235	Audio	October menu	Global		Asymmetrical Hearing Compensation	registry	g.cod26.1.0.b:1:94973A7E@0:bool:57752:48403
+O236	Audio	October menu	Global / Asymmetrical Hearing Compensation		250Hz	registry	g.cod26.1.0.b:1:31C61B8C@0:i32:6165:7764
+O237	Audio	October menu	Global / Asymmetrical Hearing Compensation		500Hz	registry	g.cod26.1.0.b:1:32C61D1F@0:i32:6165:7764
+O238	Audio	October menu	Global / Asymmetrical Hearing Compensation		1k Hz	registry	g.cod26.1.0.b:1:33C61EB2@0:i32:6165:7764
+O239	Audio	October menu	Global / Asymmetrical Hearing Compensation		2k Hz	registry	g.cod26.1.0.b:1:34C62045@0:i32:6165:7764
+O240	Audio	October menu	Global / Asymmetrical Hearing Compensation		4k Hz	registry	g.cod26.1.0.b:1:2DC61540@0:i32:6165:7764
+O241	Audio	October menu	Global / Asymmetrical Hearing Compensation		6k Hz	registry	g.cod26.1.0.b:1:2EC616D3@0:i32:6165:7764
+O242	Audio	October menu	Global / Asymmetrical Hearing Compensation		8k Hz	registry	g.cod26.1.0.b:1:2FC61866@0:i32:6165:7764
+O243	Audio	October menu	Global / Asymmetrical Hearing Compensation		10k Hz	registry	g.cod26.1.0.b:1:30C619F9@0:i32:6165:7764
+O244	Audio	October menu	Global / Asymmetrical Hearing Compensation		250Hz	registry	g.cod26.1.0.b:1:39C62824@0:i32:6165:7764
+O245	Audio	October menu	Global / Asymmetrical Hearing Compensation		500Hz	registry	g.cod26.1.0.b:1:3AC629B7@0:i32:6165:7764
+O246	Audio	October menu	Global / Asymmetrical Hearing Compensation		1k Hz	registry	g.cod26.1.0.b:1:1CDFF0FD@0:i32:6165:7764
+O247	Audio	October menu	Global / Asymmetrical Hearing Compensation		2k Hz	registry	g.cod26.1.0.b:1:1BDFEF6A@0:i32:6165:7764
+O248	Audio	October menu	Global / Asymmetrical Hearing Compensation		4k Hz	registry	g.cod26.1.0.b:1:1ADFEDD7@0:i32:6165:7764
+O249	Audio	October menu	Global / Asymmetrical Hearing Compensation		6k Hz	registry	g.cod26.1.0.b:1:19DFEC44@0:i32:6165:7764
+O250	Audio	October menu	Global / Asymmetrical Hearing Compensation		8k Hz	registry	g.cod26.1.0.b:1:18DFEAB1@0:i32:6165:7764
+O251	Audio	October menu	Global / Asymmetrical Hearing Compensation		10k Hz	registry	g.cod26.1.0.b:1:17DFE91E@0:i32:6165:7764
+O253	Graphics	October menu	Accessibility Solutions		Enable Jump Scares	registry	g.cod26.1.0.b:1:5F844418@0:bool:57752:20945
+O259	Account & Network	October menu	Online		Streamer Mode Plus	registry	g.cod26.1.0.b:1:11FA6C9A@0:bool:57752:48403
+O260	Account & Network	October menu	Other		Display Others as Anonymous Locally	registry	g.cod26.1.0.b:1:B7B9D920@0:bool:57752:48403
+O261	Account & Network	October menu	Other		UseAnonymizationSelf	profile	g.cod26.1.0.b:1:11FA6C9A@0:bool:57752:48403
+O262	Account & Network	October menu	Other		Display Myself as Anonymous on Locally	registry	g.cod26.1.0.b:1:1AFB5471@0:bool:57752:48403
+O263	Account & Network	October menu	Contentfilters		Show Steam Alias	registry	g.cod26.1.0.b:1:4E472D1E@0:bool:57752:20945
+O264	Account & Network	October menu	Contentfilters		Profanity Filter	registry	g.cod26.1.0.b:1:B6E9F674@0:i32:6165:11445
+O265	Account & Network	October menu	Contentfilters		Arachnophobia Mode	registry	g.cod26.1.0.b:1:BD36F045@0:bool:57752:48403
+O267	Account & Network	October menu	Notification Alerts		Text Chat Alert Sound	registry	g.cod26.1.0.b:1:2B1C307D@0:bool:57752:20945
+O268	Account & Network	October menu	Notification Alerts		Weapon Builds	registry	g.cod26.1.0.b:1:B2209DC1@0:bool:57752:20945

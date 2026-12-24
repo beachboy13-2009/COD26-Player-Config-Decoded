@@ -1,0 +1,127 @@
+id	menu_key	choices	sources
+00DA37A6	AutoSprintKBM	DISABLED|AUTO_SPRINT|AUTO_SUPER_SPRINT	mw.csv,vg.csv
+05A24F81	InvertPitchVehicleFlyingGamepad		vg.csv
+09853B86	CameraMovementBehavior		mw.csv
+09E8298B	DetonateAlternateGpad		vg.csv
+0E8B3CA2	CodcasterOption_TickerSpace		vg.csv
+13B71507	Ads8xZoomStickSensitivityMultiplierOption		mw.csv,vg.csv
+178AB5B5	HoldBreathGpad		vg.csv
+1B7B6D37	TelemetryPacketLoss		mw.csv,vg.csv
+1C74F13C	AutoDoorBashKbm		vg.csv
+1DCEF1FE	Subtitles		mw.csv,vg.csv
+211C4E99	ControllerRightTriggerDeadzone		vg.csv
+21CD51FF	TargetAssist		mw.csv,vg.csv
+22AD4813	Crouch	TOGGLE|HOLD|GO_TO	mw.csv,vg.csv
+23521CC0	ControllerLeftTriggerDeadzone		vg.csv
+25097CF9	CodcasterOption_PlayerCard		vg.csv
+280C227A	TelemetryMuteSound		mw.csv,vg.csv
+283DF09F	AdsHighZoomStickSensitivityMultiplierOption		mw.csv
+28C5A171	CodcasterOption_WaypointMarkers		vg.csv
+2A7EBDBF	AdsMouseSensitivityPerZoomOption		mw.csv
+2DCB0B52	TelemetryServerLatency		mw.csv,vg.csv
+31739CC1	TextChatEnabled		mw.csv,vg.csv
+336E893B	WarTracksAsAPassenger		mw.csv
+3802367B	CodcasterOption_SeriesScore_Team1Override		vg.csv
+3902380E	CodcasterOption_SeriesScore_Team2Override		vg.csv
+3A179485	SubtitlesSP		vg.csv
+3A2BFCC6	DisplayNameTags		mw.csv,vg.csv
+3C6BFC3A	ButtonLayout		mw.csv,vg.csv
+3C6BFC3A	ButtonLayoutSplitscreen		mw.csv,vg.csv
+3E06CA33	JuggernautDefaultMusic		mw.csv,vg.csv
+3E26A55B	SubtitlesMP		vg.csv
+3FBBBA5C	LookHorzSens		mw.csv,vg.csv
+43018FFA	AutoDoorBashGpad		vg.csv
+45DCBC72	AutomaticAirborneMantleGamepad	DISABLED|ENABLED	vg.csv
+49979C29	WalkMoveScale		mw.csv,vg.csv
+4A8CBDB1	CodcasterOption_KillstreaksNotifications		vg.csv
+4AB2B98A	MouseWheelDelayOption		vg.csv
+4B501694	WeaponSwitchWrapAround		mw.csv,vg.csv
+4E1A20F0	CodcasterOption_StartingCamera		vg.csv
+52570F22	AimAssistFOVScale		mw.csv,vg.csv
+52FB1D4B	TelemetryCPUTime		mw.csv,vg.csv
+57DFCB03	CodcasterOption_SeriesScore		vg.csv
+5EE33DDB	AutomaticWeaponSwitchKeyboard		mw.csv,vg.csv
+5F099DAA	WindowsKeyMinimize		mw.csv,vg.csv
+62B5CE8D	CodcasterOption_Minimap		vg.csv
+63AD4E8C	EquipmentBehaviorKBM		mw.csv,vg.csv
+649D6630	WeaponMountingMovementExit		mw.csv,vg.csv
+656B6FA4	ToggleMapCursorEnable		mw.csv,vg.csv
+68F63ADB	ADSAutoAim		mw.csv,vg.csv
+68F63ADB	AimAssist		mw.csv,vg.csv
+6A729DE2	CodcasterOption_Killfeed		vg.csv
+6B29AF58	DisplayRealID		mw.csv,vg.csv
+6C92030C	MountConfig	DISABLED|DOUBLE_TAP_ADS|ADS_PLUS_MELEE|ADS	mw.csv,vg.csv
+71ABE9AD	Prone	TOGGLE|HOLD|GO_TO	mw.csv,vg.csv
+726CE464	ChangeZoomToggleHybridKBM	SPRINT_TACTICALSPRINT_STEADYAIM_KEYBIND|MELEE_FINISHINGMOVE_KEYBIND|CHANGEZOOM_KEYBIND	mw.csv,vg.csv
+746AFDC0	EquipmentBehavior		mw.csv,vg.csv
+7723081A	CodcasterOption_Announcements		vg.csv
+79BB2C71	AutoSprintGamepad	DISABLED|AUTO_SPRINT|AUTO_SUPER_SPRINT	mw.csv,vg.csv
+7BD92934	CodcasterOption_JerseyNumbers		vg.csv
+7DCD096E	CodcasterOption_PlayerNameplatesName		vg.csv
+7F14D62D	ToggleADSInterruptionGamepad		vg.csv
+8338F2E0	TextChatFontSize		vg.csv
+83680AE9	ControllerMinDeadzoneRight		mw.csv
+83680AE9	StickDeadzoneMinRight		vg.csv
+8B30C52A	GroundMantleBehaviorGamepad	DISABLED|ENABLED	vg.csv
+8BE854B7	CodcasterOption_PlayerNumbers		vg.csv
+8E0D45EC	GamepadReloadBehaviors	GAMEPAD_RELOAD_BEHAVIORS_TAP_RELOAD|GAMEPAD_RELOAD_BEHAVIORS_TAP_USE|GAMEPAD_RELOAD_BEHAVIORS_CONTEXTUAL_TAP	mw.csv
+8E0D45EC	GamepadReloadBehaviors	GAMEPAD_RELOAD_BEHAVIORS_TAP_RELOAD|GAMEPAD_RELOAD_BEHAVIORS_TAP_USE|GAMEPAD_RELOAD_BEHAVIORS_CONTEXTUAL_TAP|GAMEPAD_RELOAD_BEHAVIORS_CONTEXTUAL_RELOAD	vg.csv
+8F3AF2B0	AimResponseCurveType	STANDARD|LINEAR|DYNAMIC	mw.csv,vg.csv
+927E4C6F	TelemetryMuteVoiceChat		mw.csv,vg.csv
+92D4B7DF	ToggleADSInterruptionKeyboard		vg.csv
+93D9F49C	ControllerMinDeadzoneLeft		mw.csv
+93D9F49C	StickDeadzoneMinLeft		vg.csv
+9418903B	AdsLowZoomStickSensitivityMultiplier		vg.csv
+9418903B	AdsLowZoomStickSensitivityMultiplierOption		mw.csv
+97021523	DetonateAlternateKBM		vg.csv
+983ECF37	TelemetryGPUTime		mw.csv,vg.csv
+9C222497	AdsStickSensitivityPerZoomOption		mw.csv
+9E00A56B	ScoreboardMap		mw.csv,vg.csv
+9ED6157F	TelemetryFPSCounter		mw.csv,vg.csv
+9F8CF8A7	CodcasterOption_TeamList		vg.csv
+ABBD1FB3	Ads4xZoomStickSensitivityMultiplierOption		mw.csv,vg.csv
+AECFD687	CodcasterOption_PlayerList		vg.csv
+B437F9B6	CodcasterOption_XRAY		vg.csv
+B531D428	QuickInventory		mw.csv,vg.csv
+B6E9F674	ProfanityFilterEnabled		mw.csv,vg.csv
+B729A8B4	Rumble		mw.csv,vg.csv
+B7B9D920	DisplayAnonymousGamertags		vg.csv
+B83B71AB	HoldBreathGamepadSensitivityMultiplierOption		vg.csv
+B9CEE4D1	HitMarkerPresets	NONE|CLASSIC|HIT_MARKER_S4	vg.csv
+B9CEE4D1	HitMarkerPresets	NONE|CLASSIC|MW	mw.csv
+B9F8DB28	CodcasterOption_PlayerNameplatesNumber		vg.csv
+BBB0F415	Ads2xZoomStickSensitivityMultiplierOption		mw.csv,vg.csv
+C822F9E4	AdsStickSensitivityMultiplierOption		mw.csv,vg.csv
+CC478319	ToggleHoldWalk		vg.csv
+CCC00C1B	InvertPitchVehicleGroundGamepad		vg.csv
+CD3CE852	MouseAdsUseMonitorDistance		mw.csv,vg.csv
+CDB433EF	ToggleTooltipEnable		mw.csv,vg.csv
+D2BCB4A0	CodcasterOption_PlayerNameplates		vg.csv
+D2DCA45F	DisplayInviteNotification		mw.csv,vg.csv
+D4E328E1	AimAssistType	STANDARD|EXPERIMENTAL	mw.csv
+D4E328E1	AimAssistType	STANDARD|EXPERIMENTAL|ENHANCED	vg.csv
+D7061878	MountConfigKBM	DISABLED|DOUBLE_TAP_ADS|ADS_PLUS_MELEE|ADS|AUTO_MOUNT_TOGGLE|AUTO_MOUNT_HOLD|ADS_PLUS_INTERACT	mw.csv,vg.csv
+D950645C	TabletStickSensitivityMultiplier		mw.csv,vg.csv
+DA2C2B53	CodcasterOption_XRAYType	XRAY_FRIENDLY|XRAY_ENEMY|XRAY_BOTH	vg.csv
+DA6B5EE3	TextChatHudBackgroundOpacity		vg.csv
+DBBA2414	TelemetryGPUTemp		mw.csv,vg.csv
+DC6C20E0	StickLayout		mw.csv,vg.csv
+DC6C20E0	StickLayoutSplitscreen		mw.csv,vg.csv
+DDFAD98D	TextChatMenuBackgroundOpacity		vg.csv
+E041167F	ADSHoldKeyboard		mw.csv,vg.csv
+E09B89D9	AutomaticWeaponSwitchGamepad		mw.csv,vg.csv
+E206FF1C	UseHoldKBMProfileOption		mw.csv,vg.csv
+E3472373	CodcasterOption_FieldUpgradeNotifications		vg.csv
+F3BCD960	InvertPitchGamepad		mw.csv,vg.csv
+F3BCD960	InvertPitchOnFootGamepad		vg.csv
+F4C4D5B7	ControllerMaxDeadzoneRight		mw.csv
+F4C4D5B7	StickDeadzoneMaxRight		vg.csv
+F61B8D29	Ads6xZoomStickSensitivityMultiplierOption		mw.csv,vg.csv
+F6A97421	CodcasterOption_ScoreHeader		vg.csv
+F78F4D4D	ADSHoldGamepad		mw.csv,vg.csv
+F83593EA	ControllerMaxDeadzoneLeft		mw.csv
+F83593EA	StickDeadzoneMaxLeft		vg.csv
+FD578836	LookVertSens		mw.csv,vg.csv
+FD7E191E	CodcasterOption_SeriesScore_BestOfLimit		vg.csv
+FDEB806F	ToggleSprintReloadGpad		vg.csv
+FF2CE2EF	GroundMantleBehavior	DISABLED|ENABLED	vg.csv

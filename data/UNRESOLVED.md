@@ -1,0 +1,59 @@
+# Unresolved profile records
+
+53 records across 52 IDs. [Coverage](README.md) · [Evidence](../decoder/names.tsv) · [Contributing](../CONTRIBUTING.md)
+
+| Name | ID | Scope | Kind | A | B | Archive line |
+|---|---|---|---|---:|---:|---|
+| — | `01C7AE46` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L1703](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1703) |
+| — | `0902D982` | @0 | string | 58100 | 11445 | [g.cod26.1.0.b L278](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L278) |
+| — | `0C5D6D96` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L1946](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1946) |
+| — | `10BE4C86` | @0 | opaque8 | 4134 | 36708 | [g.cod26.1.0.b L1361](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1361) |
+| — | `1376397B` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L443](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L443) |
+| — | `1CBA869A` | @0 | f32 | 14695 | 21371 | [g.cod26.1.0.b L2627](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2627) |
+| — | `1F4BF5CC` | @0 | f32 | 14695 | 21371 | [g.cod26.1.0.b L2630](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2630) |
+| — | `2AA5AB76` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L1523](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1523) |
+| — | `317DFAE4` | @0 | i32 | 6165 | 7764 | [g.cod26.1.0.b L890](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L890) |
+| — | `34DBA5EE` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L1874](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1874) |
+| — | `35926028` | @0 | i32 | 6165 | 7764 | [g.cod26.1.0.b L1313](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1313) |
+| — | `36080FC5` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L446](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L446) |
+| — | `3704E632` | @0 | string | 10209 | 5221 | [g.cod26.1.0.b L2696](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2696) |
+| — | `3A3AB7D0` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L1913](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1913) |
+| — | `3B0C337E` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L2222](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2222) |
+| — | `4B1600BE` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L1508](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1508) |
+| — | `54940863` | @1 | i32 | 6165 | 7764 | [g.cod26.1.0.b L1157](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1157) |
+| — | `5A52900D` | @1 | string | 33733 | 7764 | [g.cod26.1.0.b L788](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L788) |
+| — | `60B73FCE` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L1766](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1766) |
+| — | `60B73FCE` | @0 | bool | 57752 | 48403 | [g.cod26.pm.1.0.b L68](../archive/player.26/ACCOUNT/g.cod26.pm.1.0.b#L68) |
+| — | `60CAE15E` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L221](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L221) |
+| — | `670F8911` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L2102](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2102) |
+| — | `677427B4` | @0 | word32 | 55910 | 7764 | [g.cod26.1.0.l.b L8](../archive/player.26/ACCOUNT/g.cod26.1.0.l.b#L8) |
+| — | `685978DB` | @0 | word32 | 29045 | 7764 | [g.cod26.1.0.b L1316](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1316) |
+| — | `6AD6F0C2` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L83](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L83) |
+| — | `6E8EDBB3` | @1 | bool | 57752 | 20945 | [g.cod26.1.0.b L1217](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1217) |
+| — | `73C2F038` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L1763](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1763) |
+| — | `77C9A62B` | @0 | string | 39171 | 7764 | [g.cod26.1.0.b L935](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L935) |
+| — | `8093720E` | @0 | bool | 57752 | 48403 | [g.cod26.pm.1.0.b L65](../archive/player.26/ACCOUNT/g.cod26.pm.1.0.b#L65) |
+| — | `9186A3D5` | @0 | bool | 57752 | 48403 | [g.cod26.pm.1.0.b L62](../archive/player.26/ACCOUNT/g.cod26.pm.1.0.b#L62) |
+| — | `92C1DA84` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L2189](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2189) |
+| — | `957A718D` | @1 | string | 59963 | 7764 | [g.cod26.1.0.b L1220](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1220) |
+| — | `9646328E` | @0 | word32 | 17391 | 7764 | [g.cod26.1.0.b L1568](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1568) |
+| — | `AE0BD414` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L449](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L449) |
+| — | `B02762B4` | @0 | string | 58100 | 11445 | [g.cod26.1.0.b L281](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L281) |
+| — | `BB462309` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L1748](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1748) |
+| — | `BDBDE0DC` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L1046](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1046) |
+| — | `C2AB938D` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L1460](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1460) |
+| — | `C33A8DA6` | @0 | string | 63008 | 7764 | [g.cod26.1.0.b L1778](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1778) |
+| — | `C33E7394` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L2558](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2558) |
+| — | `C5F63E29` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L2114](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2114) |
+| — | `CB3E0F10` | @1 | string | 12514 | 7764 | [g.cod26.1.0.b L1214](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1214) |
+| — | `D5E98718` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L812](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L812) |
+| — | `D6583800` | @0 | i32 | 6165 | 7764 | [g.cod26.1.0.b L797](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L797) |
+| — | `DFF9FB39` | @0 | bool | 57752 | 48403 | [g.cod26.1.0.b L2111](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2111) |
+| — | `E183E80D` | @0 | u8 | 16669 | 48403 | [g.cod26.1.0.b L2117](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L2117) |
+| — | `E588BB71` | @0 | string | 39171 | 7764 | [g.cod26.1.0.b L938](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L938) |
+| — | `F62DA025` | @0 | string | 39916 | 11445 | [g.cod26.1.0.b L953](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L953) |
+| — | `FB8ADDFF` | @0 | i32 | 6165 | 7764 | [g.cod26.1.0.b L1319](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1319) |
+| — | `FBEB5783` | @0 | bool | 57752 | 20945 | [g.cod26.1.0.b L416](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L416) |
+| — | `FC310957` | @0 | i32 | 6165 | 7764 | [g.cod26.1.0.b L1658](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1658) |
+| — | `FC4F9D9E` | @0 | i32 | 6165 | 59387 | [g.cod26.1.0.b L1352](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L1352) |
+| — | `FC8711C1` | @0 | i32 | 6165 | 7764 | [g.cod26.1.0.b L794](../archive/player.26/ACCOUNT/g.cod26.1.0.b#L794) |

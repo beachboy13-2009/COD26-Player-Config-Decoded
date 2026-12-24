@@ -1,69 +1,47 @@
 # COD26 Player Config Decoded
 
-A community-maintained, read-only reference for the Call of Duty COD26 player configuration format, including names, field IDs, and the owner's sanitized decoded profile snapshot (2026-12-19).
+Read Call of Duty COD26 player files, look up field IDs, and edit supported settings in a local browser. Work on a copied ZIP or use the Windows editor to back up and replace an installed configuration.
 
-**[Download the full original sanitized research archive](player.26.zip)**. Its checksum is in [SHA256SUMS](SHA256SUMS). The original 37-file archive is included byte for byte, and its complete directory tree is expanded here for browsing.
+**[Open the editor guide](reencode/README.md)** · [Find a setting](data/FIELD-NAMES.md) · [Check edit access](data/editor-coverage.csv) · [Browse unresolved IDs](data/UNRESOLVED.md)
 
-## Latest decoding results
+## Start here
 
-[Read the updated profiles](decoded/) · [See the new matches and evidence](PROGRESS.md) · [Browse the unresolved IDs](UNRESOLVED.md) · [Offline editor progress](REENCODING.md)
+Download the [repository ZIP](https://github.com/beachboy13-2009/COD26-Player-Config-Decoded/archive/refs/heads/main.zip) and extract it outside the game folder, or clone this repository. Use Python 3.12 and run these commands from the extracted root. The editor uses the Python standard library.
 
-The updated directory covers **875 of 953 COD26 records (91.82%)**. It adds 36 hash-matched names across 39 records since `9751cbb`. The menu directory now contains full tokens for all 250 populated entries across both titles. See [external reference findings](UPSTREAM-REFERENCES.md) and the [source evidence index](upstream-field-evidence.csv). The original ZIP and expanded archive remain unchanged. The updated text views and field maps include the new matches.
+| Goal | Command or file |
+|---|---|
+| Read the main profile layout | [g.cod26.1.0.b.txt](decoded/g.cod26.1.0.b.txt) |
+| Read your own [twelve-store copy](decoder/README.md) | `python -B decoder/read_player.py INPUT.zip OUTPUT.txt` |
+| Edit a copy without touching the installation | `python -B reencode/open_menu.py` |
+| Start Windows live mode | Double-click [COD26-Editor.bat](reencode/COD26-Editor.bat) in the extracted `reencode` folder |
+| Check this checkout | `python -B tools/verify.py` |
 
-### Offline editor research
+**Live mode can replace your entire players folder.** Close the game first. Keep an independent backup and confirm the account. **Generate config** stages a separate copy. **Swap** installs it. Read the [rehearsal and recovery steps](reencode/README.md#windows-live-mode) before using Swap.
 
-[Check coverage by setting](editor-coverage.csv) · [Read the test results](REENCODING.md)
+## What has been decoded?
 
-The separate offline prototype supports 452 direct edits and 164 additional settings that can be copied from a matching backup. The 616 records include native text and binary settings. The counts measure a different set from the 953 binary records above. Game acceptance and persistence remain untested.
+**900 of 953 binary profile records have a matching name (94.44%).** There are 53 open records across 52 IDs. A matching spelling helps identify a field. It cannot establish what the game does with that field.
 
-### Read the files
+The editor also reads 238 native text assignments. On the reference layout, **507** of the combined 1,191 assignments support direct editing, **139** support copying from a compatible donor and **545** are read-only under standard rules. The [44 experimental controls](reencode/EXPERIMENTAL.md) overlap the last two groups. Counts vary by build and file signatures.
 
-- [Updated main COD26 profile](decoded/g.cod26.1.0.b.txt) · [PM](decoded/g.cod26.pm.1.0.b.txt) · [Local](decoded/g.cod26.1.0.l.b.txt) · [Local PM](decoded/g.cod26.pm.1.0.l.b.txt)
-- [Favorites](decoded/favorites.md) · [Presets](decoded/presets.md) · [Menu ID directory](menu-ids.csv) · [Menu format notes](MENU-FORMAT.md)
-- [Offline binary reader](read_profile.py) · [Verification script](verify.py)
+See the [generated breakdown](data/README.md) for counts by file, menu links and COD25 coverage. The [release notes](docs/CHANGES.md) explain corrections and moved paths.
 
-With Python 3.9 or newer, run these commands from a local checkout. The first command prints the included COD25 profile in readable form. The second reads the COD25 favorites. The third checks the reference files.
+## Project directory
 
-```sh
-python read_profile.py player.26/ACCOUNT/g.cod25.1.0.b0
-python read_profile.py player.26/ACCOUNT/favoritesettings.cod25.2.cdb
-python verify.py
-```
+| Folder | What to look for |
+|---|---|
+| [reencode](reencode/) | Browser editor, ZIP builds, Windows live mode, backups, import and sharing |
+| [decoder](decoder/) | Twelve-store reader, field dictionary, evidence and menu definitions |
+| [data](data/) | [CSV](data/field-map.csv) and [JSON](data/field-map.json) maps, editor access, source and menu indexes |
+| [decoded](decoded/) | Four searchable profile layouts with type placeholders, plus favorites and presets |
+| [docs](docs/) | [Profile format](docs/FORMAT.md), [menu format](docs/MENU-FORMAT.md) and [research methods](docs/RESEARCH.md) |
+| [archive](archive/) | Original [sanitized ZIP](archive/player.26.zip), checksum and expanded historical snapshot |
+| [tools](tools/) | Public reference builder, verifier, single-file reader and dictionary scanner |
 
-The reader accepts offline copies of the observed COD25 and COD26 binary profiles and supported favorite and preset stores. Add `--json` for record metadata. It prints to standard output. Keep any unsanitized output private. The COD25 reader also uses [46 additional COD25 names](cod25-additional-names.csv). It can label 1,806 of 2,000 COD25 records across both saved slots, counting repeated fields in each file. The COD26 files inside the archive are already text, so open those directly.
+The historical ZIP contains decoded COD26 text under binary filenames. **It cannot be loaded as an editor input or installed as a players folder.** To view the original public sample locally with current names, run `python -B tools/view_archive.py`.
 
-### Reference research tools
+## Contribute
 
-- [Menu-to-profile source evidence](menu-profile-evidence.csv) and [reference scan notes](REFERENCE-SCAN.md)
-- [Offline dictionary cross-matcher](scan_reference_names.py) and [local research handoff](ASUS-RESEARCH-HANDOFF.md)
+See [CONTRIBUTING.md](CONTRIBUTING.md) for checks and evidence requirements. Reports about unknown IDs, menu labels and reversibility are welcome. Keep private profiles, account details and generated files off GitHub.
 
-## Browse the original snapshot
-- [Main profile (g.cod26.1.0.b)](player.26/ACCOUNT/g.cod26.1.0.b)
-- [PM profile (g.cod26.pm.1.0.b)](player.26/ACCOUNT/g.cod26.pm.1.0.b)
-- [Local main profile](player.26/ACCOUNT/g.cod26.1.0.l.b) and [local PM profile](player.26/ACCOUNT/g.cod26.pm.1.0.l.b)
-- [System configuration](player.26/s.1.0.cod26.txt)
-- [Full archive documentation](player.26/README.md) and [redaction notes](player.26/REDACTIONS.md)
-
-The COD26 profile files retain their original names but are human-readable research representations, and cannot be installed as game profiles.
-
-## Field ID directory
-
-[Field map (CSV)](field-map.csv) · [Field map (JSON)](field-map.json) · [Name index](FIELD-NAMES.md) · [Format and verification](FORMAT.md)
-
-| Store | Records | Hash-matched names | Unresolved names |
-|---|---:|---:|---:|
-| Main profile | 916 | 842 | 74 |
-| PM profile | 34 | 31 | 3 |
-| Local main profile | 2 | 1 | 1 |
-| Local PM profile | 1 | 1 | 0 |
-| **Total** | **953** | **875** | **78** |
-
-The field map is one row per record, including repeated IDs with different suffixes or stores. All 953 record IDs, suffixes and descriptor pairs were cross-checked against an earlier supplied binary snapshot. A name is marked hash-matched only when its lowercase FNV-1a-32 hash matches the observed record ID. This supports the spelling, but it does not establish a setting's runtime behavior. Unmatched candidate names remain explicitly unresolved.
-
-The archive also contains legacy COD25 profile stores and other configuration files. Some are still opaque or only partially decoded. The redaction report documents their inclusion and previous screening. Opaque binaries cannot be exhaustively certified free of unidentified metadata.
-
-## Contributing
-
-Useful contributions include exact candidate spellings and independently reproduced hashes, store/suffix/descriptor context, and reproducible read-only comparisons. Do not submit account identifiers, device identifiers, authentication data, private player files, game executables, or anti-cheat circumvention instructions.
-
-This is independent research, not official Activision documentation. It does not establish the exact meaning of undocumented flags, server-side matchmaking, enforcement status, or whether modifying a live profile is supported. No game modification or re-encoding tool is included. Do not install the archive over a live game profile.
+This is an independent community project. File verification checks the encoded result. The game may ignore, alter or reset settings.

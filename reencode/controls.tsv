@@ -1,0 +1,167 @@
+file	section	key	kind	A	B	label	basis	domain
+s.1.0.cod26.txt	0	CinematicVolume@0	f32	14317	21371	CinematicVolume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	EffectsVolume@0	f32	14317	21371	EffectsVolume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	HitMarkersVolume@0	f32	14317	21371	HitMarkersVolume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	MusicVolume@0	f32	14317	21371	MusicVolume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	TelescopeVolume@0	f32	14317	21371	TelescopeVolume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	VoiceVolume@0	f32	14317	21371	VoiceVolume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	Volume@0	f32	14317	21371	Volume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	WarTracksVolume@0	f32	14317	21371	WarTracksVolume	native	0.000000 to 1.000000
+s.1.0.cod26.txt	0	WindowsSonicEnable@0	bool	57752	48403	WindowsSonicEnable	native	boolean
+s.1.0.cod26.txt	0	VoicePushToTalk@0	bool	57752	20945	VoicePushToTalk	native	boolean
+s.1.0.cod26.txt	0	VSyncInMenu@0	enum	55075	11445	VSyncInMenu	native	one of disabled, 100%, 50%, 33%, 25%
+s.1.0.cod26.txt	0	ConstrainMouse@1	bool	17649	48403	ConstrainMouse	native	boolean
+s.1.0.cod26.txt	0	VSync@0	enum	55075	7764	VSync	native	one of disabled, 100%, 50%, 33%, 25%
+s.1.0.cod26.txt	0	ShowBlood@0	bool	57752	20945	ShowBlood	native	boolean
+s.1.0.cod26.txt	0	ShowBrass@0	bool	57752	20945	ShowBrass	native	boolean
+s.1.0.cod26.txt	0	WeaponMotionBlur@0	bool	57752	20945	WeaponMotionBlur	native	boolean
+s.1.0.cod26.txt	0	BulletImpacts@0	bool	57752	20945	BulletImpacts	native	boolean
+s.1.0.cod26.txt	0	ShowFPSCounter@0	bool	57752	48403	ShowFPSCounter	native	boolean
+s.1.0.cod26.txt	0	UseOSCursors@1	bool	17649	48403	UseOSCursors	native	boolean
+s.1.0.cod26.txt	0	EnableHUD@0	bool	57752	20945	EnableHUD	native	boolean
+s.1.0.cod26.txt	0	GamepadMenuScrollDelayFirst@0	i32	2139	26978	GamepadMenuScrollDelayFirst	native	0 to 1000
+s.1.0.cod26.txt	0	GamepadMenuScrollDelayRestAccel@0	i32	2139	43096	GamepadMenuScrollDelayRestAccel	native	0 to 1000
+s.1.0.cod26.txt	0	GamepadMenuScrollDelayRestEnd@0	i32	2139	17479	GamepadMenuScrollDelayRestEnd	native	0 to 1000
+s.1.0.cod26.txt	0	GamepadMenuScrollDelayRestStart@0	i32	2139	50451	GamepadMenuScrollDelayRestStart	native	0 to 1000
+s.1.0.cod26.txt	0	PitchSpeed@0	f32	13349	2099	PitchSpeed	native	0.000000 to 280.000000
+s.1.0.cod26.txt	0	YawSpeed@0	f32	13349	2099	YawSpeed	native	0.000000 to 280.000000
+g.cod26.1.0.b	1	BBB0F415@1	f32	24622	21371	Ads2xZoomGamepadSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	38ED5DC1@1	f32	24622	21371	Ads2xZoomGyroSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	ABBD1FB3@1	f32	24622	21371	Ads4xZoomGamepadSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	E4B7984B@1	f32	24622	21371	Ads4xZoomGyroSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	F61B8D29@1	f32	24622	21371	Ads6xZoomGamepadSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	4804A37D@1	f32	24622	21371	Ads6xZoomGyroSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	13B71507@1	f32	24622	21371	Ads8xZoomGamepadSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	9340F187@1	f32	24622	21371	Ads8xZoomGyroSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	C822F9E4@1	f32	24622	21371	ADSSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	CDBA907A@1	f32	24622	21371	AdsGyroSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	283DF09F@1	f32	24622	21371	AdsHighZoomGamepadSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	E4AC1CBF@1	f32	24622	21371	AdsHighZoomGyroSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	9418903B@1	f32	24622	21371	AdsLowZoomGamepadSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	40A07BD3@1	f32	24622	21371	AdsLowZoomGyroSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	B47BE3AB@1	string	63094	11445	ADSSensitivityMultiplierTimingGpad	peer	one of immediately, interpolated, delayed
+g.cod26.1.0.b	1	D307EB3A@1	string	63094	7764	ADSSensitivityMultiplierTimingGyro	peer	one of immediately, interpolated, delayed
+g.cod26.1.0.b	1	02AE19FD@1	f32	24622	21371	AirVehicleStickSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	09853B86@0	f32	63540	21371	CamMovementMotionSickness	trial	0 to 1
+g.cod26.1.0.b	1	86BD8FF8@0	f32	63540	21371	CamMovementThirdPersonMotionSickness	trial	0 to 1
+g.cod26.1.0.b	1	1462CDD0@1	bool	17649	48403	CenterDotEnabled	type	boolean
+g.cod26.1.0.b	1	972F0E83@1	f32	51403	7764	CenterDotScale	peer	0.000000 to 5.000000
+g.cod26.1.0.b	1	DA6B5EE3@0	f32	54363	7764	CollapsedChatHudBgOpacity	peer	0.000000 to 1.000000
+g.cod26.1.0.b	1	DDFAD98D@0	f32	54363	40397	CollapsedChatMenuBgOpacity	peer	0.000000 to 1.000000
+g.cod26.1.0.b	1	04BD4A3D@0	f32	54363	47578	ControllerVibrationIntensity_Handheld	peer	0.000000 to 1.000000
+g.cod26.1.0.b	1	7F6CDED8@1	bool	17649	20945	CrosshairEnabled	type	boolean
+g.cod26.1.0.b	1	4BBF56C8@0	bool	57752	20945	DisplayHardwareAlertIcon	type	boolean
+g.cod26.1.0.b	1	87205484@0	bool	57752	20945	DisplayNetworkAlertIcon	type	boolean
+g.cod26.1.0.b	1	52FB1D4B@0	bool	57752	48403	DisplayTelemetryCpuTime	type	boolean
+g.cod26.1.0.b	1	9ED6157F@0	bool	57752	48403	DisplayTelemetryFPS	type	boolean
+g.cod26.1.0.b	1	BE791250@0	bool	57752	48403	DisplayTelemetryGpuClock	type	boolean
+g.cod26.1.0.b	1	DBBA2414@0	bool	57752	48403	DisplayTelemetryGpuTemperature	type	boolean
+g.cod26.1.0.b	1	983ECF37@0	bool	57752	48403	DisplayTelemetryGpuTime	type	boolean
+g.cod26.1.0.b	1	565CA6D9@0	bool	57752	48403	DisplayTelemetryHitchSeverity	type	boolean
+g.cod26.1.0.b	1	966E401E@0	bool	57752	48403	DisplayTelemetryInputLatency	type	boolean
+g.cod26.1.0.b	1	2DCB0B52@0	bool	57752	48403	DisplayTelemetryLatency	type	boolean
+g.cod26.1.0.b	1	584FE801@0	bool	57752	48403	DisplayTelemetrySystemClock	type	boolean
+g.cod26.1.0.b	1	EE369365@0	bool	57752	48403	DisplayTelemetryVRAMUsage	type	boolean
+g.cod26.1.0.b	1	3027EE09@1	f32	24278	40397	GyroFlickStickTurnSmoothingThreshold	peer	0.000000 to 10.000000
+g.cod26.1.0.b	1	D4B1F92C@0	bool	57752	48403	HitMarkersVisualsEnabledSP	type	boolean
+g.cod26.1.0.b	1	B83B71AB@1	f32	24622	21371	ADSFocusMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	665138AC@1	f32	24622	21371	LandVehicleStickSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	D950645C@1	f32	24622	21371	LocationSelectorCursorGamepadSpeedMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	FADFF106@1	f32	24622	21371	LookKeybindsSensitivityHorizontal	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	F46638B0@1	f32	24622	21371	LookKeybindsSensitivityVertical	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	E0717279@0	bool	57752	48403	MuteAllNotifications	type	boolean
+g.cod26.1.0.b	1	280C227A@0	bool	57752	20945	ShowSoundMuted	type	boolean
+g.cod26.1.0.b	1	927E4C6F@0	bool	57752	20945	ShowVoiceChatMuted	type	boolean
+g.cod26.1.0.b	1	1DCEF1FE@0	bool	57752	48403	Subtitles	type	boolean
+g.cod26.1.0.b	1	C69297E2@0	f32	54363	7764	SubtitlesBgOpacity	peer	0.000000 to 1.000000
+g.cod26.1.0.b	1	3E26A55B@0	bool	57752	48403	SubtitlesMP	type	boolean
+g.cod26.1.0.b	1	3A179485@0	bool	57752	20945	SubtitlesSP	type	boolean
+g.cod26.1.0.b	1	B8AF9E7F@1	f32	24622	21371	TacticalStanceMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	09D23908@0	i32	61129	7764	TextChatTimeDisplayed	peer	0 to 3
+g.cod26.1.0.b	1	E94D915E@1	f32	24622	21371	ThirdPersonMouseSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	BE15CF6B@1	f32	24622	21371	ThirdPersonStickSensitivityMultiplier	peer	0.100000 to 4.000000
+g.cod26.1.0.b	1	3FBBBA5C@1	f32	158	50711	HorizontalStickSensitivity	trial	0.1 to 4
+g.cod26.1.0.b	1	FD578836@1	f32	158	50711	VerticalStickSensitivity	trial	0.1 to 4
+g.cod26.1.0.b	1	A1D167DC@0	f32	54363	21371	ColorBlindFilterUIIntensity	peer	0.000000 to 1.000000
+g.cod26.1.0.b	1	D5DFC564@0	f32	54363	46990	ColorBlindFilterWorldIntensity	peer	0.000000 to 1.000000
+g.cod26.1.0.b	1	23521CC0@1	f32	34488	39714	LeftTriggerDeadzone	trial	0 to 1
+g.cod26.1.0.b	1	F83593EA@1	f32	6996	22338	LeftStickMaximum	trial	0 to 1
+g.cod26.1.0.b	1	F4C4D5B7@1	f32	6996	22338	RightStickMaximum	trial	0 to 1
+g.cod26.1.0.b	1	93D9F49C@1	f32	34488	7081	LeftStickMinimum	trial	0 to 1
+g.cod26.1.0.b	1	83680AE9@1	f32	34488	7081	RightStickMinimum	trial	0 to 1
+g.cod26.1.0.b	1	211C4E99@1	f32	34488	39714	RightTriggerDeadzone	trial	0 to 1
+g.cod26.1.0.b	1	B729A8B4@1	bool	17649	20945	Rumble	type	boolean
+g.cod26.1.0.b	1	13B89782@0	f32	54363	47620	FilmGrainAttenuation	peer	0.000000 to 1.000000
+g.cod26.1.0.l.b	1	8106F3B8@0	f32	24892	45350	TargetHorizontalFoVSp	peer	60.000000 to 120.000000
+g.cod26.1.0.l.txt	0	AltShellShock@0	bool	57752	48403	AltShellShock	native	boolean
+g.cod26.1.0.l.txt	0	CinematicVolume@0	f32	54363	21371	CinematicVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	EffectsVolume@0	f32	54363	21371	EffectsVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	HitMarkersVolume@0	f32	54363	21371	HitMarkersVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	Volume@0	f32	54363	21371	Volume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	MonoSound@0	bool	57752	48403	MonoSound	native	boolean
+g.cod26.1.0.l.txt	0	MonoSoundAmount@0	f32	30727	56539	MonoSoundAmount	native	0.000000 to 100.000000
+g.cod26.1.0.l.txt	0	MusicVolume@0	f32	54363	21371	MusicVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	MuteLicensedMusic@0	bool	57752	48403	MuteLicensedMusic	native	boolean
+g.cod26.1.0.l.txt	0	TelescopeVolume@0	f32	54363	21371	TelescopeVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	VoiceVolume@0	f32	54363	21371	VoiceVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	WarTracksVolume@0	f32	54363	21371	WarTracksVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	MuteAudioWhileOutOfFocus@0	bool	57752	48403	MuteAudioWhileOutOfFocus	native	boolean
+g.cod26.1.0.l.txt	0	ImmerseSpatialAudio@0	bool	57752	48403	ImmerseSpatialAudio	native	boolean
+g.cod26.1.0.l.txt	0	ThxLssEnabled@0	bool	57752	20945	ThxLssEnabled	native	boolean
+g.cod26.1.0.l.txt	0	MicrophoneVolume@0	f32	7333	21371	MicrophoneVolume	native	0.000000 to 4.000000
+g.cod26.1.0.l.txt	0	VoiceChatVolume@0	f32	7333	21371	VoiceChatVolume	native	0.000000 to 4.000000
+g.cod26.1.0.l.txt	0	VoiceInputVolume@0	f32	54363	21371	VoiceInputVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	VoiceInputVolumeBoost@0	i32	42543	11445	VoiceInputVolumeBoost	native	1 to 4
+g.cod26.1.0.l.txt	0	VoiceOutputVolume@0	f32	54363	21371	VoiceOutputVolume	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	VoiceOutputVolumeBoost@0	i32	42543	11445	VoiceOutputVolumeBoost	native	1 to 4
+g.cod26.1.0.l.txt	0	Sprint Assist Delay Gamepad@1	i32	23176	7764	Sprint Assist Delay Gamepad	native	0 to 12750
+g.cod26.1.0.l.txt	0	Brightness@0	f32	8382	7764	Brightness	native	-0.500000 to 0.500000
+g.cod26.1.0.l.txt	0	Display Gamma@0	f32	36942	21371	Display Gamma	native	0.500000 to 2.000000
+g.cod26.1.0.l.txt	0	TargetRefreshRate@0	enum	48261	11445	TargetRefreshRate	native	one of 60 Hz, 120 Hz
+g.cod26.1.0.l.txt	0	TargetRefreshRate@1	enum	48261	11445	TargetRefreshRate	native	one of 60 Hz, 120 Hz
+g.cod26.1.0.l.txt	0	Fov@1	f32	65095	45350	Fov	native	60.000000 to 120.000000
+g.cod26.1.0.l.txt	0	ThirdPersonFov@1	f32	43597	45350	ThirdPersonFov	native	70.000000 to 90.000000
+g.cod26.1.0.l.txt	0	ADSFovScaling@0	bool	57752	20945	ADSFovScaling	native	boolean
+g.cod26.1.0.l.txt	0	Handheld Fov@0	f32	24892	5108	Handheld Fov	native	60.000000 to 120.000000
+g.cod26.1.0.l.txt	0	HDRGamma@0	f32	19890	21371	HDRGamma	native	0.500000 to 1.500000
+g.cod26.1.0.l.txt	0	HDRMaxLum@0	f32	52557	45613	HDRMaxLum	native	0.600000 to 1.000000
+g.cod26.1.0.l.txt	0	HDRMinLum@0	f32	21772	7764	HDRMinLum	native	0.000000 to 0.200000
+g.cod26.1.0.l.txt	0	HDRUseWindowsDisplayMapping@0	bool	57752	20945	HDRUseWindowsDisplayMapping	native	boolean
+g.cod26.1.0.l.txt	0	HUDHorizBound@0	f32	54363	21371	HUDHorizBound	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	HUDVertBound@0	f32	54363	21371	HUDVertBound	native	0.000000 to 1.000000
+g.cod26.1.0.l.txt	0	Sprint Assist Delay KBM@1	i32	23176	7764	Sprint Assist Delay KBM	native	0 to 12750
+g.cod26.1.0.l.txt	0	ADS2xZoomSensitivity@1	f32	24622	21371	ADS2xZoomSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	ADS4xZoomSensitivity@1	f32	24622	21371	ADS4xZoomSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	ADS6xZoomSensitivity@1	f32	24622	21371	ADS6xZoomSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	ADS8xZoomSensitivity@1	f32	24622	21371	ADS8xZoomSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	ADSHighZoomSensitivity@1	f32	24622	21371	ADSHighZoomSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	ADSLowZoomSensitivity@1	f32	24622	21371	ADSLowZoomSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	ADSSensitivity@1	f32	24622	21371	ADSSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	ADSTimingSensitivity@1	enum	63094	11445	ADSTimingSensitivity	native	one of immediately, interpolated, delayed
+g.cod26.1.0.l.txt	0	MouseAirSensitivityMultiplier@1	f32	24622	21371	MouseAirSensitivityMultiplier	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	FreeLook@0	bool	57752	20945	FreeLook	native	boolean
+g.cod26.1.0.l.txt	0	ADSHoldBreathSensitivity@1	f32	24622	21371	ADSHoldBreathSensitivity	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	MouseInvertPitch@0	bool	57752	48403	MouseInvertPitch	native	boolean
+g.cod26.1.0.l.txt	0	MouseFlyingVehicleInvertPitch@1	bool	17649	48403	MouseFlyingVehicleInvertPitch	native	boolean
+g.cod26.1.0.l.txt	0	MouseGroundVehicleInvertPitch@1	bool	17649	48403	MouseGroundVehicleInvertPitch	native	boolean
+g.cod26.1.0.l.txt	0	MouseLandSensitivityMultiplier@1	f32	24622	45613	MouseLandSensitivityMultiplier	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	MouseInGameTabletSensitivity@1	f32	58456	21371	MouseInGameTabletSensitivity	native	0.100000 to 2.000000
+g.cod26.1.0.l.txt	0	MouseAcceleration@1	f32	24278	7764	MouseAcceleration	native	0.000000 to 10.000000
+g.cod26.1.0.l.txt	0	MouseFilter@1	f32	24278	7764	MouseFilter	native	0.000000 to 10.000000
+g.cod26.1.0.l.txt	0	MouseMonitorDistanceCoeff@1	f32	51403	49670	MouseMonitorDistanceCoeff	native	0.000000 to 5.000000
+g.cod26.1.0.l.txt	0	MouseSmoothing@1	bool	17649	48403	MouseSmoothing	native	boolean
+g.cod26.1.0.l.txt	0	TacticalAdsMouseSensitivityMultiplier@1	f32	24622	21371	TacticalAdsMouseSensitivityMultiplier	native	0.100000 to 4.000000
+g.cod26.1.0.l.txt	0	MouseFlightHorizontalSensibility@0	f32	12088	2532	MouseFlightHorizontalSensibility	native	0.010000 to 100.000000
+g.cod26.1.0.l.txt	0	MouseFlightVerticalSensibility@0	f32	27042	21371	MouseFlightVerticalSensibility	native	0.010000 to 4.000000
+g.cod26.1.0.l.txt	0	MouseHorizontalSensibility@0	f32	12088	6692	MouseHorizontalSensibility	native	0.010000 to 100.000000
+g.cod26.1.0.l.txt	0	MouseVerticalSensibility@1	f32	43387	21371	MouseVerticalSensibility	native	0.010000 to 4.000000
+g.cod26.1.0.l.txt	0	ADSTimingSensitivityTouch@0	enum	62161	11445	ADSTimingSensitivityTouch	native	one of immediately, interpolated, delayed
+g.cod26.1.0.txt	0	TextChat background opacity@0	f32	54363	47620	TextChat background opacity	native	0.000000 to 1.000000
+g.cod26.pm.1.0.b	1	09853B86@0	f32	63540	21371	CamMovementMotionSickness	trial	0 to 1
+g.cod26.pm.1.0.b	1	86BD8FF8@0	f32	63540	21371	CamMovementThirdPersonMotionSickness	trial	0 to 1
+g.cod26.pm.1.0.b	1	D4B1F92C@0	bool	57752	20945	HitMarkersVisualsEnabledSP	type	boolean
+g.cod26.pm.1.0.l.b	1	8106F3B8@0	f32	24892	5108	TargetHorizontalFoVSp	peer	60.000000 to 120.000000
+g.cod26.pm.1.0.l.txt	0	Fov@0	f32	24892	9411	Fov	native	60.000000 to 120.000000
+g.cod26.pm.1.0.l.txt	0	ThirdPersonFov@0	f32	20915	45350	ThirdPersonFov	native	70.000000 to 90.000000
+g.cod26.pm.1.0.l.txt	0	Handheld Fov@0	f32	24892	41457	Handheld Fov	native	60.000000 to 120.000000
+g.cod26.1.0.b	1	86F953E6@1	f32	6996	21371	AimResponseCurveSlopeScale	trial	0 to 1

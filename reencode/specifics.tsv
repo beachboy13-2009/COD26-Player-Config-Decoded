@@ -1,0 +1,91 @@
+file	name	scope	vendor	match	share	reason
+s.1.0.cod26.txt	LastUsedGPU	game		hardware	blank	Detected GPU
+s.1.0.cod26.txt	DetectedFrequencyGHz	game		hardware	blank	Detected CPU power
+s.1.0.cod26.txt	DetectedMemoryAmountMB	game		hardware	blank	Detected memory
+s.1.0.cod26.txt	GPUDriverVersion	game			blank	Detected GPU driver
+s.1.0.cod26.txt	DisplayDriverVersion	game			blank	Detected display driver
+s.1.0.cod26.txt	DisplayDriverVersionRecommended	game			blank	Recommended display driver seen at startup
+s.1.0.cod26.txt	Monitor	game			blank	Name of the monitor the game detected
+s.1.0.cod26.txt	ESSDI	game			blank	Undocumented, always blank in every capture
+s.1.0.cod26.txt	DisableHWChangeDetection	game				Hardware change detection
+s.1.0.cod26.txt	RecommendedSet	game				Recommended settings applied for this hardware
+s.1.0.cod26.txt	RendererWorkerCount	game				Thread count the game picks for this CPU
+s.1.0.cod26.txt	LastSavedDriveType	game				Detected drive type
+s.1.0.cod26.txt	WindowWidth	game				Window placement the game saves
+s.1.0.cod26.txt	WindowHeight	game				Window placement the game saves
+s.1.0.cod26.txt	WindowX	game				Window placement the game saves
+s.1.0.cod26.txt	WindowY	game				Window placement the game saves
+s.1.0.cod26.txt	WindowMaximized	game				Window placement the game saves
+s.1.0.cod26.txt	ViewedSplashScreen	game				Seen-once flag the game sets
+s.1.0.cod26.txt	SkipSeasonVideo	game				Seen-once flag the game sets
+s.1.0.cod26.txt	ConfigCloudStorageEnabled	game				Synchronization setting. The editor never changes it
+g.cod26.1.0.b	685978DB	game			blank	Save timestamp, Unix seconds
+g.cod26.1.0.b	39662B74	game			blank	LastDLogRecordOnFirstMatch, Unix seconds
+g.cod26.1.0.b	4772421C	game			blank	MatchEndShouldRecordDLogInt, match logging flag
+g.cod26.1.0.b	1FB4D3E6	game			blank	PlaylistID, last playlist played
+g.cod26.1.0.b	8AD3AEBF	game				loadingScreen_is_showing_stat, loading screen state
+g.cod26.1.0.b	loadingScreen_is_hint_overlay_hidden	game				loading screen state
+g.cod26.1.0.b	loadingScreen_is_showing_seasonal_milestones	game				loading screen state
+g.cod26.1.0.b	codHQLastPlayedGame	game				last game opened in COD HQ
+g.cod26.1.0.b	InitialGameMode	game				game mode the menus last opened in
+g.cod26.1.0.b	PlaylistDetailsHide	game				playlist details panel left collapsed
+g.cod26.1.0.b	AcceptedEULA	player			blank	EULA acceptance
+g.cod26.1.0.b	codeOfConductAcceptedVersion	player			blank	code of conduct version accepted
+g.cod26.1.0.b	AccountVersion	player			blank	account data version
+g.cod26.1.0.b	HasEverSeen_CODAccount	player			blank	COD account prompt seen
+g.cod26.1.0.b	HasEverSeen_CODAccountOTP	player			blank	two-factor one-time password prompt seen
+g.cod26.1.0.b	HasEverSeen_CODAccountShared	player			blank	shared COD account prompt seen
+g.cod26.1.0.b	phoneVerificationRestartPending	player			blank	phone verification state
+g.cod26.1.0.b	haseverseenagewarningpopup	player			blank	age warning seen
+g.cod26.1.0.b	seenTpmAttestationPopupVersion	system			blank	TPM attestation notice seen on this PC
+g.cod26.1.0.b	AppearOffline	player			blank	appear offline to friends
+g.cod26.1.0.b	seenWelcomeBetaScreen	player			blank	beta welcome screen seen
+g.cod26.1.0.b	hasEnrolledInAimAssistExperiment	player			blank	aim assist experiment enrollment
+g.cod26.1.0.b	HasEverPlayed_MainMenu	player			blank	played-before flag
+g.cod26.1.0.b	HasEverPlayed_MLG	player			blank	played-before flag
+g.cod26.1.0.b	HasEverPlayed_MP	player			blank	played-before flag
+g.cod26.1.0.b	HasEverPlayed_SP	player			blank	played-before flag
+g.cod26.1.0.b	IsBrNew	player			blank	new-mode badge
+g.cod26.1.0.b	IsMpNew	player			blank	new-mode badge
+g.cod26.1.0.b	IsSpNew	player			blank	new-mode badge
+g.cod26.1.0.b	FirstTimePlayedSPTime	player			blank	first campaign play time
+g.cod26.1.0.b	PercentCompleteMP	player			blank	progress
+g.cod26.1.0.b	CommonHintsSeen	player			blank	hints seen
+g.cod26.1.0.b	HasSeenDisableJumpScaresPopup	player			blank	jump scare notice seen
+g.cod26.1.0.b	importSettingsNotifRevision	player			blank	import settings notice seen
+g.cod26.1.0.b	SubtitlesFTUEVideo	player			blank	first-time video state
+g.cod26.1.0.b	Codcaster_team_allies_color3_unlocked	player			blank	unlocked color
+g.cod26.1.0.b	Codcaster_team_axis_color3_unlocked	player			blank	unlocked color
+g.cod26.1.0.b	KioskFavoriteItems*	player			-1	store favorites
+g.cod26.1.0.b	CustomLoadScreensFavoriteItems_*	player			-1	loading screen favorites
+s.1.0.cod26.txt	SoundOutputDevice	system		device	blank	Speaker device of this PC
+s.1.0.cod26.txt	SoundInputDevice	system		device	blank	Microphone device of this PC
+s.1.0.cod26.txt	VoiceOutputDevice	system		device	blank	Voice output device of this PC
+s.1.0.cod26.txt	GPUName	system			blank	Preferred GPU of this PC
+s.1.0.cod26.txt	Resolution	system				Fullscreen resolution of this monitor
+s.1.0.cod26.txt	RefreshRate	system				Refresh rate of this monitor
+s.1.0.cod26.txt	GPUUploadHeaps	system				D3D12 support of this GPU
+s.1.0.cod26.txt	AATechniquePreferredMP	system	DLSS=nvidia, FSR AA=amd, XeSS=intel			Upscaler, by choice
+s.1.0.cod26.txt	DxrDenoiser	system	DLSS Ray Reconstruction=nvidia, FSR Ray Regeneration=amd			Ray tracing denoiser, by choice
+s.1.0.cod26.txt	NvidiaReflex	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSModeMP	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSPerfModeMP	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSSharpnessMP	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSFrameGeneration	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSModelUI	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSFrameGenerationDynamicMulti	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSFrameGenerationmulti	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	DLSSFrameGenerationmultiType	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	NVIDIAImageScalingMP	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	NVIDIAImageScalingQualityMP	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	NVIDIAImageScalingSharpnessMP	system	nvidia			NVIDIA GPU feature
+s.1.0.cod26.txt	AmdAntilag2	system	amd			AMD GPU feature
+s.1.0.cod26.txt	AMDContrastAdaptiveSharpeningStrength	system	amd			AMD GPU feature
+s.1.0.cod26.txt	AMDFidelityFX	system	amd			AMD GPU feature
+s.1.0.cod26.txt	AMDSuperResolution2Quality	system	amd			AMD GPU feature
+s.1.0.cod26.txt	AMDSuperResolutionQuality	system	amd			AMD GPU feature
+s.1.0.cod26.txt	FSRFrameInterpolation	system	amd			AMD GPU feature
+s.1.0.cod26.txt	IntelXeLL	system	intel			Intel GPU feature
+s.1.0.cod26.txt	IntelXeFG	system	intel			Intel GPU feature
+s.1.0.cod26.txt	IntelXEFGMulti	system	intel			Intel GPU feature
+s.1.0.cod26.txt	XeSSQuality	system	intel			Intel GPU feature
