@@ -123,6 +123,48 @@ class MenuTests(unittest.TestCase):
                 httpd.server_close()
                 worker.join()
 
+    def test_refresh_reconnects_and_last_tab_departure_closes(self):
+        with TemporaryDirectory() as root:
+            httpd, address = editor.server(example(), None, Path(root), departure_grace=0.35)
+            url = urlsplit(address)
+            worker = Thread(target=httpd.serve_forever, args=(0.02,), daemon=True)
+            worker.start()
+            first = "00000000-0000-4000-8000-000000000001"
+            second = "00000000-0000-4000-8000-000000000002"
+            third = "00000000-0000-4000-8000-000000000003"
+
+            def post(action, page, origin=None):
+                conn = http.client.HTTPConnection(url.netloc, timeout=5)
+                conn.request("POST", url.path + action, json.dumps({"page": page}),
+                             {"Origin": origin or "http://" + url.netloc,
+                              "Content-Type": "application/json"})
+                response = conn.getresponse()
+                status = response.status
+                response.read()
+                conn.close()
+                return status
+
+            try:
+                self.assertEqual(post("browser-open", first, "null"), 403)
+                self.assertEqual(post("browser-open", "invalid"), 400)
+                self.assertEqual(post("browser-open", first), 200)
+                self.assertEqual(post("browser-depart", first), 200)
+                self.assertEqual(post("browser-open", second), 200)
+                worker.join(0.5)
+                self.assertTrue(worker.is_alive(), "reload must cancel pending shutdown")
+                self.assertEqual(post("browser-open", third), 200)
+                self.assertEqual(post("browser-depart", second), 200)
+                self.assertEqual(post("browser-depart", first), 200)
+                worker.join(0.5)
+                self.assertTrue(worker.is_alive(), "another active tab must keep the editor open")
+                self.assertEqual(post("browser-depart", third), 200)
+                worker.join(2)
+                self.assertFalse(worker.is_alive(), "closing the last tab should stop the editor")
+            finally:
+                httpd.shutdown()
+                httpd.server_close()
+                worker.join()
+
     @unittest.skipUnless(os.getenv("COD26_PACK"), "set COD26_PACK to the original private ZIP")
     def test_full_menu_and_compound_trial(self):
         path = Path(os.environ["COD26_PACK"])

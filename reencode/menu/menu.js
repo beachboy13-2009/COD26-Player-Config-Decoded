@@ -1163,13 +1163,18 @@ function backToSettings() {
   send({type:"back"});
   retrieve(() => api("reload", {}));
 }
-let exitPosted = false;
-function postShutdown() {
-  if (exitPosted) return;
+let exitPosted = false, browserPage = null;
+function registerBrowserPage() {
+  if (typeof crypto === "undefined" || !crypto.randomUUID) return;
+  browserPage = crypto.randomUUID();
+  api("browser-open", {page:browserPage}).catch(() => {});
+}
+function postDeparture() {
+  if (exitPosted || !browserPage) return;
   exitPosted = true;
   try {
-    fetch("shutdown", {method:"POST", headers:{"Content-Type":"application/json"},
-      body:"{}", cache:"no-store", keepalive:true});
+    fetch("browser-depart", {method:"POST", headers:{"Content-Type":"application/json"},
+      body:JSON.stringify({page:browserPage}), cache:"no-store", keepalive:true}).catch(() => {});
   } catch (_) {}
 }
 async function closeApp() {
@@ -1583,8 +1588,9 @@ function start() {
     if (changes.size || flow.view === "swapping") {e.preventDefault(); e.returnValue = true;}
   });
   window.addEventListener("pagehide", e => {
-    if (!e.persisted) postShutdown();
+    if (!e.persisted) postDeparture();
   });
+  registerBrowserPage();
   paint({});
   retrieve(() => api("startup").catch(error => {
     if (error.status === 404) return {};

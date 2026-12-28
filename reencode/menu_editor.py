@@ -7,9 +7,10 @@ from http.server import BaseHTTPRequestHandler, ThreadingHTTPServer
 import json
 from pathlib import Path
 import secrets
+import re
 import sys
 import tempfile
-from threading import Thread
+from threading import Lock, Thread, Timer
 import webbrowser
 import zipfile
 import zlib
@@ -270,18 +271,56 @@ def verify(data, donor, folder):
 
 POSTS = ("share", "share-preview", "archives", "backup", "restore", "restore-preview", "restore-backup", "preview_backup",
          "restore_backup", "import-downloads", "download", "reveal", "build", "verify", "open", "swap",
-         "reload", "shutdown", "account", "switch", "pins", "stars")
+         "reload", "shutdown", "browser-open", "browser-depart", "account", "switch", "pins", "stars")
 EXCHANGES = ("share", "share-preview", "archives", "backup", "restore", "restore-preview", "restore-backup", "preview_backup",
              "restore_backup", "import-downloads", "download")
 FOLDER_ERRORS = (ValueError, KeyError, TypeError, OSError, OverflowError, RuntimeError, struct.error, EOFError,
                  zipfile.BadZipFile, zipfile.LargeZipFile, zlib.error)
 
 
-def server(data=None, donor=None, root=None, app=None):
+class BrowserPresence:
+    """Distinguish a tab closing from a navigation that opens a replacement page."""
+    def __init__(self, app, grace):
+        self.app, self.grace = app, grace
+        self.pages, self.lock, self.generation = set(), Lock(), 0
+
+    def opened(self, page):
+        with self.lock:
+            self.pages.add(page)
+            self.generation += 1
+
+    def departed(self, page):
+        with self.lock:
+            if page not in self.pages:
+                return
+            self.pages.remove(page)
+            if self.pages:
+                return
+            self.generation += 1
+            timer = Timer(self.grace, self.finish, (self.generation,))
+            timer.daemon = True
+            timer.start()
+
+    def finish(self, generation):
+        import live
+        with self.lock:
+            if self.pages or self.generation != generation:
+                return
+            try:
+                self.app.shutdown()
+            except live.Busy:
+                # Never interrupt a settings swap, even if the browser disappeared.
+                return
+            if self.app.stop:
+                self.app.stop()
+
+
+def server(data=None, donor=None, root=None, app=None, departure_grace=8):
     import live
     if app is None:
         app = live.App(session=live.Session(data, donor, Path(root)))
     prefix = "/" + secrets.token_hex(24) + "/"
+    presence = BrowserPresence(app, departure_grace)
 
     def exchange(part, body):
         session = app._ready()
@@ -371,6 +410,11 @@ def server(data=None, donor=None, root=None, app=None):
         return live.players_zip(session, staged) if session.live else presets.backup(staged)
 
     def act(part, body):
+        if part in ("browser-open", "browser-depart"):
+            check(isinstance(body, dict) and set(body) == {"page"} and isinstance(body["page"], str)
+                  and re.fullmatch(r"[0-9a-f-]{36}", body["page"]), "invalid browser page")
+            (presence.opened if part == "browser-open" else presence.departed)(body["page"])
+            return {"ok": True}
         if part == "build":
             return app.build(body)
         if isinstance(body, dict):
