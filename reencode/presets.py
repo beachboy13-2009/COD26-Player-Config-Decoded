@@ -758,14 +758,17 @@ def preview_share(model, rows, values, exclusions=None):
                   exclusions=sorted(set(privacy) | set(presets)))
     for slot, raw in sorted(values.items()):
         sid = available.get(slot)
+        reason = "Setting not available in your current player profile"
         if sid is not None:
             row, c = rows[sid], model["controls"][sid]
             check(not c.get("local") and not c.get("risky") and not specifics.scope(row),
                   "Share contains a restricted setting.")
             try:
                 route, payload, choice = share_value(c, row, raw)
-            except (ValueError, OverflowError, struct.error):
-                pass
+            except (ValueError, OverflowError, struct.error) as error:
+                reason = ("Incompatible record layout in your current profile"
+                          if str(error) in ("Incompatible stored type.", "Incompatible trial record.")
+                          else "Shared value is unsupported by your version")
             else:
                 same = payload.hex() == row["raw_le"]
                 result["values"][sid] = c["current"] if same else raw
@@ -776,7 +779,7 @@ def preview_share(model, rows, values, exclusions=None):
                 continue
         label = SHARE_LABELS.get(slot, LABELS.get(slot, "Unknown setting"))
         result["omissions"].append(dict(field=label + " (" + slot + ")",
-                                        reason="Missing variant or unsupported value"))
+                                        reason=reason))
     return result
 
 

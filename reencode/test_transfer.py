@@ -250,10 +250,15 @@ class Coverage(unittest.TestCase):
             rejected = presets.preview_share(model, rows, {slot:invalid})
             self.assertFalse(rejected["values"])
             self.assertEqual(len(rejected["omissions"]), 1)
+            self.assertEqual(rejected["omissions"][0]["reason"], "Shared value is unsupported by your version")
         for change in (dict(B=123), dict(section=2), dict(key="D4261084@1"), dict(tag="0xFF")):
             different = dict(rows)
             different[sid] = dict(rows[sid], **change)
-            self.assertFalse(presets.preview_share(model, different, {slot:"120"})["values"])
+            rejected = presets.preview_share(model, different, {slot:"120"})
+            self.assertFalse(rejected["values"])
+            reason = ("Incompatible record layout in your current profile" if "tag" in change
+                      else "Setting not available in your current player profile")
+            self.assertEqual(rejected["omissions"][0]["reason"], reason)
         self.assertEqual(presets.preview_share(model, rows, {slot:"120"})["experimental"], [sid])
 
 
